@@ -2,6 +2,532 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-honey-garlic-pork-chops-broccoli-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Honey-garlic butter pork chops with charred broccoli",
+   "serves": 4,
+   "total": 8,
+   "cal": 700,
+   "protein": 47,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Center-cut pork chops",
+     "store": "ShopRite",
+     "price": 1.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Bowl & Basket butter, 1 lb",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "green onions"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "garlic",
+    "honey",
+    "soy sauce",
+    "apple cider vinegar",
+    "smoked paprika",
+    "garlic powder",
+    "red pepper flakes",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Start 1 cup rice. Pat 2 lb center-cut pork chops dry and season both sides with 1 tsp smoked paprika, 1 tsp garlic powder, \u00be tsp salt and \u00bd tsp pepper.",
+    "Heat 1 Tbsp oil in a large skillet over medium-high. Toss 1\u00bd lb broccoli florets in, cook 4\u20135 minutes until charred in spots, add 2 Tbsp water, cover 1 minute, then move to a plate with a pinch of salt.",
+    "Add 1 Tbsp oil and sear the chops 4\u20135 minutes per side until 145\u00b0F inside; rest them on a plate.",
+    "Lower the heat to medium. Melt 2 Tbsp butter, add 5 minced garlic cloves for 30 seconds, then 3 Tbsp honey, 3 Tbsp soy sauce, 1 Tbsp cider vinegar and \u00bc tsp red pepper flakes; simmer 1\u20132 minutes until syrupy. Return the chops and broccoli, spoon the glaze over and top with green onions; serve with the rice."
+   ]
+  },
+  {
+   "id": "meal-shawarma-chicken-thighs-cauliflower-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sheet-pan shawarma chicken thighs with roasted cauliflower, tomatoes & garlic sauce",
+   "serves": 4,
+   "total": 14,
+   "cal": 730,
+   "protein": 53,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket boneless chicken thighs",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Cauliflower",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Tomatoes on the vine",
+     "store": "Lidl",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Friendly Farms sour cream",
+     "store": "Aldi",
+     "price": 1.75
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "4 pitas or flatbreads"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "cumin",
+    "smoked paprika",
+    "garlic powder",
+    "dried oregano",
+    "ground cinnamon",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Whisk 3 Tbsp olive oil, juice of \u00bd lemon, 3 minced garlic cloves, 2 tsp cumin, 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp oregano, \u00bc tsp cinnamon, 1 tsp salt and \u00bd tsp pepper. Toss 2 lb boneless chicken thighs in it; marinate 15 minutes (or up to overnight in the fridge).",
+    "Heat oven to 425\u00b0F. Cut 1 head cauliflower into florets and 1 lb tomatoes into wedges; toss with 1 Tbsp olive oil, \u00bd tsp cumin and salt.",
+    "Spread the chicken and vegetables on a large sheet pan (use two if crowded). Roast 25\u201330 minutes until the chicken is browned and 165\u00b0F inside and the cauliflower is tender.",
+    "Stir \u00be cup sour cream with 1 grated garlic clove, the rest of the lemon juice and a pinch of salt. Slice the chicken and serve with the vegetables, warm pitas and garlic sauce."
+   ]
+  },
+  {
+   "id": "meal-spicy-sausage-tomato-cream-rigatoni-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Spicy sausage & tomato cream rigatoni with spinach",
+   "serves": 6,
+   "total": 14,
+   "cal": 760,
+   "protein": 33,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket Italian sausage, family pack (2.5\u20133 lb)",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Land O Lakes heavy whipping cream, 32 oz",
+     "store": "ShopRite",
+     "price": 6.99
+    },
+    {
+     "item": "1 lb rigatoni"
+    },
+    {
+     "item": "5 oz baby spinach"
+    },
+    {
+     "item": "small wedge parmesan"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "onion",
+    "garlic",
+    "tomato paste",
+    "canned crushed tomatoes",
+    "Italian seasoning",
+    "red pepper flakes",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Boil 1 lb rigatoni in well-salted water until al dente; save 1 cup pasta water before draining.",
+    "Meanwhile, brown 1\u00bd lb Italian sausage (casings removed) in a large deep skillet with 1 tsp olive oil over medium-high, breaking it up, until 160\u00b0F, about 8 minutes. Spoon off all but 1 Tbsp fat.",
+    "Add 1 diced onion and cook 4 minutes. Stir in 5 minced garlic cloves, 2 Tbsp tomato paste, 2 tsp Italian seasoning and \u00bd tsp red pepper flakes for 1 minute, then 1 can (28 oz) crushed tomatoes; simmer 10 minutes.",
+    "Stir in \u00bd cup heavy cream and the spinach until wilted. Add the pasta and \u00bd cup grated parmesan, loosen with pasta water until glossy, and season with salt and pepper."
+   ]
+  },
+  {
+   "id": "meal-chili-lime-chicken-burrito-bowls-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Chili-lime chicken burrito bowls with avocado, pickled onions & lime crema",
+   "serves": 4,
+   "total": 13,
+   "cal": 680,
+   "protein": 50,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket chicken breast tenders",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Hass avocados",
+     "store": "ShopRite",
+     "price": 0.79
+    },
+    {
+     "item": "Friendly Farms sour cream",
+     "store": "Aldi",
+     "price": 1.75
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "1 red onion"
+    },
+    {
+     "item": "1 can black beans"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "chili powder",
+    "cumin",
+    "garlic powder",
+    "smoked paprika",
+    "honey",
+    "white vinegar",
+    "sugar",
+    "white rice",
+    "salt"
+   ],
+   "steps": [
+    "Quick-pickle the onion: thinly slice \u00bd red onion and cover with \u2153 cup white vinegar, \u2153 cup hot water, 1 tsp sugar and \u00bd tsp salt. Start 1 cup rice.",
+    "Toss 1\u00bd lb chicken tenders with 2 Tbsp oil, juice of 1 lime, 2 tsp chili powder, 1 tsp cumin, 1 tsp garlic powder, \u00bd tsp smoked paprika, 1 tsp honey and \u00be tsp salt.",
+    "Cook the chicken in a hot skillet over medium-high 3\u20134 minutes per side until charred and 165\u00b0F; rest 3 minutes, then slice. Warm the drained black beans with a pinch of cumin and salt.",
+    "Stir \u00bd cup sour cream with the juice of \u00bd lime and a pinch of salt. Build bowls of rice, beans, chicken, sliced avocado, pickled onions, cilantro and crema, with lime wedges."
+   ]
+  },
+  {
+   "id": "meal-philly-cheesesteaks-peppers-onions-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlicky Philly cheesesteaks with peppers & onions",
+   "serves": 5,
+   "total": 16,
+   "cal": 830,
+   "protein": 38,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Philly Gourmet frozen sliced sandwich steaks, 14 ct (21 oz)",
+     "store": "Lidl",
+     "price": 4.99
+    },
+    {
+     "item": "Birds Eye Steamfresh frozen vegetables, 10\u201316 oz",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "5 hoagie rolls"
+    },
+    {
+     "item": "6 slices provolone"
+    },
+    {
+     "item": "1 green bell pepper"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "onion",
+    "garlic powder",
+    "Worcestershire sauce",
+    "black pepper",
+    "salt"
+   ],
+   "steps": [
+    "Heat 1 Tbsp oil in a large skillet or griddle over medium-high. Cook 2 sliced onions and the sliced bell pepper with a pinch of salt 8\u201310 minutes until soft and browned; move to one side.",
+    "Add the frozen sandwich steaks (all 14) in batches and cook 1\u20132 minutes per side, chopping them with a spatula as they cook. Season with 1 tsp garlic powder, 1 Tbsp Worcestershire and plenty of pepper, then mix with the onions and peppers.",
+    "Divide into 5 piles, lay the provolone on top and cover 1 minute to melt. Meanwhile, toast the split rolls.",
+    "Scoop each pile into a roll. Steam 2 bags Steamfresh vegetables in the microwave per the package and season with salt and pepper for the side."
+   ]
+  },
+  {
+   "id": "meal-coconut-curry-cauliflower-sweet-potato-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Coconut curry with cauliflower, sweet potato & chickpeas (meatless)",
+   "serves": 4,
+   "total": 10,
+   "cal": 630,
+   "protein": 15,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Cauliflower",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Sweet potatoes",
+     "store": "Aldi",
+     "price": 0.65
+    },
+    {
+     "item": "Tomatoes on the vine",
+     "store": "Lidl",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "1 can coconut milk"
+    },
+    {
+     "item": "1 can chickpeas"
+    },
+    {
+     "item": "thumb of fresh ginger"
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "onion",
+    "garlic",
+    "curry powder",
+    "cumin",
+    "red pepper flakes",
+    "honey",
+    "soy sauce",
+    "white rice",
+    "salt"
+   ],
+   "steps": [
+    "Start 1 cup rice. Heat 1 Tbsp oil in a large pot over medium; cook 1 diced onion 5 minutes. Add 4 minced garlic cloves, 1 Tbsp grated ginger, 2 Tbsp curry powder, 1 tsp cumin and \u00bc tsp red pepper flakes; stir 1 minute.",
+    "Add 2 chopped tomatoes and cook 2 minutes until they break down. Stir in 1 lb sweet potatoes (\u00bd-inch cubes), 1 can coconut milk, \u00bd cup water, 1 tsp salt and 1 Tbsp soy sauce.",
+    "Cover and simmer 10 minutes. Add 1 head cauliflower in small florets and the drained chickpeas; simmer covered 10\u201312 minutes more until everything is tender.",
+    "Finish with 1 tsp honey and the juice of the lime; taste for salt. Serve over rice topped with cilantro."
+   ]
+  },
+  {
+   "id": "meal-honey-mustard-pork-tenderloin-smashed-potatoes-nov29",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Honey-mustard pork tenderloin with crispy smashed potatoes & Brussels sprouts",
+   "serves": 4,
+   "total": 10,
+   "cal": 540,
+   "protein": 36,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Smithfield seasoned pork tenderloin (garlic or cracked pepper), 19.2 oz",
+     "store": "Lidl",
+     "price": 4.99
+    },
+    {
+     "item": "Russet potatoes, bag",
+     "store": "Aldi",
+     "price": 3.49
+    },
+    {
+     "item": "Brussels sprouts",
+     "store": "Aldi",
+     "price": 1.99
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "Dijon mustard",
+    "honey",
+    "apple cider vinegar",
+    "dried thyme",
+    "garlic powder",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Boil 2 lb russets (cut into 2-inch chunks) in salted water 12 minutes until just tender; drain and let steam dry. Heat oven to 425\u00b0F.",
+    "Oil a sheet pan with 2 Tbsp olive oil. Smash the potatoes flat with a glass, add 1 lb halved Brussels sprouts, drizzle with 1 Tbsp oil, sprinkle with garlic powder, salt and pepper, and roast 30\u201335 minutes, flipping once, until crisp.",
+    "Whisk 2 Tbsp Dijon, 2 Tbsp honey, 1 Tbsp cider vinegar and \u00bd tsp thyme. Sear the 19.2 oz pork tenderloin in an oven-safe skillet with 1 Tbsp butter until browned all over, about 6 minutes.",
+    "Brush with half the glaze and roast alongside the potatoes 12\u201315 minutes until 145\u00b0F inside. Rest 5 minutes, slice and spoon over the remaining glaze and pan juices."
+   ]
+  },
+  {
+   "id": "meal-blackened-cod-brussels-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Blackened cod with lemon-garlic butter & crispy Brussels sprouts",
+   "serves": 4,
+   "total": 18,
+   "cal": 490,
+   "protein": 38,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Fish Market wild-caught skinless cod fillets",
+     "store": "Lidl",
+     "price": 8.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Brussels sprouts, 1 lb",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "parsley (optional)"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "butter",
+    "garlic",
+    "smoked paprika",
+    "garlic powder",
+    "onion powder",
+    "dried thyme",
+    "dried oregano",
+    "cayenne or chili powder",
+    "brown sugar",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Start 1 cup rice. Heat oven to 425\u00b0F. Toss 1 lb halved Brussels sprouts with 1 Tbsp oil and salt; roast 20 minutes until browned.",
+    "Mix the blackening spice: 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp onion powder, 1 tsp thyme, \u00bd tsp oregano, \u00bc\u2013\u00bd tsp cayenne, \u00bd tsp brown sugar, 1 tsp salt and \u00bd tsp pepper. Pat 1\u00bd lb cod dry and coat all over.",
+    "Heat 1 Tbsp oil in a large skillet over medium-high until shimmering. Cook the cod 3\u20134 minutes per side until dark and crusty and 145\u00b0F inside; move to plates.",
+    "Lower the heat, melt 3 Tbsp butter with 2 minced garlic cloves for 30 seconds, then add the juice of \u00bd lemon. Spoon over the cod and Brussels sprouts; serve with rice and lemon wedges."
+   ]
+  },
+  {
+   "id": "meal-creamy-lemon-garlic-chicken-pasta-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Creamy lemon-garlic chicken with spinach over pasta",
+   "serves": 5,
+   "total": 13,
+   "cal": 670,
+   "protein": 57,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Butcher's Specialty boneless skinless chicken breast, family size",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Half & half, 32 oz",
+     "store": "Lidl",
+     "price": 1.79
+    },
+    {
+     "item": "Shredded cheese, 6\u20138 oz",
+     "store": "Lidl",
+     "price": 1.5
+    },
+    {
+     "item": "12 oz pasta"
+    },
+    {
+     "item": "5 oz baby spinach"
+    },
+    {
+     "item": "1 lemon"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "garlic",
+    "flour",
+    "Italian seasoning",
+    "red pepper flakes",
+    "chicken bouillon",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Cook 12 oz pasta in salted water; save \u00bd cup pasta water. Slice 2 lb chicken breasts in half horizontally and season with 1 tsp Italian seasoning, salt and pepper.",
+    "Heat 1 Tbsp olive oil in a large skillet over medium-high; sear the chicken 4\u20135 minutes per side until golden and 165\u00b0F. Rest on a board.",
+    "Lower the heat to medium. Melt 1 Tbsp butter, add 5 minced garlic cloves and \u00bc tsp red pepper flakes for 30 seconds, then 1 Tbsp flour for 1 minute. Whisk in 1 cup half & half and \u00bd cup water with 1 tsp bouillon; simmer 3 minutes until thick.",
+    "Stir in 1 cup shredded Italian cheese, the zest of the lemon and 2 Tbsp juice, then the spinach until wilted. Toss with the pasta (add pasta water as needed), slice the chicken on top and spoon over extra sauce."
+   ]
+  },
+  {
+   "id": "meal-citrus-pork-carnitas-tacos-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Citrus-cumin pork carnitas tacos with quick-pickled onions",
+   "serves": 6,
+   "total": 16,
+   "cal": 700,
+   "protein": 42,
+   "week": "2026-11-29",
+   "ingredients": [
+    {
+     "item": "Smithfield boneless pork shoulder picnic roast",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Sweet yellow onions, 3 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "1 orange"
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "18 corn tortillas"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "garlic",
+    "cumin",
+    "chili powder",
+    "dried oregano",
+    "garlic powder",
+    "chicken broth",
+    "apple cider vinegar",
+    "sugar",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 325\u00b0F. Cut 3 lb boneless pork shoulder into 2-inch chunks; rub with 2 tsp cumin, 2 tsp chili powder, 1 tsp oregano, 1 tsp garlic powder, 2 tsp salt and 1 tsp pepper.",
+    "Put the pork in a Dutch oven with 1 quartered onion, 6 smashed garlic cloves, the juice of the orange and 1 lime, and \u00bd cup broth. Cover and braise 2\u00bd hours until it falls apart when pressed with a fork (well past 145\u00b0F).",
+    "Meanwhile, pickle 1 thinly sliced onion in \u00bd cup cider vinegar, \u00bd cup hot water, 1 Tbsp sugar and 1 tsp salt.",
+    "Shred the pork, toss with 1 Tbsp oil and \u00bd cup of the cooking juices, spread on a sheet pan and broil 4\u20136 minutes until the edges crisp. Serve in warm tortillas with pickled onions, cilantro and lime wedges."
+   ]
+  },
+  {
    "id": "meal-sweet-chili-lime-wings-sesame-carrots-nov25",
    "kind": "meal",
    "type": "Dinner",
