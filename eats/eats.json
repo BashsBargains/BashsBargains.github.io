@@ -1,5 +1,5 @@
 {
- "updated": 1795690438320,
+ "updated": 1796036000470,
  "deals": [
   {
    "id": "popeyes-monday-free-wings",
@@ -41,25 +41,6 @@
    "linkText": "See McDonald's deals",
    "official": true,
    "checked": "2026-11-19"
-  },
-  {
-   "id": "wawa-fall-iced-espresso-3",
-   "chain": "Wawa",
-   "cat": "Coffee",
-   "offer": "All iced espresso and matcha drinks from $3",
-   "how": "Through Nov 29, every Wawa iced espresso and matcha drink starts at $3, including the fall flavors and the new holiday drinks. Bigger sizes and add-ons like cold foam cost more. Smoothies and hot chocolate aren't included.",
-   "where": [
-    "In store"
-   ],
-   "code": "",
-   "ask": "No code. Just order at the kiosk or counter.",
-   "ends": "2026-11-29",
-   "link": "https://www.wawa.com/menu/promotions",
-   "linkText": "See Wawa's deals",
-   "official": false,
-   "checked": "2026-11-19",
-   "src": "NACS (convenience.org)",
-   "srcUrl": "https://convenience.org/stay-current/news/2026/september/11/wawa-brings-back-pumpkin-and-s%E2%80%99mores-coffee"
   },
   {
    "id": "wendys-wed-nuggets",
