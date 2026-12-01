@@ -1,6 +1,18 @@
 {
- "updated": 1796121525773,
+ "updated": 1796121594199,
  "deals": [
+  {
+   "id": "web-wild-fable-pullon-shorts-target-20261201",
+   "item": "Wild Fable Women's Low-Rise Pull-On Shorts",
+   "store": "Target",
+   "price": 6,
+   "was": 12,
+   "notes": "Online clearance at half off; sizes and colors vary.",
+   "at": 1796121594199,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
+  },
   {
    "id": "web-olay-regenerist-ultra-rich-20261201",
    "item": "Olay Regenerist Ultra Rich Face Moisturizer (1.7 oz)",
@@ -175,7 +187,7 @@
    "notes": "White or black; free shipping.",
    "at": 1796109720000,
    "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20438205-men-s-large-adidas-classic-cushioned-roller-6-pack-crew-socks-white-or-black-free-shipping-free-shipping-8-40"
+   "srcUrl": "https://slickdeals.net/f/20438205-men-s-large-adidas-classic-cushioned-roller-6-pack-crew-socks-white-or-black-free-shipping-8-40"
   },
   {
    "id": "web-crocs-yukon-vista-20261201",
