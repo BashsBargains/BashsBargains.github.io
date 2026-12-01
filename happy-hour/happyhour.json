@@ -1,5 +1,5 @@
 {
- "updated": 1793542507209,
+ "updated": 1796134096821,
  "spots": [
   {
    "id": "trolley-square-oyster-house-wilmington",
@@ -30,7 +30,7 @@
    "srcUrl": "https://countylinesmagazine.com/article/happy-hour-in-downtown-wilmington-de/",
    "srcDate": "Jun 2024",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "trolley-tap-house-wilmington",
@@ -222,7 +222,7 @@
    "srcUrl": "https://www.ironhillbrewery.com/location/wilmington-de",
    "srcDate": "Nov 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "timothy-s-wilmington",
@@ -254,7 +254,7 @@
    "srcUrl": "https://countylinesmagazine.com/article/happy-hour-in-downtown-wilmington-de/",
    "srcDate": "Jun 2024",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "del-pez-gastropub-riverfront-wilmington",
@@ -517,7 +517,7 @@
    "srcUrl": "https://countylinesmagazine.com/article/happy-hour-in-downtown-wilmington-de/",
    "srcDate": "Jun 2024",
    "official": false,
-   "checked": "2026-10-12"
+   "checked": "2026-12-01"
   },
   {
    "id": "klondike-kate-s-newark",
@@ -550,7 +550,7 @@
    "srcUrl": "https://www.klondikekates.com/news-item/happy-hour-discover-the-best-deals-in-newark/",
    "srcDate": "Oct 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "santa-fe-mexican-grill-newark",
@@ -617,7 +617,7 @@
    "srcUrl": "https://www.homegrowncafe.com/menus/",
    "srcDate": "Oct 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "main-event-christiana-new-castle",
@@ -868,7 +868,7 @@
    "srcUrl": "https://northeasttimes.com/2026/07/30/the-best-bar-happy-hours-in-northeast-philadelphia-for-2026/",
    "srcDate": "Jul 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "osteria-philadelphia",
@@ -914,7 +914,7 @@
    "srcUrl": "https://northeasttimes.com/2026/07/30/the-best-bar-happy-hours-in-northeast-philadelphia-for-2026/",
    "srcDate": "Jul 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "han-dynasty-old-city-philadelphia",
@@ -957,7 +957,7 @@
    "srcUrl": "https://northeasttimes.com/2026/07/30/the-best-bar-happy-hours-in-northeast-philadelphia-for-2026/",
    "srcDate": "Jul 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "double-knot-philadelphia",
@@ -991,7 +991,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "mcgillin-s-olde-ale-house-philadelphia",
@@ -1009,27 +1009,19 @@
       5
      ],
      "s": "17:00",
-     "e": "23:59"
-    },
-    {
-     "d": [
-      0,
-      6
-     ],
-     "s": "11:00",
-     "e": "15:00"
+     "e": "20:00"
     }
    ],
-   "whenText": "Mon–Fri 5 pm–close, Sat–Sun 11 am–3 pm",
+   "whenText": "Mon–Fri 5–8 pm",
    "deals": [
-    "$4 McGillin's house pints"
+    "Weekday food and drink specials"
    ],
-   "note": "",
-   "src": "Happy Hour Map",
-   "srcUrl": "https://www.happy-hour-map.com/cities/philadelphia",
-   "srcDate": "Jul 2026",
-   "official": false,
-   "checked": "2026-10-12"
+   "note": "Their site doesn't list happy hour prices.",
+   "src": "McGillin's Olde Ale House",
+   "srcUrl": "https://mcgillins.com/monthly_special/generic-info",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
   },
   {
    "id": "yards-brewing-company-philadelphia",
@@ -1062,7 +1054,7 @@
    "srcUrl": "https://yardsbrewing.com/pages/taproom",
    "srcDate": "Nov 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "love-city-brewing-philadelphia",
@@ -1085,15 +1077,14 @@
    ],
    "whenText": "Mon–Fri 4–6 pm",
    "deals": [
-    "$4 core pints",
-    "$7 wine"
+    "$2 off all draft beers"
    ],
    "note": "",
-   "src": "Happy Hour Map",
-   "srcUrl": "https://www.happy-hour-map.com/cities/philadelphia",
-   "srcDate": "Jul 2026",
-   "official": false,
-   "checked": "2026-10-12"
+   "src": "Love City Brewing",
+   "srcUrl": "https://lovecity.squarespace.com/new-index",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
   },
   {
    "id": "craft-hall-philadelphia",
@@ -1185,7 +1176,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "pizzeria-vetri-philadelphia",
@@ -1245,7 +1236,7 @@
    "srcUrl": "https://www.happy-hour-map.com/cities/philadelphia",
    "srcDate": "Jul 2026",
    "official": false,
-   "checked": "2026-10-12"
+   "checked": "2026-12-01"
   },
   {
    "id": "con-murphy-s-philadelphia",
@@ -1736,7 +1727,7 @@
    "srcUrl": "https://firebirdsrestaurants.com/collegeville",
    "srcDate": "Oct 2026",
    "official": true,
-   "checked": "2026-10-15"
+   "checked": "2026-12-01"
   },
   {
    "id": "dave-busters-plymouth-meeting",
@@ -1809,7 +1800,7 @@
    "srcUrl": "https://www.sullivanssteakhouse.com/king-of-prussia/",
    "srcDate": "Oct 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "city-works-kop",
@@ -1841,7 +1832,7 @@
    "srcUrl": "https://visitkop.com/latest/get-happy-at-king-of-prussias-finest-happy-hours/",
    "srcDate": "Sep 2025",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "paladar-kop",
@@ -1883,7 +1874,7 @@
    "srcUrl": "https://visitkop.com/latest/get-happy-at-king-of-prussias-finest-happy-hours/",
    "srcDate": "Sep 2025",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "pizzeria-vetri-kop",
@@ -1916,7 +1907,7 @@
    "srcUrl": "https://visitkop.com/latest/get-happy-at-king-of-prussias-finest-happy-hours/",
    "srcDate": "Sep 2025",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "bartaco-kop",
@@ -1949,7 +1940,7 @@
    "srcUrl": "https://visitkop.com/latest/get-happy-at-king-of-prussias-finest-happy-hours/",
    "srcDate": "Sep 2025",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "screwballs-kop",
@@ -2870,7 +2861,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "cantina-los-caballitos-philadelphia",
@@ -2911,7 +2902,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "the-international-philadelphia",
@@ -2943,7 +2934,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "village-whiskey-philadelphia",
@@ -2959,26 +2950,25 @@
       2,
       3,
       4,
-      5,
-      6
+      5
      ],
      "s": "16:00",
      "e": "18:00"
     }
    ],
-   "whenText": "Daily 4–6 pm",
+   "whenText": "Sun–Fri 4–6 pm",
    "deals": [
     "$3 mystery beer",
     "$7 wine",
     "$8 cocktails",
     "$5 snacks"
    ],
-   "note": "",
-   "src": "The Infatuation",
-   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
-   "srcDate": "Apr 2026",
-   "official": false,
-   "checked": "2026-11-01"
+   "note": "Times from their own site; prices from The Infatuation (Apr 2026).",
+   "src": "Village Whiskey",
+   "srcUrl": "https://www.villagewhiskey.com/about/",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
   },
   {
    "id": "pearl-mary-oyster-bar-philadelphia",
@@ -3013,7 +3003,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "kelliann-s-philadelphia",
@@ -3046,7 +3036,7 @@
    "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
    "srcDate": "Apr 2026",
    "official": false,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "bahama-breeze-kop",
@@ -3122,7 +3112,7 @@
    "srcUrl": "https://www.redrobin.com/locations/de/newark/christiana-657",
    "srcDate": "Nov 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
   },
   {
    "id": "red-robin-brandywine-wilmington",
@@ -3153,7 +3143,374 @@
    "srcUrl": "https://www.redrobin.com/locations/de/wilmington/brandywine-town-center-658",
    "srcDate": "Nov 2026",
    "official": true,
-   "checked": "2026-11-01"
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "millers-ale-house-lansdale",
+   "name": "Miller's Ale House (Montgomeryville)",
+   "area": "Montco",
+   "city": "Lansdale",
+   "addr": "751 Horsham Rd",
+   "zip": "19446",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "s": "15:00",
+     "e": "18:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "s": "15:00",
+     "e": "17:00"
+    }
+   ],
+   "whenText": "Mon–Thu 3–6 pm, Fri 3–5 pm",
+   "deals": [
+    "$3 select domestic drafts",
+    "$4 select seltzers and margaritas",
+    "$5 select cocktails and wine",
+    "$6 select premium cocktails"
+   ],
+   "note": "",
+   "src": "Miller's Ale House",
+   "srcUrl": "https://millersalehouse.com/locations/montgomeryville-pa",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "millers-ale-house-plymouth-meeting",
+   "name": "Miller's Ale House (Plymouth Meeting)",
+   "area": "Montco",
+   "city": "Plymouth Meeting",
+   "addr": "500 W Germantown Pike",
+   "zip": "19462",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "s": "15:00",
+     "e": "18:00"
+    },
+    {
+     "d": [
+      5
+     ],
+     "s": "15:00",
+     "e": "17:00"
+    }
+   ],
+   "whenText": "Mon–Thu 3–6 pm, Fri 3–5 pm",
+   "deals": [
+    "$3 select domestic drafts",
+    "$4 select seltzers and margaritas",
+    "$5 select cocktails and wine",
+    "$6 select premium cocktails"
+   ],
+   "note": "",
+   "src": "Miller's Ale House",
+   "srcUrl": "https://millersalehouse.com/locations/plymouth-meeting/",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "world-of-beer-exton",
+   "name": "World of Beer (Exton)",
+   "area": "Montco",
+   "city": "Exton",
+   "addr": "102 Main St, Ste 100",
+   "zip": "19341",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "15:30",
+     "e": "18:30"
+    }
+   ],
+   "whenText": "Mon–Fri 3:30–6:30 pm",
+   "deals": [
+    "$4 and $5 select drafts",
+    "$7 select spirits and wines",
+    "$7 select shareable plates"
+   ],
+   "note": "Dine-in only.",
+   "src": "World of Beer",
+   "srcUrl": "https://worldofbeer.com/locations/exton/food/daily-specials/",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "iron-hill-brewery-huntingdon-valley",
+   "name": "Iron Hill Brewery (Huntingdon Valley)",
+   "area": "Montco",
+   "city": "Huntingdon Valley",
+   "addr": "785 Huntingdon Pike",
+   "zip": "19006",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "16:00",
+     "e": "18:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "s": "14:00",
+     "e": "16:00"
+    }
+   ],
+   "whenText": "Mon–Fri 4–6 pm, Sat–Sun 2–4 pm",
+   "deals": [
+    "$2 off beer, wine and cocktails",
+    "$7 bar bites"
+   ],
+   "note": "Times are from Iron Hill's chain-wide menu page, not this location's page.",
+   "src": "Iron Hill Brewery",
+   "srcUrl": "https://ironhillbrewery.com/menu/best-food-menu",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "sullivans-steakhouse-wilmington",
+   "name": "Sullivan's Steakhouse (Wilmington)",
+   "area": "Wilmington",
+   "addr": "5525 Concord Pike",
+   "zip": "19803",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "s": "15:00",
+     "e": "18:00"
+    }
+   ],
+   "whenText": "Mon–Thu 3–6 pm",
+   "deals": [
+    "Happy hour bar bites",
+    "Martinis and craft cocktails"
+   ],
+   "note": "Their page doesn't list happy hour prices.",
+   "src": "Sullivan's Steakhouse",
+   "srcUrl": "https://sullivanssteakhouse.com/wilmington",
+   "srcDate": "Dec 2026",
+   "official": true,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "yanaga-kappo-izakaya-philadelphia",
+   "name": "Yanaga Kappo Izakaya",
+   "area": "Philadelphia",
+   "addr": "637 N 3rd St",
+   "zip": "19123",
+   "when": [
+    {
+     "d": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "s": "16:00",
+     "e": "18:00"
+    }
+   ],
+   "whenText": "Tue–Sun 4–6 pm",
+   "deals": [
+    "$6 beers",
+    "$9 wine",
+    "$12 rotating cocktail",
+    "Small plates $3–$12"
+   ],
+   "note": "Northern Liberties.",
+   "src": "The Infatuation",
+   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
+   "srcDate": "Apr 2026",
+   "official": false,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "solar-myth-philadelphia",
+   "name": "Solar Myth",
+   "area": "Philadelphia",
+   "addr": "1131 S Broad St",
+   "zip": "19147",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "16:00",
+     "e": "18:00"
+    },
+    {
+     "d": [
+      0,
+      6
+     ],
+     "s": "12:00",
+     "e": "14:00"
+    }
+   ],
+   "whenText": "Mon–Fri 4–6 pm, Sat–Sun noon–2 pm",
+   "deals": [
+    "$1 off draft beer",
+    "$2 off draft wine by the glass",
+    "$6 off wine carafes"
+   ],
+   "note": "South Broad, near East Passyunk.",
+   "src": "The Infatuation",
+   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
+   "srcDate": "Apr 2026",
+   "official": false,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "the-sidecar-bar-grille-philadelphia",
+   "name": "The Sidecar Bar & Grille",
+   "area": "Philadelphia",
+   "addr": "2201 Christian St",
+   "zip": "19146",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "16:00",
+     "e": "18:00"
+    },
+    {
+     "d": [
+      4,
+      5
+     ],
+     "s": "22:00",
+     "e": "23:59"
+    }
+   ],
+   "whenText": "Mon–Fri 4–6 pm, Thu–Fri 10 pm–midnight",
+   "deals": [
+    "$4 drafts",
+    "$2.50 cans",
+    "$6 wine",
+    "$10 burger and beer",
+    "$6 wings",
+    "$5 pizza slices"
+   ],
+   "note": "Graduate Hospital.",
+   "src": "The Infatuation",
+   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
+   "srcDate": "Apr 2026",
+   "official": false,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "la-chinesca-philadelphia",
+   "name": "La Chinesca",
+   "area": "Philadelphia",
+   "addr": "1036 Spring Garden St",
+   "zip": "19123",
+   "when": [
+    {
+     "d": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "16:00",
+     "e": "18:00"
+    }
+   ],
+   "whenText": "Sun–Fri 4–6 pm",
+   "deals": [
+    "$3 Tecates",
+    "$8 tequila + Tecate",
+    "$8 wine",
+    "$7–$9 cocktails",
+    "$3–$7 snacks"
+   ],
+   "note": "Spring Garden.",
+   "src": "The Infatuation",
+   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
+   "srcDate": "Apr 2026",
+   "official": false,
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "tamalex-bar-grill-philadelphia",
+   "name": "Tamalex Bar & Grill",
+   "area": "Philadelphia",
+   "addr": "122 Lombard St",
+   "zip": "19147",
+   "when": [
+    {
+     "d": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "s": "16:00",
+     "e": "19:00"
+    }
+   ],
+   "whenText": "Mon–Fri 4–7 pm",
+   "deals": [
+    "$10 margaritas, mojitos and sangria",
+    "$1 off beer",
+    "$2 off wine"
+   ],
+   "note": "Society Hill.",
+   "src": "The Infatuation",
+   "srcUrl": "https://www.theinfatuation.com/philadelphia/guides/best-happy-hours-philadelphia",
+   "srcDate": "Apr 2026",
+   "official": false,
+   "checked": "2026-12-01"
   }
  ]
 }
