@@ -1,1 +1,122 @@
-{"updated":0,"offers":[]}
+{
+ "updated": 1796244644040,
+ "offers": [
+  {
+   "id": "woot-mario-wonder-20261202",
+   "title": "Super Mario Bros. Wonder (Nintendo Switch)",
+   "price": 37.59,
+   "was": 60,
+   "cond": "",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://slickdeals.net/f/20458281",
+   "start": "2026-12-02T10:31:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20458281",
+   "notes": "Code SUPER20 at checkout ($46.99 before it). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-mario-kart8-20261201",
+   "title": "Mario Kart 8 Deluxe (Nintendo Switch)",
+   "price": 34.79,
+   "was": 60,
+   "cond": "",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-79-woot",
+   "start": "2026-12-01T10:51:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-79-woot",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-nordvpn-1yr-20261201",
+   "title": "NordVPN Standard, 1 year, 10 devices (digital code)",
+   "price": 19.99,
+   "was": 70,
+   "cond": "New",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99",
+   "start": "2026-12-01T09:58:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99",
+   "notes": "Delivered digitally."
+  },
+  {
+   "id": "woot-jansport-crosstown-20261201",
+   "title": "JanSport Cross Town 26L daypack (new Woot customers only)",
+   "price": 2,
+   "was": 40,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://slickdeals.net/f/20459181-new-woot-members-26l-jansport-cross-town-12-daypack-backpack-1-99-free-shipping-w-prime",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-09T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20459181-new-woot-members-26l-jansport-cross-town-12-daypack-backpack-1-99-free-shipping-w-prime",
+   "notes": "Only if you've never bought on Woot. Needs the coupon code on the deal post. One per customer. Free shipping with Prime."
+  },
+  {
+   "id": "woot-liquidation-sale-20261201",
+   "title": "Woot Liquidation Sale (up to 80% off home, electronics, tools & more)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
+   "notes": "Holiday overstock clearance. Free shipping with Prime."
+  },
+  {
+   "id": "woot-refurb-iphones-20261201",
+   "title": "Refurbished Apple iPhones, Grade A (iPhone 14 from $255, iPhone 15 $410)",
+   "price": 255,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-19T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
+   "notes": "Grade A with replaced parts and a 90-day warranty. Free shipping with Prime."
+  },
+  {
+   "id": "woot-christmas-decor-20261201",
+   "title": "Woot Christmas decor & lights sale (up to 86% off; prelit tree $60)",
+   "price": 60,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Holiday"
+   ],
+   "url": "https://www.dealnews.com/Christmas-Decor-Lighting-Deals-at-Woot-Up-to-86-off-free-shipping-w-Prime/22455104.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-14T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Christmas-Decor-Lighting-Deals-at-Woot-Up-to-86-off-free-shipping-w-Prime/22455104.html",
+   "notes": "String lights, inflatables, trees and wreaths from National Tree Company, Twinkly and Sunline. Free shipping with Prime."
+  }
+ ]
+}
