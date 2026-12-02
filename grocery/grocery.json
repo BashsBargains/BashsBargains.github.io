@@ -1,113 +1,117 @@
 {
- "updated": 1795949667969,
+ "updated": 1796209461038,
  "stores": [
   {
    "id": "aldi",
    "name": "Aldi",
    "kind": "deals",
-   "adStart": "2026-11-25",
-   "adEnd": "2026-12-01",
-   "adNote": "Thanksgiving week ad \u00b7 new ad every Wednesday",
+   "adStart": "2026-12-02",
+   "adEnd": "2026-12-08",
+   "adNote": "Holiday week ad \u00b7 new ad every Wednesday",
    "adUrl": "https://www.aldi.us/store/aldi/pages/weekly-specials",
-   "src": "Weekly Ad Hunters",
-   "srcUrl": "https://weeklyadhunters.com/aldi-weekly-ad/",
-   "checked": "2026-11-25",
+   "src": "Aldi Reviewer",
+   "srcUrl": "https://www.aldireviewer.com/this-week-at-aldi-the-aldi-weekly-ad-for-december-2-2026/",
+   "checked": "2026-12-02",
    "deals": [
     {
-     "id": "aldi-wings-nov25",
-     "item": "Mega pack fresh chicken wings",
+     "id": "aldi-pork-butt-dec2",
+     "item": "Smithfield boneless pork shoulder butt roast",
      "price": 1.59,
      "unit": "/lb",
-     "stockup": true,
-     "cat": "Meat"
+     "notes": "One listing shows $1.99/lb; check your store's tag",
+     "cat": "Meat",
+     "stockup": true
     },
     {
-     "id": "aldi-pork-belly-nov25",
-     "item": "Fresh pork belly",
-     "price": 1.99,
-     "notes": "Check the shelf tag for per-lb pricing",
-     "cat": "Meat"
-    },
-    {
-     "id": "aldi-sausage-nov25",
-     "item": "Bulk mild Italian sausage",
-     "price": 3.29,
-     "cat": "Meat"
-    },
-    {
-     "id": "aldi-half-ham-nov25",
-     "item": "Appleton Farms spiral-sliced half ham",
-     "price": 2.19,
+     "id": "aldi-drumsticks-dec2",
+     "item": "Perdue chicken drumsticks, value pack",
+     "price": 0.79,
      "unit": "/lb",
+     "cat": "Meat",
+     "stockup": true
+    },
+    {
+     "id": "aldi-ground-beef-dec2",
+     "item": "73/27 ground beef chub, 5 lb",
+     "price": 13.95,
+     "notes": "About $2.79/lb",
+     "cat": "Meat",
+     "stockup": true
+    },
+    {
+     "id": "aldi-thighs-dec2",
+     "item": "One Fine Chicken boneless skinless chicken thighs, family pack",
+     "price": 2.29,
+     "unit": "/lb",
+     "notes": "Some listings say this starts Wed 12/9",
      "cat": "Meat"
     },
     {
-     "id": "aldi-turkey-nov25",
-     "item": "Frozen whole turkey",
-     "price": 1.27,
-     "unit": "/lb",
+     "id": "aldi-wings-dec2",
+     "item": "Buffalo party pack chicken wings, 40 oz",
+     "price": 4.99,
      "cat": "Frozen"
     },
     {
-     "id": "aldi-sweet-potatoes-nov25",
-     "item": "Sweet potatoes",
-     "price": 0.65,
-     "notes": "Check whether priced each or per lb",
-     "cat": "Produce"
+     "id": "aldi-lobster-dec2",
+     "item": "Specially Selected wild cold-water lobster tails, 8 oz",
+     "price": 13.99,
+     "cat": "Frozen"
     },
     {
-     "id": "aldi-brussels-nov25",
-     "item": "Brussels sprouts",
-     "price": 1.99,
-     "cat": "Produce"
-    },
-    {
-     "id": "aldi-carrots-nov25",
-     "item": "Baby peeled carrots",
+     "id": "aldi-squash-dec2",
+     "item": "Butternut or spaghetti squash",
      "price": 0.89,
+     "unit": "/lb",
      "cat": "Produce"
     },
     {
-     "id": "aldi-russets-nov25",
-     "item": "Russet potatoes, bag",
+     "id": "aldi-zucchini-dec2",
+     "item": "Zucchini",
+     "price": 1.39,
+     "unit": "/lb",
+     "cat": "Produce"
+    },
+    {
+     "id": "aldi-blackberries-dec2",
+     "item": "Blackberries, 6 oz",
+     "price": 1.49,
+     "cat": "Produce"
+    },
+    {
+     "id": "aldi-oranges-dec2",
+     "item": "California navel oranges, 4 lb bag",
+     "price": 2.69,
+     "cat": "Produce"
+    },
+    {
+     "id": "aldi-mandarins-dec2",
+     "item": "California mandarins, 3 lb bag",
+     "price": 2.69,
+     "cat": "Produce"
+    },
+    {
+     "id": "aldi-apples-dec2",
+     "item": "Granny Smith apples, 3 lb bag",
+     "price": 2.99,
+     "cat": "Produce"
+    },
+    {
+     "id": "aldi-cream-cheese-dec2",
+     "item": "Happy Farms cream cheese or Neufch\u00e2tel, 8 oz",
+     "price": 1.45,
+     "cat": "Dairy"
+    },
+    {
+     "id": "aldi-roast-veg-dec2",
+     "item": "Season's Choice balsamic & honey roasted vegetable blend, 15 oz",
      "price": 3.49,
-     "cat": "Produce"
+     "cat": "Frozen"
     },
     {
-     "id": "aldi-butter-nov25",
-     "item": "Countryside Creamery butter quarters, 1 lb",
-     "price": 1.99,
-     "stockup": true,
-     "cat": "Dairy"
-    },
-    {
-     "id": "aldi-sour-cream-nov25",
-     "item": "Friendly Farms sour cream",
-     "price": 1.75,
-     "cat": "Dairy"
-    },
-    {
-     "id": "aldi-cream-nov25",
-     "item": "Friendly Farms heavy whipping cream",
-     "price": 4.35,
-     "cat": "Dairy"
-    },
-    {
-     "id": "aldi-hawaiian-rolls-nov25",
-     "item": "L'oven Fresh Hawaiian sweet rolls, 12 ct",
-     "price": 1.99,
-     "cat": "Bakery"
-    },
-    {
-     "id": "aldi-pumpkin-nov25",
-     "item": "Canned pumpkin",
-     "price": 0.99,
-     "cat": "Pantry"
-    },
-    {
-     "id": "aldi-peas-nov25",
-     "item": "Season's Choice steamable frozen peas",
-     "price": 0.95,
+     "id": "aldi-lasagna-dec2",
+     "item": "Bremer party-size lasagna, 84 oz",
+     "price": 12.99,
      "cat": "Frozen"
     }
    ]
@@ -116,136 +120,28 @@
    "id": "lidl",
    "name": "Lidl",
    "kind": "deals",
-   "adStart": "2026-11-27",
-   "adEnd": "2026-12-01",
-   "adNote": "Black Friday week ad, Fri 11/27\u2013Tue 12/1 \u00b7 many prices need the free Lidl Plus app",
-   "adUrl": "https://www.lidl.com/c/offers-leaflets/s10092873",
-   "src": "Lidl Weekly",
-   "srcUrl": "https://www.lidlweekly.com/",
-   "checked": "2026-11-29",
-   "couponTip": "Lidl Plus prices show up in the free Lidl Plus app; scan it at checkout.",
-   "deals": [
-    {
-     "id": "lidl-salmon-nov27",
-     "item": "Fish Market Chilean Atlantic salmon portions, skin-on, 12 oz",
-     "price": 8.99,
-     "was": 10.49,
-     "notes": "Lidl Plus app price",
-     "cat": "Meat"
-    },
-    {
-     "id": "lidl-pork-tenderloin-nov27",
-     "item": "Smithfield seasoned pork tenderloin (garlic or cracked pepper), 19.2 oz",
-     "price": 4.99,
-     "was": 6.99,
-     "notes": "Lidl Plus app price",
-     "cat": "Meat"
-    },
-    {
-     "id": "lidl-thin-chops-nov27",
-     "item": "Butcher's Specialty bone-in thin pork loin chops",
-     "price": 2.99,
-     "unit": "/lb",
-     "was": 3.25,
-     "notes": "Lidl Plus app price",
-     "cat": "Meat"
-    },
-    {
-     "id": "lidl-ground-lamb-nov27",
-     "item": "Butcher's Specialty fresh ground lamb, 1 lb",
-     "price": 6.99,
-     "was": 7.99,
-     "notes": "Lidl Plus app price",
-     "cat": "Meat"
-    },
-    {
-     "id": "lidl-philly-steaks-nov27",
-     "item": "Philly Gourmet frozen sliced sandwich steaks, 14 ct (21 oz)",
-     "price": 4.99,
-     "was": 6.65,
-     "notes": "Lidl Plus app price",
-     "cat": "Frozen"
-    },
-    {
-     "id": "lidl-perdue-wings-nov27",
-     "item": "Perdue Air Fryer Ready crispy wings, 22 oz",
-     "price": 5.99,
-     "was": 8.99,
-     "notes": "Lidl Plus app price",
-     "cat": "Frozen"
-    },
-    {
-     "id": "lidl-pizza-nov27",
-     "item": "Trattoria Alfredo thin-crust frozen pizza",
-     "price": 1.99,
-     "cat": "Frozen"
-    },
-    {
-     "id": "lidl-tomatoes-nov27",
-     "item": "Tomatoes on the vine",
-     "price": 1.49,
-     "unit": "/lb",
-     "was": 1.95,
-     "cat": "Produce"
-    },
-    {
-     "id": "lidl-cauliflower-nov27",
-     "item": "Cauliflower",
-     "price": 2.49,
-     "was": 3.15,
-     "notes": "Lidl Plus app price",
-     "cat": "Produce"
-    },
-    {
-     "id": "lidl-grapefruit-nov27",
-     "item": "Grapefruit, 5 lb bag",
-     "price": 4.49,
-     "was": 5.99,
-     "notes": "Lidl Plus app price",
-     "cat": "Produce"
-    },
-    {
-     "id": "lidl-oats-nov27",
-     "item": "Old fashioned oats, 42 oz",
-     "price": 2.49,
-     "was": 3.85,
-     "cat": "Pantry"
-    },
-    {
-     "id": "lidl-almond-milk-nov27",
-     "item": "Califia Farms almond milk, 48 oz",
-     "price": 3.49,
-     "was": 4.32,
-     "cat": "Dairy"
-    }
-   ]
-  },
-  {
-   "id": "lidl-next",
-   "name": "Lidl",
-   "kind": "deals",
    "adStart": "2026-12-02",
    "adEnd": "2026-12-08",
-   "adNote": "Next week's ad, Wed 12/2\u2013Tue 12/8 \u00b7 many prices need the Lidl Plus app",
+   "adNote": "Wed 12/2\u2013Tue 12/8 \u00b7 weekend deals Fri 12/4\u2013Sun 12/6 \u00b7 many prices need the Lidl Plus app",
    "adUrl": "https://www.lidl.com/c/offers-leaflets/s10092873",
    "src": "Lidl Weekly",
    "srcUrl": "https://www.lidlweekly.com/next-week",
-   "checked": "2026-11-29",
+   "checked": "2026-12-02",
    "couponTip": "Lidl Plus prices show up in the free Lidl Plus app; scan it at checkout.",
    "deals": [
     {
-     "id": "lidl-next-chicken-breast",
-     "item": "Butcher's Specialty boneless skinless chicken breast, family size",
+     "id": "lidl-chicken-breast-dec2",
+     "item": "Boneless skinless chicken breast, family size",
      "price": 2.49,
      "unit": "/lb",
      "was": 3.49,
      "notes": "Lidl Plus app price",
-     "stockup": true,
-     "cat": "Meat"
+     "cat": "Meat",
+     "stockup": true
     },
     {
-     "id": "lidl-next-pork-shoulder",
-     "item": "Smithfield boneless pork shoulder picnic roast",
+     "id": "lidl-pork-picnic-dec2",
+     "item": "Boneless pork shoulder picnic roast",
      "price": 2.49,
      "unit": "/lb",
      "was": 3.69,
@@ -253,8 +149,18 @@
      "cat": "Meat"
     },
     {
-     "id": "lidl-next-cod",
-     "item": "Fish Market wild-caught skinless cod fillets",
+     "id": "lidl-spareribs-dec2",
+     "item": "Smithfield pork spareribs",
+     "price": 1.69,
+     "unit": "/lb",
+     "was": 2.49,
+     "notes": "Weekend only, Fri 12/4\u2013Sun 12/6",
+     "cat": "Meat",
+     "stockup": true
+    },
+    {
+     "id": "lidl-cod-dec2",
+     "item": "Wild-caught skinless cod fillets",
      "price": 8.99,
      "unit": "/lb",
      "was": 11.99,
@@ -262,92 +168,92 @@
      "cat": "Meat"
     },
     {
-     "id": "lidl-next-ribeye",
-     "item": "Butcher's Specialty grass-fed ribeye steak, 10 oz",
+     "id": "lidl-ribeye-dec2",
+     "item": "Grass-fed ribeye steak, 10 oz",
      "price": 6.79,
      "was": 8.79,
      "notes": "Lidl Plus app price",
      "cat": "Meat"
     },
     {
-     "id": "lidl-next-bacon",
-     "item": "Dulano hickory-smoked uncured bacon, 12 oz",
+     "id": "lidl-bacon-dec2",
+     "item": "Dulano uncured bacon, 12 oz",
      "price": 3.99,
      "was": 5.29,
      "cat": "Meat"
     },
     {
-     "id": "lidl-next-wings",
-     "item": "Mountainside sriracha ranch party wings, 40 oz",
-     "price": 4.99,
-     "was": 6.99,
-     "notes": "Lidl Plus app price",
-     "cat": "Frozen"
-    },
-    {
-     "id": "lidl-next-shrimp",
-     "item": "Ocean Sea large cooked shrimp, 12 oz",
+     "id": "lidl-shrimp-dec2",
+     "item": "Ocean Sea cooked shrimp, 12 oz",
      "price": 5.99,
      "was": 7.85,
      "notes": "Lidl Plus app price",
      "cat": "Frozen"
     },
     {
-     "id": "lidl-next-brussels",
+     "id": "lidl-mussels-dec2",
+     "item": "Mussels in garlic butter sauce, 16 oz",
+     "price": 1.99,
+     "was": 2.85,
+     "notes": "Lidl Plus app price",
+     "cat": "Frozen"
+    },
+    {
+     "id": "lidl-green-beans-dec2",
+     "item": "French green beans, 1 lb",
+     "price": 2.65,
+     "was": 3.65,
+     "notes": "Lidl Plus app price",
+     "cat": "Produce"
+    },
+    {
+     "id": "lidl-brussels-dec2",
      "item": "Brussels sprouts, 1 lb",
      "price": 1.99,
      "was": 2.99,
      "cat": "Produce"
     },
     {
-     "id": "lidl-next-onions",
+     "id": "lidl-onions-dec2",
      "item": "Sweet yellow onions, 3 lb bag",
      "price": 2.49,
      "was": 3.15,
      "cat": "Produce"
     },
     {
-     "id": "lidl-next-apples",
-     "item": "Envy apples",
-     "price": 1.69,
-     "unit": "/lb",
-     "was": 2.19,
-     "cat": "Produce"
-    },
-    {
-     "id": "lidl-next-kerrygold",
-     "item": "Kerrygold Irish butter, 8 oz",
-     "price": 2.99,
-     "was": 4.68,
-     "notes": "Weekend only, Fri 12/4\u2013Sun 12/6",
-     "cat": "Dairy"
-    },
-    {
-     "id": "lidl-next-cream-cheese",
-     "item": "Milbona cream cheese, 8 oz",
-     "price": 1.33,
-     "notes": "When you buy 3; Lidl Plus app price",
-     "cat": "Dairy"
-    },
-    {
-     "id": "lidl-next-shredded-cheese",
-     "item": "Shredded cheese, 6\u20138 oz",
-     "price": 1.5,
-     "notes": "When you buy 2",
-     "cat": "Dairy"
-    },
-    {
-     "id": "lidl-next-half-half",
+     "id": "lidl-half-half-dec2",
      "item": "Half & half, 32 oz",
      "price": 1.79,
      "was": 2.39,
      "cat": "Dairy"
     },
     {
-     "id": "lidl-next-mayo",
-     "item": "Real mayonnaise, 30 oz",
-     "price": 1.99,
-     "was": 2.89,
+     "id": "lidl-shredded-cheese-dec2",
+     "item": "Shredded cheese, 6\u20138 oz",
+     "price": 1.5,
+     "notes": "When you buy 2",
+     "cat": "Dairy"
+    },
+    {
+     "id": "lidl-kerrygold-dec2",
+     "item": "Kerrygold butter, 8 oz",
+     "price": 2.99,
+     "was": 4.68,
+     "notes": "Weekend only, Fri 12/4\u2013Sun 12/6",
+     "cat": "Dairy"
+    },
+    {
+     "id": "lidl-tuna-dec2",
+     "item": "Nixe solid albacore tuna, 5 oz",
+     "price": 0.99,
+     "was": 1.59,
+     "cat": "Pantry"
+    },
+    {
+     "id": "lidl-coffee-dec2",
+     "item": "Bellarom Caf\u00e9 Barrio ground coffee, 10 oz",
+     "price": 3.49,
+     "was": 4.59,
      "cat": "Pantry"
     }
    ]
@@ -362,7 +268,7 @@
    "adUrl": "https://www.shoprite.com/",
    "src": "Weekly Ad Hunters",
    "srcUrl": "https://weeklyadhunters.com/shoprite-weekly-ad/",
-   "checked": "2026-11-29",
+   "checked": "2026-12-02",
    "couponTip": "Clip the digital coupons in the ShopRite app or on shoprite.com before you check out, and have your Price Plus card.",
    "deals": [
     {
@@ -450,6 +356,12 @@
      "cat": "Dairy"
     },
     {
+     "id": "shoprite-shredded-cheese-dec1",
+     "item": "Bowl & Basket shredded cheese",
+     "price": 1.5,
+     "cat": "Dairy"
+    },
+    {
      "id": "shoprite-flour-nov29",
      "item": "Pillsbury all-purpose flour, 5 lb",
      "price": 0.99,
@@ -533,7 +445,6 @@
      "price": 1.99,
      "unit": "/lb",
      "coupon": "Digital coupon",
-     "stockup": true,
      "cat": "Meat"
     },
     {
@@ -600,7 +511,6 @@
      "item": "Lucerne butter quarters, 1 lb",
      "price": 1.99,
      "coupon": "Digital coupon",
-     "stockup": true,
      "cat": "Dairy"
     },
     {
@@ -608,7 +518,6 @@
      "item": "Lucerne or Cracker Barrel chunk or shredded cheese",
      "price": 1.99,
      "coupon": "Digital coupon",
-     "stockup": true,
      "cat": "Dairy"
     },
     {
@@ -861,346 +770,248 @@
  ],
  "meals": [
   {
-   "id": "meal-honey-garlic-pork-chops-broccoli-nov29",
-   "name": "Honey-garlic butter pork chops with charred broccoli",
-   "serves": 4,
-   "cost": 8,
-   "cal": 700,
-   "protein": 47,
-   "uses": [
-    "shoprite-pork-chops-nov29",
-    "shoprite-broccoli-nov29",
-    "shoprite-butter-nov29"
-   ],
-   "pantry": [
-    "oil",
-    "garlic",
-    "honey",
-    "soy sauce",
-    "apple cider vinegar",
-    "smoked paprika",
-    "garlic powder",
-    "red pepper flakes",
-    "white rice",
-    "salt and pepper"
-   ],
-   "buy": [
-    "green onions"
-   ],
-   "steps": [
-    "Start 1 cup rice. Pat 2 lb center-cut pork chops dry and season both sides with 1 tsp smoked paprika, 1 tsp garlic powder, \u00be tsp salt and \u00bd tsp pepper.",
-    "Heat 1 Tbsp oil in a large skillet over medium-high. Toss 1\u00bd lb broccoli florets in, cook 4\u20135 minutes until charred in spots, add 2 Tbsp water, cover 1 minute, then move to a plate with a pinch of salt.",
-    "Add 1 Tbsp oil and sear the chops 4\u20135 minutes per side until 145\u00b0F inside; rest them on a plate.",
-    "Lower the heat to medium. Melt 2 Tbsp butter, add 5 minced garlic cloves for 30 seconds, then 3 Tbsp honey, 3 Tbsp soy sauce, 1 Tbsp cider vinegar and \u00bc tsp red pepper flakes; simmer 1\u20132 minutes until syrupy. Return the chops and broccoli, spoon the glaze over and top with green onions; serve with the rice."
-   ]
-  },
-  {
-   "id": "meal-shawarma-chicken-thighs-cauliflower-nov29",
-   "name": "Sheet-pan shawarma chicken thighs with roasted cauliflower, tomatoes & garlic sauce",
-   "serves": 4,
-   "cost": 14,
-   "cal": 730,
-   "protein": 53,
-   "uses": [
-    "shoprite-thighs-nov29",
-    "lidl-cauliflower-nov27",
-    "lidl-tomatoes-nov27",
-    "aldi-sour-cream-nov25"
-   ],
-   "pantry": [
-    "olive oil",
-    "garlic",
-    "cumin",
-    "smoked paprika",
-    "garlic powder",
-    "dried oregano",
-    "ground cinnamon",
-    "salt and pepper"
-   ],
-   "buy": [
-    "1 lemon",
-    "4 pitas or flatbreads"
-   ],
-   "steps": [
-    "Whisk 3 Tbsp olive oil, juice of \u00bd lemon, 3 minced garlic cloves, 2 tsp cumin, 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp oregano, \u00bc tsp cinnamon, 1 tsp salt and \u00bd tsp pepper. Toss 2 lb boneless chicken thighs in it; marinate 15 minutes (or up to overnight in the fridge).",
-    "Heat oven to 425\u00b0F. Cut 1 head cauliflower into florets and 1 lb tomatoes into wedges; toss with 1 Tbsp olive oil, \u00bd tsp cumin and salt.",
-    "Spread the chicken and vegetables on a large sheet pan (use two if crowded). Roast 25\u201330 minutes until the chicken is browned and 165\u00b0F inside and the cauliflower is tender.",
-    "Stir \u00be cup sour cream with 1 grated garlic clove, the rest of the lemon juice and a pinch of salt. Slice the chicken and serve with the vegetables, warm pitas and garlic sauce."
-   ]
-  },
-  {
-   "id": "meal-spicy-sausage-tomato-cream-rigatoni-nov29",
-   "name": "Spicy sausage & tomato cream rigatoni with spinach",
+   "id": "meal-cuban-mojo-pork-black-beans-dec2",
+   "name": "Cuban mojo roast pork with garlicky black beans & rice",
    "serves": 6,
-   "cost": 14,
-   "cal": 760,
-   "protein": 33,
+   "cost": 11,
+   "cal": 700,
+   "protein": 42,
    "uses": [
-    "shoprite-sausage-nov29",
-    "shoprite-cream-nov29"
+    "aldi-pork-butt-dec2",
+    "aldi-oranges-dec2",
+    "lidl-onions-dec2"
    ],
    "pantry": [
     "olive oil",
-    "onion",
     "garlic",
-    "tomato paste",
-    "canned crushed tomatoes",
-    "Italian seasoning",
-    "red pepper flakes",
-    "salt and pepper"
-   ],
-   "buy": [
-    "1 lb rigatoni",
-    "5 oz baby spinach",
-    "small wedge parmesan"
-   ],
-   "steps": [
-    "Boil 1 lb rigatoni in well-salted water until al dente; save 1 cup pasta water before draining.",
-    "Meanwhile, brown 1\u00bd lb Italian sausage (casings removed) in a large deep skillet with 1 tsp olive oil over medium-high, breaking it up, until 160\u00b0F, about 8 minutes. Spoon off all but 1 Tbsp fat.",
-    "Add 1 diced onion and cook 4 minutes. Stir in 5 minced garlic cloves, 2 Tbsp tomato paste, 2 tsp Italian seasoning and \u00bd tsp red pepper flakes for 1 minute, then 1 can (28 oz) crushed tomatoes; simmer 10 minutes.",
-    "Stir in \u00bd cup heavy cream and the spinach until wilted. Add the pasta and \u00bd cup grated parmesan, loosen with pasta water until glossy, and season with salt and pepper."
-   ]
-  },
-  {
-   "id": "meal-chili-lime-chicken-burrito-bowls-nov29",
-   "name": "Chili-lime chicken burrito bowls with avocado, pickled onions & lime crema",
-   "serves": 4,
-   "cost": 13,
-   "cal": 680,
-   "protein": 50,
-   "uses": [
-    "shoprite-tenders-nov29",
-    "shoprite-avocados-nov29",
-    "aldi-sour-cream-nov25"
-   ],
-   "pantry": [
-    "oil",
-    "chili powder",
     "cumin",
-    "garlic powder",
+    "dried oregano",
     "smoked paprika",
-    "honey",
-    "white vinegar",
-    "sugar",
+    "chicken broth",
+    "bay leaf",
     "white rice",
-    "salt"
+    "salt and pepper"
    ],
    "buy": [
     "2 limes",
-    "1 red onion",
-    "1 can black beans",
+    "2 cans black beans",
     "cilantro"
    ],
    "steps": [
-    "Quick-pickle the onion: thinly slice \u00bd red onion and cover with \u2153 cup white vinegar, \u2153 cup hot water, 1 tsp sugar and \u00bd tsp salt. Start 1 cup rice.",
-    "Toss 1\u00bd lb chicken tenders with 2 Tbsp oil, juice of 1 lime, 2 tsp chili powder, 1 tsp cumin, 1 tsp garlic powder, \u00bd tsp smoked paprika, 1 tsp honey and \u00be tsp salt.",
-    "Cook the chicken in a hot skillet over medium-high 3\u20134 minutes per side until charred and 165\u00b0F; rest 3 minutes, then slice. Warm the drained black beans with a pinch of cumin and salt.",
-    "Stir \u00bd cup sour cream with the juice of \u00bd lime and a pinch of salt. Build bowls of rice, beans, chicken, sliced avocado, pickled onions, cilantro and crema, with lime wedges."
+    "Make the mojo: whisk the juice of 3 navel oranges and 2 limes (about 1 cup) with 8 grated garlic cloves, \u00bc cup olive oil, 2 tsp cumin, 2 tsp oregano, 1 tsp smoked paprika, 2\u00bd tsp salt and 1 tsp pepper. Pour half over 2\u00bd lb pork butt cut into 3 large chunks; marinate 30 minutes (or overnight in the fridge).",
+    "Heat oven to 325\u00b0F. Put 1 sliced onion in a Dutch oven, set the pork on top, pour in the marinade plus \u00bd cup broth, cover and roast 2\u00bd\u20133 hours until it shreds easily (well past 145\u00b0F).",
+    "Start 1\u00bd cups rice. Saut\u00e9 \u00bd diced onion in 1 Tbsp oil 5 minutes, add 3 minced garlic cloves, 1 tsp cumin and a bay leaf, then 2 cans black beans with their liquid; simmer 15 minutes and season with salt and a squeeze of lime.",
+    "Shred the pork, toss with the reserved mojo and \u00bd cup pan juices, then broil on a sheet pan 4\u20135 minutes until the edges crisp. Serve over rice with the beans, cilantro and lime wedges."
    ]
   },
   {
-   "id": "meal-philly-cheesesteaks-peppers-onions-nov29",
-   "name": "Garlicky Philly cheesesteaks with peppers & onions",
-   "serves": 5,
-   "cost": 16,
-   "cal": 830,
-   "protein": 38,
+   "id": "meal-smoky-bbq-drumsticks-green-beans-dec2",
+   "name": "Smoky brown-sugar BBQ drumsticks with garlic green beans & roasted potatoes",
+   "serves": 4,
+   "cost": 9,
+   "cal": 750,
+   "protein": 58,
    "uses": [
-    "lidl-philly-steaks-nov27",
-    "shoprite-birds-eye-nov29"
+    "aldi-drumsticks-dec2",
+    "lidl-green-beans-dec2"
    ],
    "pantry": [
     "oil",
-    "onion",
+    "brown sugar",
+    "smoked paprika",
+    "chili powder",
     "garlic powder",
-    "Worcestershire sauce",
-    "black pepper",
-    "salt"
+    "onion powder",
+    "dry mustard or Dijon",
+    "ketchup",
+    "apple cider vinegar",
+    "garlic",
+    "salt and pepper"
    ],
    "buy": [
-    "5 hoagie rolls",
-    "6 slices provolone",
-    "1 green bell pepper"
+    "2 lb Yukon Gold potatoes"
    ],
    "steps": [
-    "Heat 1 Tbsp oil in a large skillet or griddle over medium-high. Cook 2 sliced onions and the sliced bell pepper with a pinch of salt 8\u201310 minutes until soft and browned; move to one side.",
-    "Add the frozen sandwich steaks (all 14) in batches and cook 1\u20132 minutes per side, chopping them with a spatula as they cook. Season with 1 tsp garlic powder, 1 Tbsp Worcestershire and plenty of pepper, then mix with the onions and peppers.",
-    "Divide into 5 piles, lay the provolone on top and cover 1 minute to melt. Meanwhile, toast the split rolls.",
-    "Scoop each pile into a roll. Steam 2 bags Steamfresh vegetables in the microwave per the package and season with salt and pepper for the side."
+    "Heat oven to 425\u00b0F. Mix 2 Tbsp brown sugar, 2 tsp smoked paprika, 1 tsp chili powder, 1 tsp garlic powder, 1 tsp onion powder, \u00bd tsp dry mustard, 2 tsp salt and 1 tsp pepper. Pat 3 lb drumsticks dry, toss with 1 Tbsp oil and the rub.",
+    "Arrange the drumsticks on a rack over a foil-lined sheet pan; toss 2 lb potato chunks with 1 Tbsp oil and salt on a second pan. Roast both 35 minutes, flipping the chicken once.",
+    "Stir \u00bd cup ketchup, 2 Tbsp cider vinegar, 1 Tbsp brown sugar and 1 tsp smoked paprika; brush over the drumsticks and roast 8\u201310 minutes more until sticky and 165\u00b0F (175\u00b0F is even more tender).",
+    "Meanwhile, cook 1 lb trimmed green beans in a skillet with 1 Tbsp oil and \u00bc cup water, covered, 4 minutes; uncover, add 3 sliced garlic cloves and a pinch of salt and cook 2 minutes until blistered."
    ]
   },
   {
-   "id": "meal-coconut-curry-cauliflower-sweet-potato-nov29",
-   "name": "Coconut curry with cauliflower, sweet potato & chickpeas (meatless)",
-   "serves": 4,
-   "cost": 10,
-   "cal": 630,
-   "protein": 15,
+   "id": "meal-tex-mex-beef-zucchini-skillet-dec2",
+   "name": "Cheesy Tex-Mex beef & zucchini skillet with avocado and lime",
+   "serves": 5,
+   "cost": 11,
+   "cal": 710,
+   "protein": 33,
    "uses": [
-    "lidl-cauliflower-nov27",
-    "aldi-sweet-potatoes-nov25",
-    "lidl-tomatoes-nov27"
+    "aldi-ground-beef-dec2",
+    "aldi-zucchini-dec2",
+    "lidl-shredded-cheese-dec2",
+    "shoprite-avocados-nov29"
    ],
    "pantry": [
     "oil",
     "onion",
     "garlic",
-    "curry powder",
+    "chili powder",
     "cumin",
-    "red pepper flakes",
-    "honey",
-    "soy sauce",
+    "smoked paprika",
+    "dried oregano",
+    "canned diced tomatoes",
+    "hot sauce",
     "white rice",
     "salt"
    ],
    "buy": [
-    "1 can coconut milk",
-    "1 can chickpeas",
-    "thumb of fresh ginger",
     "1 lime",
     "cilantro"
    ],
    "steps": [
-    "Start 1 cup rice. Heat 1 Tbsp oil in a large pot over medium; cook 1 diced onion 5 minutes. Add 4 minced garlic cloves, 1 Tbsp grated ginger, 2 Tbsp curry powder, 1 tsp cumin and \u00bc tsp red pepper flakes; stir 1 minute.",
-    "Add 2 chopped tomatoes and cook 2 minutes until they break down. Stir in 1 lb sweet potatoes (\u00bd-inch cubes), 1 can coconut milk, \u00bd cup water, 1 tsp salt and 1 Tbsp soy sauce.",
-    "Cover and simmer 10 minutes. Add 1 head cauliflower in small florets and the drained chickpeas; simmer covered 10\u201312 minutes more until everything is tender.",
-    "Finish with 1 tsp honey and the juice of the lime; taste for salt. Serve over rice topped with cilantro."
+    "Start 1 cup rice. Brown 1\u00bd lb ground beef (freeze the rest of the chub) in a large oven-safe skillet over medium-high until 160\u00b0F, about 8 minutes; spoon off the fat.",
+    "Add 1 diced onion and 1\u00bd lb zucchini (\u00bd-inch pieces) with \u00bd tsp salt; cook 5 minutes. Stir in 4 minced garlic cloves, 1 Tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika and 1 tsp oregano for 1 minute.",
+    "Add 1 can (14.5 oz) diced tomatoes and 1 tsp hot sauce; simmer 5 minutes until thick. Taste for salt and squeeze in half the lime.",
+    "Scatter 1\u00bd cups shredded cheese over the top, cover 2 minutes (or broil 2 minutes) to melt. Serve over rice with sliced avocado, cilantro and lime wedges."
    ]
   },
   {
-   "id": "meal-honey-mustard-pork-tenderloin-smashed-potatoes-nov29",
-   "name": "Honey-mustard pork tenderloin with crispy smashed potatoes & Brussels sprouts",
-   "serves": 4,
+   "id": "meal-creamy-butternut-squash-pasta-dec2",
+   "name": "Creamy roasted butternut squash pasta with garlic, thyme & parmesan (meatless)",
+   "serves": 5,
    "cost": 10,
-   "cal": 540,
-   "protein": 36,
+   "cal": 630,
+   "protein": 19,
    "uses": [
-    "lidl-pork-tenderloin-nov27",
-    "aldi-russets-nov25",
-    "aldi-brussels-nov25"
+    "aldi-squash-dec2",
+    "lidl-half-half-dec2",
+    "aldi-cream-cheese-dec2",
+    "lidl-onions-dec2"
    ],
    "pantry": [
     "olive oil",
     "butter",
-    "Dijon mustard",
-    "honey",
-    "apple cider vinegar",
+    "garlic",
     "dried thyme",
-    "garlic powder",
+    "red pepper flakes",
+    "nutmeg",
+    "vegetable or chicken bouillon",
     "salt and pepper"
    ],
-   "buy": [],
+   "buy": [
+    "1 lb short pasta",
+    "small wedge parmesan"
+   ],
    "steps": [
-    "Boil 2 lb russets (cut into 2-inch chunks) in salted water 12 minutes until just tender; drain and let steam dry. Heat oven to 425\u00b0F.",
-    "Oil a sheet pan with 2 Tbsp olive oil. Smash the potatoes flat with a glass, add 1 lb halved Brussels sprouts, drizzle with 1 Tbsp oil, sprinkle with garlic powder, salt and pepper, and roast 30\u201335 minutes, flipping once, until crisp.",
-    "Whisk 2 Tbsp Dijon, 2 Tbsp honey, 1 Tbsp cider vinegar and \u00bd tsp thyme. Sear the 19.2 oz pork tenderloin in an oven-safe skillet with 1 Tbsp butter until browned all over, about 6 minutes.",
-    "Brush with half the glaze and roast alongside the potatoes 12\u201315 minutes until 145\u00b0F inside. Rest 5 minutes, slice and spoon over the remaining glaze and pan juices."
+    "Heat oven to 425\u00b0F. Peel and cube a 2\u00bd lb butternut squash and 1 onion; toss with 2 Tbsp olive oil, 1 tsp thyme, 1 tsp salt and \u00bd tsp pepper and roast 25\u201330 minutes until browned and soft. Add 5 peeled garlic cloves to the pan for the last 15 minutes.",
+    "Cook 1 lb pasta in salted water; save 1 cup pasta water.",
+    "Blend the squash, onion and garlic with 1 cup half & half, 4 oz cream cheese, \u00bd cup water with 1 tsp bouillon, a pinch of nutmeg and \u00bc tsp red pepper flakes until smooth.",
+    "Melt 2 Tbsp butter in the pasta pot, add the sauce and pasta and \u00bd cup grated parmesan; loosen with pasta water until silky. Season to taste and finish with more parmesan and pepper."
    ]
   },
   {
-   "id": "meal-blackened-cod-brussels-dec2",
-   "name": "Blackened cod with lemon-garlic butter & crispy Brussels sprouts",
+   "id": "meal-mediterranean-cod-tomatoes-olives-dec2",
+   "name": "Mediterranean baked cod with tomatoes, olives & lemon",
    "serves": 4,
    "cost": 18,
    "cal": 490,
-   "protein": 38,
+   "protein": 35,
    "uses": [
-    "lidl-next-cod",
-    "lidl-next-brussels"
+    "lidl-cod-dec2",
+    "lidl-onions-dec2"
    ],
    "pantry": [
-    "oil",
-    "butter",
+    "olive oil",
     "garlic",
-    "smoked paprika",
-    "garlic powder",
-    "onion powder",
-    "dried thyme",
+    "canned diced tomatoes",
     "dried oregano",
-    "cayenne or chili powder",
-    "brown sugar",
+    "smoked paprika",
+    "red pepper flakes",
+    "capers (optional)",
     "white rice",
     "salt and pepper"
    ],
    "buy": [
     "1 lemon",
-    "parsley (optional)"
+    "\u00bd cup Kalamata or green olives",
+    "parsley"
    ],
    "steps": [
-    "Start 1 cup rice. Heat oven to 425\u00b0F. Toss 1 lb halved Brussels sprouts with 1 Tbsp oil and salt; roast 20 minutes until browned.",
-    "Mix the blackening spice: 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp onion powder, 1 tsp thyme, \u00bd tsp oregano, \u00bc\u2013\u00bd tsp cayenne, \u00bd tsp brown sugar, 1 tsp salt and \u00bd tsp pepper. Pat 1\u00bd lb cod dry and coat all over.",
-    "Heat 1 Tbsp oil in a large skillet over medium-high until shimmering. Cook the cod 3\u20134 minutes per side until dark and crusty and 145\u00b0F inside; move to plates.",
-    "Lower the heat, melt 3 Tbsp butter with 2 minced garlic cloves for 30 seconds, then add the juice of \u00bd lemon. Spoon over the cod and Brussels sprouts; serve with rice and lemon wedges."
+    "Start 1 cup rice. Heat oven to 400\u00b0F. In an oven-safe skillet, cook 1 sliced onion in 2 Tbsp olive oil 6 minutes; add 4 sliced garlic cloves, 1 tsp oregano, \u00bd tsp smoked paprika and \u00bc tsp red pepper flakes for 1 minute.",
+    "Add 1 can (28 oz) diced tomatoes, the olives, 1 Tbsp capers and \u00bd tsp salt; simmer 8 minutes until slightly thick.",
+    "Season 1\u00bd lb cod with salt, pepper and lemon zest, nestle it into the sauce and drizzle with 1 Tbsp olive oil. Bake 12\u201315 minutes until it flakes and reaches 145\u00b0F.",
+    "Squeeze half the lemon over, scatter parsley and serve over rice with lemon wedges."
    ]
   },
   {
-   "id": "meal-creamy-lemon-garlic-chicken-pasta-dec2",
-   "name": "Creamy lemon-garlic chicken with spinach over pasta",
-   "serves": 5,
-   "cost": 13,
-   "cal": 670,
-   "protein": 57,
+   "id": "meal-pork-chops-apple-onion-pan-sauce-dec2",
+   "name": "Garlic-herb pork chops with apple-onion pan sauce, Brussels sprouts & mashed potatoes",
+   "serves": 4,
+   "cost": 11,
+   "cal": 740,
+   "protein": 41,
    "uses": [
-    "lidl-next-chicken-breast",
-    "lidl-next-half-half",
-    "lidl-next-shredded-cheese"
-   ],
-   "pantry": [
-    "olive oil",
-    "butter",
-    "garlic",
-    "flour",
-    "Italian seasoning",
-    "red pepper flakes",
-    "chicken bouillon",
-    "salt and pepper"
-   ],
-   "buy": [
-    "12 oz pasta",
-    "5 oz baby spinach",
-    "1 lemon"
-   ],
-   "steps": [
-    "Cook 12 oz pasta in salted water; save \u00bd cup pasta water. Slice 2 lb chicken breasts in half horizontally and season with 1 tsp Italian seasoning, salt and pepper.",
-    "Heat 1 Tbsp olive oil in a large skillet over medium-high; sear the chicken 4\u20135 minutes per side until golden and 165\u00b0F. Rest on a board.",
-    "Lower the heat to medium. Melt 1 Tbsp butter, add 5 minced garlic cloves and \u00bc tsp red pepper flakes for 30 seconds, then 1 Tbsp flour for 1 minute. Whisk in 1 cup half & half and \u00bd cup water with 1 tsp bouillon; simmer 3 minutes until thick.",
-    "Stir in 1 cup shredded Italian cheese, the zest of the lemon and 2 Tbsp juice, then the spinach until wilted. Toss with the pasta (add pasta water as needed), slice the chicken on top and spoon over extra sauce."
-   ]
-  },
-  {
-   "id": "meal-citrus-pork-carnitas-tacos-dec2",
-   "name": "Citrus-cumin pork carnitas tacos with quick-pickled onions",
-   "serves": 6,
-   "cost": 16,
-   "cal": 700,
-   "protein": 42,
-   "uses": [
-    "lidl-next-pork-shoulder",
-    "lidl-next-onions"
+    "shoprite-pork-chops-nov29",
+    "aldi-apples-dec2",
+    "lidl-brussels-dec2",
+    "lidl-onions-dec2",
+    "shoprite-butter-nov29"
    ],
    "pantry": [
     "oil",
+    "butter",
     "garlic",
-    "cumin",
-    "chili powder",
-    "dried oregano",
     "garlic powder",
-    "chicken broth",
+    "dried thyme",
+    "brown sugar",
+    "Dijon mustard",
     "apple cider vinegar",
-    "sugar",
+    "chicken broth",
+    "milk",
     "salt and pepper"
    ],
    "buy": [
-    "1 orange",
-    "2 limes",
-    "18 corn tortillas",
-    "cilantro"
+    "2 lb potatoes"
    ],
    "steps": [
-    "Heat oven to 325\u00b0F. Cut 3 lb boneless pork shoulder into 2-inch chunks; rub with 2 tsp cumin, 2 tsp chili powder, 1 tsp oregano, 1 tsp garlic powder, 2 tsp salt and 1 tsp pepper.",
-    "Put the pork in a Dutch oven with 1 quartered onion, 6 smashed garlic cloves, the juice of the orange and 1 lime, and \u00bd cup broth. Cover and braise 2\u00bd hours until it falls apart when pressed with a fork (well past 145\u00b0F).",
-    "Meanwhile, pickle 1 thinly sliced onion in \u00bd cup cider vinegar, \u00bd cup hot water, 1 Tbsp sugar and 1 tsp salt.",
-    "Shred the pork, toss with 1 Tbsp oil and \u00bd cup of the cooking juices, spread on a sheet pan and broil 4\u20136 minutes until the edges crisp. Serve in warm tortillas with pickled onions, cilantro and lime wedges."
+    "Boil 2 lb peeled potato chunks in salted water 15 minutes; drain and mash with 2 Tbsp butter, \u00bd cup warm milk and salt. Meanwhile, roast 1 lb halved Brussels sprouts with 1 Tbsp oil and salt at 425\u00b0F for 20 minutes.",
+    "Season 2 lb pork chops with 1 tsp garlic powder, 1 tsp thyme, 1 tsp salt and \u00bd tsp pepper. Sear in 1 Tbsp oil in a large skillet over medium-high 4\u20135 minutes per side until 145\u00b0F; rest on a plate.",
+    "Lower to medium, add 1 Tbsp butter, 1 sliced onion and 2 Granny Smith apples (thin wedges); cook 6\u20137 minutes until golden. Stir in 2 minced garlic cloves and 1 Tbsp brown sugar for 30 seconds.",
+    "Add \u00be cup broth, 1 Tbsp cider vinegar and 2 tsp Dijon; simmer 3 minutes until glossy, return the chops and juices, and spoon the sauce over. Serve with the mash and Brussels sprouts."
+   ]
+  },
+  {
+   "id": "meal-sesame-ginger-chicken-broccoli-dec2",
+   "name": "Sesame-ginger chicken & broccoli stir-fry",
+   "serves": 5,
+   "cost": 9,
+   "cal": 600,
+   "protein": 49,
+   "uses": [
+    "lidl-chicken-breast-dec2",
+    "shoprite-broccoli-nov29"
+   ],
+   "pantry": [
+    "oil",
+    "sesame oil",
+    "soy sauce",
+    "honey",
+    "rice vinegar",
+    "garlic",
+    "cornstarch",
+    "red pepper flakes",
+    "white rice"
+   ],
+   "buy": [
+    "thumb of fresh ginger",
+    "green onions",
+    "sesame seeds (optional)"
+   ],
+   "steps": [
+    "Start 1\u00bd cups rice. Whisk the sauce: \u2153 cup soy sauce, 3 Tbsp honey, 2 Tbsp rice vinegar, 1 Tbsp sesame oil, 4 grated garlic cloves, 1 Tbsp grated ginger, \u00bc tsp red pepper flakes, 1 Tbsp cornstarch and \u00bc cup water.",
+    "Cut 2 lb chicken breast into bite-size pieces and toss with 1 tsp cornstarch and a pinch of salt. Stir-fry in 1 Tbsp oil in a very hot skillet or wok, in 2 batches, 5\u20136 minutes until browned and 165\u00b0F; set aside.",
+    "Add 1 Tbsp oil and 1\u00bd lb broccoli florets; stir-fry 3 minutes, add 3 Tbsp water, cover and steam 2 minutes until crisp-tender.",
+    "Return the chicken, pour in the sauce and toss 1\u20132 minutes until thick and glossy. Top with sliced green onions and sesame seeds; serve over rice."
    ]
   }
  ]

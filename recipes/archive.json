@@ -2,6 +2,384 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-cuban-mojo-pork-black-beans-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cuban mojo roast pork with garlicky black beans & rice",
+   "serves": 6,
+   "total": 11,
+   "cal": 700,
+   "protein": 42,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Smithfield boneless pork shoulder butt roast",
+     "store": "Aldi",
+     "price": 1.59,
+     "unit": "/lb"
+    },
+    {
+     "item": "California navel oranges, 4 lb bag",
+     "store": "Aldi",
+     "price": 2.69
+    },
+    {
+     "item": "Sweet yellow onions, 3 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "2 cans black beans"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "cumin",
+    "dried oregano",
+    "smoked paprika",
+    "chicken broth",
+    "bay leaf",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Make the mojo: whisk the juice of 3 navel oranges and 2 limes (about 1 cup) with 8 grated garlic cloves, \u00bc cup olive oil, 2 tsp cumin, 2 tsp oregano, 1 tsp smoked paprika, 2\u00bd tsp salt and 1 tsp pepper. Pour half over 2\u00bd lb pork butt cut into 3 large chunks; marinate 30 minutes (or overnight in the fridge).",
+    "Heat oven to 325\u00b0F. Put 1 sliced onion in a Dutch oven, set the pork on top, pour in the marinade plus \u00bd cup broth, cover and roast 2\u00bd\u20133 hours until it shreds easily (well past 145\u00b0F).",
+    "Start 1\u00bd cups rice. Saut\u00e9 \u00bd diced onion in 1 Tbsp oil 5 minutes, add 3 minced garlic cloves, 1 tsp cumin and a bay leaf, then 2 cans black beans with their liquid; simmer 15 minutes and season with salt and a squeeze of lime.",
+    "Shred the pork, toss with the reserved mojo and \u00bd cup pan juices, then broil on a sheet pan 4\u20135 minutes until the edges crisp. Serve over rice with the beans, cilantro and lime wedges."
+   ]
+  },
+  {
+   "id": "meal-smoky-bbq-drumsticks-green-beans-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky brown-sugar BBQ drumsticks with garlic green beans & roasted potatoes",
+   "serves": 4,
+   "total": 9,
+   "cal": 750,
+   "protein": 58,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Perdue chicken drumsticks, value pack",
+     "store": "Aldi",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "French green beans, 1 lb",
+     "store": "Lidl",
+     "price": 2.65
+    },
+    {
+     "item": "2 lb Yukon Gold potatoes"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "brown sugar",
+    "smoked paprika",
+    "chili powder",
+    "garlic powder",
+    "onion powder",
+    "dry mustard or Dijon",
+    "ketchup",
+    "apple cider vinegar",
+    "garlic",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Mix 2 Tbsp brown sugar, 2 tsp smoked paprika, 1 tsp chili powder, 1 tsp garlic powder, 1 tsp onion powder, \u00bd tsp dry mustard, 2 tsp salt and 1 tsp pepper. Pat 3 lb drumsticks dry, toss with 1 Tbsp oil and the rub.",
+    "Arrange the drumsticks on a rack over a foil-lined sheet pan; toss 2 lb potato chunks with 1 Tbsp oil and salt on a second pan. Roast both 35 minutes, flipping the chicken once.",
+    "Stir \u00bd cup ketchup, 2 Tbsp cider vinegar, 1 Tbsp brown sugar and 1 tsp smoked paprika; brush over the drumsticks and roast 8\u201310 minutes more until sticky and 165\u00b0F (175\u00b0F is even more tender).",
+    "Meanwhile, cook 1 lb trimmed green beans in a skillet with 1 Tbsp oil and \u00bc cup water, covered, 4 minutes; uncover, add 3 sliced garlic cloves and a pinch of salt and cook 2 minutes until blistered."
+   ]
+  },
+  {
+   "id": "meal-tex-mex-beef-zucchini-skillet-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cheesy Tex-Mex beef & zucchini skillet with avocado and lime",
+   "serves": 5,
+   "total": 11,
+   "cal": 710,
+   "protein": 33,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "73/27 ground beef chub, 5 lb",
+     "store": "Aldi",
+     "price": 13.95
+    },
+    {
+     "item": "Zucchini",
+     "store": "Aldi",
+     "price": 1.39,
+     "unit": "/lb"
+    },
+    {
+     "item": "Shredded cheese, 6\u20138 oz",
+     "store": "Lidl",
+     "price": 1.5
+    },
+    {
+     "item": "Hass avocados",
+     "store": "ShopRite",
+     "price": 0.79
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "onion",
+    "garlic",
+    "chili powder",
+    "cumin",
+    "smoked paprika",
+    "dried oregano",
+    "canned diced tomatoes",
+    "hot sauce",
+    "white rice",
+    "salt"
+   ],
+   "steps": [
+    "Start 1 cup rice. Brown 1\u00bd lb ground beef (freeze the rest of the chub) in a large oven-safe skillet over medium-high until 160\u00b0F, about 8 minutes; spoon off the fat.",
+    "Add 1 diced onion and 1\u00bd lb zucchini (\u00bd-inch pieces) with \u00bd tsp salt; cook 5 minutes. Stir in 4 minced garlic cloves, 1 Tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika and 1 tsp oregano for 1 minute.",
+    "Add 1 can (14.5 oz) diced tomatoes and 1 tsp hot sauce; simmer 5 minutes until thick. Taste for salt and squeeze in half the lime.",
+    "Scatter 1\u00bd cups shredded cheese over the top, cover 2 minutes (or broil 2 minutes) to melt. Serve over rice with sliced avocado, cilantro and lime wedges."
+   ]
+  },
+  {
+   "id": "meal-creamy-butternut-squash-pasta-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Creamy roasted butternut squash pasta with garlic, thyme & parmesan (meatless)",
+   "serves": 5,
+   "total": 10,
+   "cal": 630,
+   "protein": 19,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Butternut or spaghetti squash",
+     "store": "Aldi",
+     "price": 0.89,
+     "unit": "/lb"
+    },
+    {
+     "item": "Half & half, 32 oz",
+     "store": "Lidl",
+     "price": 1.79
+    },
+    {
+     "item": "Happy Farms cream cheese or Neufch\u00e2tel, 8 oz",
+     "store": "Aldi",
+     "price": 1.45
+    },
+    {
+     "item": "Sweet yellow onions, 3 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "1 lb short pasta"
+    },
+    {
+     "item": "small wedge parmesan"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "garlic",
+    "dried thyme",
+    "red pepper flakes",
+    "nutmeg",
+    "vegetable or chicken bouillon",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Peel and cube a 2\u00bd lb butternut squash and 1 onion; toss with 2 Tbsp olive oil, 1 tsp thyme, 1 tsp salt and \u00bd tsp pepper and roast 25\u201330 minutes until browned and soft. Add 5 peeled garlic cloves to the pan for the last 15 minutes.",
+    "Cook 1 lb pasta in salted water; save 1 cup pasta water.",
+    "Blend the squash, onion and garlic with 1 cup half & half, 4 oz cream cheese, \u00bd cup water with 1 tsp bouillon, a pinch of nutmeg and \u00bc tsp red pepper flakes until smooth.",
+    "Melt 2 Tbsp butter in the pasta pot, add the sauce and pasta and \u00bd cup grated parmesan; loosen with pasta water until silky. Season to taste and finish with more parmesan and pepper."
+   ]
+  },
+  {
+   "id": "meal-mediterranean-cod-tomatoes-olives-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Mediterranean baked cod with tomatoes, olives & lemon",
+   "serves": 4,
+   "total": 18,
+   "cal": 490,
+   "protein": 35,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Wild-caught skinless cod fillets",
+     "store": "Lidl",
+     "price": 8.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Sweet yellow onions, 3 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "\u00bd cup Kalamata or green olives"
+    },
+    {
+     "item": "parsley"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "canned diced tomatoes",
+    "dried oregano",
+    "smoked paprika",
+    "red pepper flakes",
+    "capers (optional)",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Start 1 cup rice. Heat oven to 400\u00b0F. In an oven-safe skillet, cook 1 sliced onion in 2 Tbsp olive oil 6 minutes; add 4 sliced garlic cloves, 1 tsp oregano, \u00bd tsp smoked paprika and \u00bc tsp red pepper flakes for 1 minute.",
+    "Add 1 can (28 oz) diced tomatoes, the olives, 1 Tbsp capers and \u00bd tsp salt; simmer 8 minutes until slightly thick.",
+    "Season 1\u00bd lb cod with salt, pepper and lemon zest, nestle it into the sauce and drizzle with 1 Tbsp olive oil. Bake 12\u201315 minutes until it flakes and reaches 145\u00b0F.",
+    "Squeeze half the lemon over, scatter parsley and serve over rice with lemon wedges."
+   ]
+  },
+  {
+   "id": "meal-pork-chops-apple-onion-pan-sauce-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlic-herb pork chops with apple-onion pan sauce, Brussels sprouts & mashed potatoes",
+   "serves": 4,
+   "total": 11,
+   "cal": 740,
+   "protein": 41,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Center-cut pork chops",
+     "store": "ShopRite",
+     "price": 1.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Granny Smith apples, 3 lb bag",
+     "store": "Aldi",
+     "price": 2.99
+    },
+    {
+     "item": "Brussels sprouts, 1 lb",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "Sweet yellow onions, 3 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Bowl & Basket butter, 1 lb",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "2 lb potatoes"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "butter",
+    "garlic",
+    "garlic powder",
+    "dried thyme",
+    "brown sugar",
+    "Dijon mustard",
+    "apple cider vinegar",
+    "chicken broth",
+    "milk",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Boil 2 lb peeled potato chunks in salted water 15 minutes; drain and mash with 2 Tbsp butter, \u00bd cup warm milk and salt. Meanwhile, roast 1 lb halved Brussels sprouts with 1 Tbsp oil and salt at 425\u00b0F for 20 minutes.",
+    "Season 2 lb pork chops with 1 tsp garlic powder, 1 tsp thyme, 1 tsp salt and \u00bd tsp pepper. Sear in 1 Tbsp oil in a large skillet over medium-high 4\u20135 minutes per side until 145\u00b0F; rest on a plate.",
+    "Lower to medium, add 1 Tbsp butter, 1 sliced onion and 2 Granny Smith apples (thin wedges); cook 6\u20137 minutes until golden. Stir in 2 minced garlic cloves and 1 Tbsp brown sugar for 30 seconds.",
+    "Add \u00be cup broth, 1 Tbsp cider vinegar and 2 tsp Dijon; simmer 3 minutes until glossy, return the chops and juices, and spoon the sauce over. Serve with the mash and Brussels sprouts."
+   ]
+  },
+  {
+   "id": "meal-sesame-ginger-chicken-broccoli-dec2",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sesame-ginger chicken & broccoli stir-fry",
+   "serves": 5,
+   "total": 9,
+   "cal": 600,
+   "protein": 49,
+   "week": "2026-12-02",
+   "ingredients": [
+    {
+     "item": "Boneless skinless chicken breast, family size",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "thumb of fresh ginger"
+    },
+    {
+     "item": "green onions"
+    },
+    {
+     "item": "sesame seeds (optional)"
+    }
+   ],
+   "pantry": [
+    "oil",
+    "sesame oil",
+    "soy sauce",
+    "honey",
+    "rice vinegar",
+    "garlic",
+    "cornstarch",
+    "red pepper flakes",
+    "white rice"
+   ],
+   "steps": [
+    "Start 1\u00bd cups rice. Whisk the sauce: \u2153 cup soy sauce, 3 Tbsp honey, 2 Tbsp rice vinegar, 1 Tbsp sesame oil, 4 grated garlic cloves, 1 Tbsp grated ginger, \u00bc tsp red pepper flakes, 1 Tbsp cornstarch and \u00bc cup water.",
+    "Cut 2 lb chicken breast into bite-size pieces and toss with 1 tsp cornstarch and a pinch of salt. Stir-fry in 1 Tbsp oil in a very hot skillet or wok, in 2 batches, 5\u20136 minutes until browned and 165\u00b0F; set aside.",
+    "Add 1 Tbsp oil and 1\u00bd lb broccoli florets; stir-fry 3 minutes, add 3 Tbsp water, cover and steam 2 minutes until crisp-tender.",
+    "Return the chicken, pour in the sauce and toss 1\u20132 minutes until thick and glossy. Top with sliced green onions and sesame seeds; serve over rice."
+   ]
+  },
+  {
    "id": "meal-honey-garlic-pork-chops-broccoli-nov29",
    "kind": "meal",
    "type": "Dinner",
