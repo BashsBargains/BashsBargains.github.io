@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Woot Search · Bash's Bargains</title>
-<meta name="description" content="Search every Woot deal, sorted the way you want: biggest % off, lowest price or newest. Sold-out items hidden.">
+<meta name="description" content="Search the best Woot deals Bash's Bargains has spotted this week, sorted the way you want: biggest % off, lowest price or newest.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bash's Bargains">
 <meta property="og:title" content="Woot Search · Bash's Bargains">
-<meta property="og:description" content="Search every Woot deal, sorted the way you want: biggest % off, lowest price or newest. Sold-out items hidden.">
+<meta property="og:description" content="Search the best Woot deals Bash's Bargains has spotted this week, sorted the way you want: biggest % off, lowest price or newest.">
 <meta property="og:url" content="https://bashsbargains.github.io/woot/">
 <meta property="og:image" content="https://bashsbargains.github.io/og/winter.png">
 <meta property="og:image:width" content="1200">
@@ -158,7 +158,7 @@ body{margin:0}
   <header>
     <div class="bar"><a class="mark" href="/"><img src="/favicon.svg" alt="" width="26" height="26">Bash's Bargains</a><nav aria-label="Sections"><a href="/">Home</a><a href="/deals/">Clearance</a><a href="/grocery/">Grocery</a><a href="/recipes/">Recipes</a><a href="/coupons/">Coupons</a><a href="/eats/">Restaurants</a><a href="/events/">Events</a><a href="/local/">Near You</a><a href="/holiday/">Black Friday</a><a href="/price-match/">Price Match</a><a href="/search/">🔍 Search</a><a href="/about/">About</a></nav></div>
     <h1>Woot Search</h1>
-    <p>Every live Woot deal in one list, sorted the way you want. Tap any item to buy it on Woot. Read the condition first: lots are refurbished or open-box.</p>
+    <p>The best Woot deals I've spotted this week, gathered daily, in one list you can search and sort. Tap any item to buy it on Woot. Read the condition first: lots are refurbished or open-box, and Woot deals sell out fast.</p>
   </header>
 
   <div class="filters">
@@ -225,7 +225,7 @@ let tm;$("q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{
 $("more").onclick=()=>{shown+=40;render()};
 fetch("woot.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{
   all=Array.isArray(j.offers)?j.offers:[];
-  if(!all.length){$("feed").innerHTML='<div class="empty"><b>Woot search is almost ready</b>The product list is being set up. For now, <a href="https://www.woot.com/alldeals" target="_blank" rel="noopener">see today\'s Woot deals</a>.</div>';$("count").textContent="";return}
+  if(!all.length){$("feed").innerHTML='<div class="empty"><b>No Woot deals listed right now</b>New ones are added every morning. For now, <a href="https://www.woot.com/alldeals" target="_blank" rel="noopener">see today\'s Woot deals</a>.</div>';$("count").textContent="";return}
   cats();render();
 }).catch(()=>{$("feed").innerHTML='<div class="empty"><b>Couldn\'t load Woot deals</b>Pull down to refresh, or <a href="https://www.woot.com/alldeals" target="_blank" rel="noopener">go to Woot</a>.</div>'});
 })();
