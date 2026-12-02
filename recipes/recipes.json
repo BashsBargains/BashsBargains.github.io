@@ -1,6 +1,70 @@
 {
  "recipes": [
   {
+   "id": "garlic-butter-ribeye-roasted-potatoes-honey-balsamic-sprouts",
+   "week": "2026-12-02",
+   "name": "Garlic-butter ribeye with crispy roasted potatoes & honey-balsamic Brussels sprouts",
+   "blurb": "Steakhouse night at home. Grass-fed ribeyes get a hard sear, then a garlic-herb butter baste, next to crispy potatoes and Brussels sprouts tossed in honey and balsamic. Lidl's $6.79 ribeyes keep the whole dinner around $18, or about $9 a plate.",
+   "serves": 2,
+   "total": 18,
+   "cal": 1150,
+   "protein": 62,
+   "video": null,
+   "ingredients": [
+    {
+     "qty": "2 (10 oz each)",
+     "item": "grass-fed ribeye steaks",
+     "store": "Lidl",
+     "price": 6.79,
+     "note": "$6.79 each with the Lidl Plus app, sale thru Dec 8"
+    },
+    {
+     "qty": "1 lb",
+     "item": "Brussels sprouts, halved",
+     "store": "Lidl",
+     "price": 1.99,
+     "note": "$1.99, Lidl sale thru Dec 8"
+    },
+    {
+     "qty": "1½ lb",
+     "item": "baby or Yukon Gold potatoes, halved"
+    },
+    {
+     "qty": "4 tbsp",
+     "item": "butter"
+    },
+    {
+     "qty": "6 cloves",
+     "item": "garlic, smashed"
+    },
+    {
+     "qty": "3 sprigs",
+     "item": "fresh rosemary or thyme (or 1 tsp dried)"
+    },
+    {
+     "qty": "3 tbsp",
+     "item": "olive or vegetable oil (split)"
+    },
+    {
+     "qty": "1 tbsp each",
+     "item": "honey and balsamic vinegar"
+    },
+    {
+     "qty": "",
+     "item": "seasoning: kosher salt, black pepper, ½ tsp garlic powder, ½ tsp smoked paprika, a pinch of red pepper flakes"
+    }
+   ],
+   "steps": [
+    "Take the steaks out of the fridge 30–40 minutes before cooking. Pat them very dry and season both sides with about 1 tsp kosher salt total, plenty of black pepper, the garlic powder and the smoked paprika. Heat the oven to 425°F.",
+    "Toss the potatoes with 1 tbsp oil, salt and pepper, and the Brussels sprouts with 1 tbsp oil, salt, pepper and the red pepper flakes. Spread them cut side down on a sheet pan (use two if crowded) and roast 25–30 minutes, until browned and tender.",
+    "About 15 minutes before the vegetables are done, heat a cast-iron or heavy skillet over high heat until it just starts to smoke. Add the last 1 tbsp oil and sear the steaks 3–4 minutes per side without moving them, so they build a dark crust.",
+    "Turn the heat to medium. Add the butter, garlic and herbs. Tilt the pan and spoon the foaming butter over the steaks for 1–2 minutes, until they reach 130°F for medium-rare or 145°F for medium (the USDA-recommended temperature).",
+    "Rest the steaks 5–10 minutes. Meanwhile, toss the hot sprouts with the honey and balsamic. Slice the steak against the grain and spoon the garlic butter from the pan over the steak and potatoes."
+   ],
+   "type": "Dinner",
+   "season": "Winter"
+  },
+  {
    "id": "cajun-butter-turkey-breast-hot-honey-sweet-potatoes",
    "week": "2026-11-25",
    "name": "Cajun-butter turkey breast with hot honey sweet potatoes & 10-minute cranberry sauce",
