@@ -1,6 +1,31 @@
 {
- "updated": 1796207875664,
+ "updated": 1796207955553,
  "deals": [
+  {
+   "id": "web-bose-qc-sc-2nd-gen-costco-20261202",
+   "item": "Bose QuietComfort SC Headphones (2nd Gen)",
+   "store": "Costco",
+   "price": 179.99,
+   "was": 319.99,
+   "notes": "Costco member-only savings ($140 off), valid through Dec 20.",
+   "at": 1796207955553,
+   "src": "Costco",
+   "srcUrl": "https://www.costco.com/warehouse-hot-buys.html",
+   "url": "https://www.costco.com/p/-/4201038052",
+   "expires": 1797839940000
+  },
+  {
+   "id": "web-rubbermaid-easy-store-30pc-target-20261202",
+   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Listed on Target's clearance page at half off.",
+   "at": 1796207955553,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-hp-omnibook3-oled-20261202",
    "item": "HP OmniBook 3 14\" OLED Laptop (Snapdragon X, 16GB, 256GB)",
