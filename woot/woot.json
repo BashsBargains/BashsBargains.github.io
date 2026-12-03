@@ -1,5 +1,5 @@
 {
- "updated": 1796244644040,
+ "updated": 1796297234902,
  "offers": [
   {
    "id": "woot-mario-wonder-20261202",
@@ -117,6 +117,311 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Christmas-Decor-Lighting-Deals-at-Woot-Up-to-86-off-free-shipping-w-Prime/22455104.html",
    "notes": "String lights, inflatables, trees and wreaths from National Tree Company, Twinkly and Sunline. Free shipping with Prime."
+  },
+  {
+   "id": "woot-nfl-ncaa-holiday-20261203",
+   "title": "Woot NFL & NCAA Holiday Deals (up to 80% off)",
+   "price": 15,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors",
+    "Clothing"
+   ],
+   "url": "https://dealnews.com/NFL-NCAA-Holiday-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22462119.html",
+   "start": "2026-12-03T05:49:00-05:00",
+   "end": "2026-12-03T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/NFL-NCAA-Holiday-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22462119.html",
+   "notes": "Today only. Fan gear from $15 (e.g. an NFL AirPods Pro case). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-kitchen-sale-20261203",
+   "title": "Woot Kitchen Sale (up to 80% off)",
+   "price": 7,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
+   "start": "2026-12-03T05:37:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
+   "notes": "Gadgets like milk frothers and wine openers from $7; Ninja Woodfire Oven & Smoker $252. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-philips-baristina-20261203",
+   "title": "Philips Baristina Espresso Machine + Milk Frother Bundle",
+   "price": 195,
+   "was": 530,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
+   "start": "2026-12-03T05:37:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
+   "notes": "Part of the Woot Kitchen Sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-solar-generator-sale-20261203",
+   "title": "Woot Solar Power & Generator Sale (up to 71% off)",
+   "price": 17,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Woot-Solar-Power-Generator-Sale-Up-to-71-off-free-shipping-w-Prime/22462111.html",
+   "start": "2026-12-03T05:46:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Solar-Power-Generator-Sale-Up-to-71-off-free-shipping-w-Prime/22462111.html",
+   "notes": "Power stations, 100W–230W solar panels, generators; EBL 2400W power station $499. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-dec-best-sellers-20261202",
+   "title": "Woot December Best Sellers (up to 99% off)",
+   "price": 4,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-December-Best-Sellers-Up-to-99-off-free-shipping-w-Prime/22458518.html",
+   "start": "2026-12-02T04:30:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-December-Best-Sellers-Up-to-99-off-free-shipping-w-Prime/22458518.html",
+   "notes": "Like-new Echo devices from $4, clothing from $8, scratch & dent Shark handheld vac $90. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-home-kitchen-clearance-20261202",
+   "title": "Woot Home & Kitchen Clearance (up to 84% off + extra $10 off $50)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Home-Kitchen-Clearance-for-Up-to-84-off-extra-10-off-50-free-shipping-w-Prime/22458739.html",
+   "start": "2026-12-02T06:55:00-05:00",
+   "end": "2026-12-08T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Home-Kitchen-Clearance-for-Up-to-84-off-extra-10-off-50-free-shipping-w-Prime/22458739.html",
+   "notes": "Code HOMETEN takes $10 off $50 (2 uses per customer). Items from under $2; 6-piece knife set $19. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-birkenstock-20261202",
+   "title": "Woot Birkenstock Sale (up to 35% off + extra 30% off)",
+   "price": 21,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://dealnews.com/Birkenstock-Sale-at-Woot-Up-to-35-off-extra-30-off-free-shipping-w-Prime/22458720.html",
+   "start": "2026-12-02T06:44:00-05:00",
+   "end": "2026-12-04T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Birkenstock-Sale-at-Woot-Up-to-35-off-extra-30-off-free-shipping-w-Prime/22458720.html",
+   "notes": "Kids' pairs from $21, EVA styles $28, Arizona leather $67 (list $140). Extra 30% off at final checkout for new customers; existing customers get 20%. Free shipping with Prime."
+  },
+  {
+   "id": "woot-desktop-sale-20261202",
+   "title": "Woot Desktop Sale (refurb mini PCs from $110)",
+   "price": 110,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Woot-Desktop-Sale-for-Up-to-38-off-refurbs-from-110-free-shipping-w-Prime/22458696.html",
+   "start": "2026-12-02T06:29:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Desktop-Sale-for-Up-to-38-off-refurbs-from-110-free-shipping-w-Prime/22458696.html",
+   "notes": "Up to 38% off; refurbished Lenovo ThinkCentre minis from $110, MSI RTX 5060 gaming desktops from $1,221. Free shipping with Prime."
+  },
+  {
+   "id": "woot-overstock-clearance-20261202",
+   "title": "Woot Overstock Clearance Sale (up to 87% off + extra 30% off 3+)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Overstock-Clearance-Sale-Up-to-87-off-extra-30-off-3-free-shipping-w-Prime/22458620.html",
+   "start": "2026-12-02T05:45:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Overstock-Clearance-Sale-Up-to-87-off-extra-30-off-3-free-shipping-w-Prime/22458620.html",
+   "notes": "Extra 30% off automatically when you buy 3+ items from the event. Home, sports, tools, grocery and tech. Free shipping with Prime."
+  },
+  {
+   "id": "woot-holiday-gaming-20261202",
+   "title": "Woot Super Awesome Holiday Gaming Sale (up to 85% off + extra 20% off)",
+   "price": 2.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
+   "start": "2026-12-02T08:38:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
+   "notes": "Code SUPER20: extra 20% off (max $40, once per customer). Cases and stands from $2.99, controllers $9.99+. Free shipping with Prime."
+  },
+  {
+   "id": "woot-switch-oled-refurb-20261202",
+   "title": "Nintendo Switch OLED Console",
+   "price": 229,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
+   "start": "2026-12-02T08:38:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
+   "notes": "Grade A refurbished, in the Holiday Gaming Sale; code SUPER20 may take up to $40 more off. Free shipping with Prime."
+  },
+  {
+   "id": "woot-hyperkin-captain-20261202",
+   "title": "Hyperkin Captain+ Wired Hall Effect Controller for N64",
+   "price": 11.99,
+   "was": 30,
+   "cond": "",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://slickdeals.net/f/20459508-11-99-hyperkin-captain-wired-hall-effect-controller-for-n64-m64-at-woot",
+   "start": "2026-12-02T04:39:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20459508-11-99-hyperkin-captain-wired-hall-effect-controller-for-n64-m64-at-woot",
+   "notes": "$14.99 before code SUPER20. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-travel-sale-20261202",
+   "title": "Woot Travel Sale (up to 78% off + free items for new customers)",
+   "price": 1.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
+   "start": "2026-12-02T06:12:00-05:00",
+   "end": "2026-12-09T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
+   "notes": "Code JETSET (new customers, once per account): Travelon RFID sling bag $1.99, JanSport 15\" laptop backpack $4.99, some items free. Tumi Alpha backpack $355."
+  },
+  {
+   "id": "woot-dock-adapter-20261203",
+   "title": "Woot Dock & Adapter Deals (up to 75% off + extra 25% off)",
+   "price": 14,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
+   "start": "2026-12-03T05:43:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
+   "notes": "Code WOOTDOCK25 for an extra 25% off. Sabrent USB-C to HDMI 2-pack $14, Steam Deck dock $40. Free shipping with Prime."
+  },
+  {
+   "id": "woot-belkin-11in1-dock-20261203",
+   "title": "Belkin Connect 11-in-1 Universal USB-C Pro Dock",
+   "price": 50,
+   "was": 120,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
+   "start": "2026-12-03T05:43:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
+   "notes": "Code WOOTDOCK25 may take an extra 25% off. Free shipping with Prime."
+  },
+  {
+   "id": "woot-ninja-luxe-cafe-20261201",
+   "title": "Ninja Luxe Café Premier Espresso Machine (Silver, scratch & dent)",
+   "price": 198.99,
+   "was": 600,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://slickdeals.net/f/20452125-198-99-ninja-luxe-caf-premier-espresso-machine-3-in-1-drip-coffee-cold-brew-grinder-silver-renewed-scratch-dent-at-woot",
+   "start": "2026-12-01T01:24:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20452125-198-99-ninja-luxe-caf-premier-espresso-machine-3-in-1-drip-coffee-cold-brew-grinder-silver-renewed-scratch-dent-at-woot",
+   "notes": "Scratch & dent: visible wear but tested working. 90-day Woot warranty, limit 3. Free shipping with Prime."
+  },
+  {
+   "id": "woot-echo-buy3-20261202",
+   "title": "Like-New Amazon Echo Devices (extra 30% off 3+)",
+   "price": 5.99,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://slickdeals.net/f/20458878-woot-buy-3-items-get-30-off-on-amazon-devices-does-not-include-accessories-free-s-h-w-prime",
+   "start": "2026-12-02T01:00:00-05:00",
+   "end": "2026-12-04T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20458878-woot-buy-3-items-get-30-off-on-amazon-devices-does-not-include-accessories-free-s-h-w-prime",
+   "notes": "Echo Dot 3rd gen $5.99 (no power adapter), Echo Auto from $6.99; extra 30% off 3+. 90-day Woot warranty. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-coat-outerwear-20261130",
+   "title": "Woot Coat & Outerwear Sale (up to 82% off + extra $10 off $50)",
+   "price": 9.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Woot-Coat-Outerwear-Cyber-Monday-Sale-for-Up-to-82-off-extra-10-off-50-free-shipping-w-Prime/22449563.html",
+   "start": "2026-11-30T05:49:00-05:00",
+   "end": "2026-12-07T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Coat-Outerwear-Cyber-Monday-Sale-for-Up-to-82-off-extra-10-off-50-free-shipping-w-Prime/22449563.html",
+   "notes": "Amazon Essentials jackets from $9.99; extra $10 off $50 at checkout, no code. Free shipping with Prime."
   }
  ]
 }
