@@ -1,6 +1,110 @@
 {
- "updated": 1796036000470,
+ "updated": 1796295441909,
  "deals": [
+  {
+   "id": "dominos-half-off-pizzas-dec-2026",
+   "chain": "Domino's",
+   "cat": "Pizza",
+   "offer": "50% off all menu-priced pizzas",
+   "how": "Through Dec 9. Half off any menu-priced pizza, any size, specialty pizzas included, when you order on dominos.com or in the Domino's app. Sides aren't included. Phone and walk-in orders don't count.",
+   "where": [
+    "Pickup",
+    "Delivery",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Order online or in the Domino's app and the half-off price shows up.",
+   "start": "2026-11-30",
+   "ends": "2026-12-09",
+   "link": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday",
+   "linkText": "See Domino's deal",
+   "official": true,
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
+   "chain": "McDonald's",
+   "cat": "Breakfast",
+   "offer": "$2 breakfast sandwich once a week in the app",
+   "how": "Through Dec 31. MyMcDonald's Rewards members can get an Egg McMuffin, Sausage, Egg & Cheese McGriddles, Bacon, Egg & Cheese Biscuit or another listed sandwich for $2, once a week, in the app. Not on delivery. Participating locations.",
+   "where": [
+    "App",
+    "In store",
+    "Pickup"
+   ],
+   "code": "",
+   "ask": "No code. Add the $2 Breakfast Sandwich deal in the McDonald's app's Deals section.",
+   "repeat": "Once a week",
+   "ends": "2026-12-31",
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
+   "linkText": "See McDonald's deals",
+   "official": true,
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "dunkin-free-donut-fridays-dec-2026",
+   "chain": "Dunkin'",
+   "cat": "Breakfast",
+   "offer": "Free classic donut with any drink on Fridays Dec 4 and Dec 11",
+   "how": "Dunkin' Rewards members get a free classic donut with any drink on Fri Dec 4 and Fri Dec 11. Order ahead in the app, scan your Rewards ID or pay with your enrolled Dunkin' card. One per member per Friday; fancies and specialty donuts don't count, and the drink can't be part of the $6 Meal Deal.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Scan your Dunkin' Rewards ID or order in the app.",
+   "repeat": "Fridays Dec 4 and 11",
+   "start": "2026-12-04",
+   "ends": "2026-12-11",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
+   "linkText": "See Dunkin's deal",
+   "official": true,
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "subway-cookie-day-2026",
+   "chain": "Subway",
+   "cat": "Sandwiches",
+   "offer": "Free cookie with any order on National Cookie Day (Dec 4)",
+   "how": "Friday, Dec 4 only. Get a free fresh-baked cookie with any order. Reports say it's for Subway Sub Club (rewards) members, so sign in to the app or scan your account. Participating locations.",
+   "where": [
+    "In store",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Scan your Subway rewards account or order in the app on Dec 4.",
+   "start": "2026-12-04",
+   "ends": "2026-12-04",
+   "link": "https://www.subway.com/en-us",
+   "linkText": "Go to Subway",
+   "official": false,
+   "src": "NerdWallet",
+   "srcUrl": "https://www.nerdwallet.com/finance/news/national-cookie-day",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "insomnia-cookie-day-2026",
+   "chain": "Insomnia Cookies",
+   "cat": "Dessert",
+   "offer": "Buy a Chocolate Meltdown cookie, get a free Classic Cookie (Dec 4)",
+   "how": "Friday, Dec 4 only (National Cookie Day). Buy the one-day Chocolate Meltdown cookie and get a Classic Cookie free, in store or online, while supplies last. Insomnia has several Philly-area shops.",
+   "where": [
+    "In store",
+    "Pickup",
+    "Delivery"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the National Cookie Day deal.",
+   "start": "2026-12-04",
+   "ends": "2026-12-04",
+   "link": "https://insomniacookies.com/",
+   "linkText": "Go to Insomnia Cookies",
+   "official": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/national-cookie-day-deals",
+   "checked": "2026-12-03"
+  },
   {
    "id": "popeyes-monday-free-wings",
    "chain": "Popeyes",
@@ -19,28 +123,9 @@
    "link": "https://www.popeyes.com/",
    "linkText": "Go to Popeyes",
    "official": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-   "checked": "2026-11-23"
-  },
-  {
-   "id": "mcdonalds-8-qpc-meal-nov-2026",
-   "chain": "McDonald's",
-   "cat": "Burgers",
-   "offer": "$8 Quarter Pounder with Cheese meal",
-   "how": "Limited time: a Quarter Pounder with Cheese, medium fries and a Coke for $8 in the McDonald's app. Not valid on delivery. Price and participation may vary by location.",
-   "where": [
-    "In store",
-    "Pickup",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Find the $8 Quarter Pounder with Cheese meal in the McDonald's app.",
-   "start": "2026-11-02",
-   "link": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
-   "linkText": "See McDonald's deals",
-   "official": true,
-   "checked": "2026-11-19"
+   "src": "Sporked",
+   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-10/",
+   "checked": "2026-12-03"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -57,7 +142,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -75,7 +160,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "outback-kids-eat-free",
@@ -94,7 +179,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -111,7 +196,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "outback-tuesday-tails",
@@ -128,7 +213,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "wendys-half-off-daves-single-foxbignoon",
@@ -149,7 +234,7 @@
    "official": false,
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   {
    "id": "shake-shack-chicken-sundays",
@@ -169,7 +254,7 @@
    "link": "https://shakeshack.com/national-regional-offers",
    "linkText": "See Shake Shack's offers",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "shake-shack-shack-sundays-2026",
@@ -191,7 +276,7 @@
    "official": false,
    "src": "Living On The Cheap",
    "srcUrl": "https://livingonthecheap.com/shake-shack-sundays-free-burger-chicken-sandwich-promo-code/",
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -210,7 +295,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -228,7 +313,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -246,7 +331,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
@@ -263,17 +348,17 @@
    "ask": "No code. Add the free fries deal in the McDonald's app's Deals section.",
    "ends": "2026-12-31",
    "repeat": "Once a week",
-   "link": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
    "chain": "Dunkin'",
    "cat": "Breakfast",
    "offer": "$6 Meal Deal: bacon, egg & cheese, hash browns and a medium coffee",
-   "how": "For a limited time, get a Bacon, Egg and Cheese sandwich, hash browns and a medium hot or iced coffee for $6 at participating Dunkin' locations.",
+   "how": "Through the end of the year, get a Bacon, Egg and Cheese sandwich, hash browns and a medium hot or iced coffee for $6 at participating Dunkin' locations. No substitutions.",
    "where": [
     "In store",
     "Pickup",
@@ -281,32 +366,10 @@
    ],
    "code": "",
    "ask": "No code. Just ask for the $6 Meal Deal.",
-   "link": "https://news.dunkindonuts.com/news/spend-your-extra-hour-with-dunkin-novemebr-2026",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-11-19"
-  },
-  {
-   "id": "shake-shack-bogoshack-nov-2026",
-   "chain": "Shake Shack",
-   "cat": "Burgers",
-   "offer": "Buy one Single ShackBurger, get one free",
-   "how": "Through Nov 30. Put two Single ShackBurgers in your cart and use the code at an in-Shack kiosk or in the Shake Shack app or website (pickup or delivery). One free burger per order, max $9.99 off; add-ons like bacon cost extra. Not on third-party delivery apps.",
-   "where": [
-    "In store",
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "BOGOSHACK",
-   "start": "2026-11-12",
-   "ends": "2026-11-30",
-   "link": "https://shakeshack.com/national-regional-offers",
-   "linkText": "See Shake Shack's offers",
-   "official": false,
-   "src": "Living On The Cheap",
-   "srcUrl": "https://livingonthecheap.com/bogo-buy-one-get-one-free-promo-code-shake-shack-november/",
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -325,7 +388,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -345,7 +408,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -365,7 +428,7 @@
    "linkText": "See Margaritas' specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -385,7 +448,7 @@
    "linkText": "See KC's Alley's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -405,7 +468,7 @@
    "linkText": "See Drake Tavern's Burger Night",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -425,7 +488,7 @@
    "linkText": "See Drake Tavern's Taco Tuesday",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -445,7 +508,7 @@
    "linkText": "See Kabuto's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -465,7 +528,7 @@
    "linkText": "See Southern Cross Kitchen's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -485,7 +548,7 @@
    "linkText": "See NaBrasa's pricing",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -505,7 +568,7 @@
    "linkText": "See Al Pastor's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -525,7 +588,7 @@
    "linkText": "See Appetites on Main's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -547,7 +610,7 @@
    "linkText": "See The Pizza Stop's coupons",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -567,7 +630,7 @@
    "linkText": "See Mike's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -587,7 +650,7 @@
    "linkText": "See Pinocchio's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -608,7 +671,7 @@
    "linkText": "See VIP Pizza's weekly specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -629,7 +692,7 @@
    "linkText": "See Bravo Pizza's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -637,7 +700,7 @@
    "chain": "Hog Island Steaks",
    "cat": "American",
    "offer": "Lunch combos from $6.99",
-   "how": "Daily 11am–3pm: two plain slices and a soda $6.99, six wings with fries and a soda $12.99, cheeseburger with fries and a soda $14.99.",
+   "how": "Daily 11am–3pm: two plain slices and a soda $6.99, six wings with fries and a soda $12.99, cheeseburger with fries and a soda $13.99.",
    "where": [
     "In store",
     "Pickup",
@@ -651,7 +714,7 @@
    "linkText": "See Hog Island's lunch specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-11-19",
+   "checked": "2026-12-03",
    "srcDate": "Oct 2026"
   },
   {
@@ -672,7 +735,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-03"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -690,66 +753,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-11-19"
-  },
-  {
-   "id": "chipotle-cyber26-free-delivery-2026",
-   "chain": "Chipotle",
-   "cat": "Mexican",
-   "offer": "$0 delivery fee on $10+ orders",
-   "how": "Nov 27–30. Use the code on a delivery order of at least $10 in the Chipotle app or on chipotle.com. Delivery menu prices can be higher and other fees still apply.",
-   "where": [
-    "Delivery",
-    "App"
-   ],
-   "code": "CYBER26",
-   "start": "2026-11-27",
-   "ends": "2026-11-30",
-   "link": "https://www.chipotle.com/",
-   "linkText": "Go to Chipotle",
-   "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-10/",
-   "checked": "2026-11-23"
-  },
-  {
-   "id": "burger-king-free-chicken-sandwich-royal-perks",
-   "chain": "Burger King",
-   "cat": "Chicken",
-   "offer": "Free Original Chicken Sandwich with a $3 purchase",
-   "how": "Royal Perks members (free to join) get an Original Chicken Sandwich free with any $3+ order on the Burger King app or website. Limited time.",
-   "where": [
-    "App",
-    "Pickup"
-   ],
-   "code": "",
-   "ask": "No code. Look for the offer in the Burger King app's Offers section.",
-   "link": "https://www.bk.com/",
-   "linkText": "Go to Burger King",
-   "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-10/",
-   "checked": "2026-11-23"
-  },
-  {
-   "id": "taco-bell-1-chalupa-supreme-dec-2026",
-   "chain": "Taco Bell",
-   "cat": "Mexican",
-   "offer": "$1 Chalupa Supreme with a $15+ app order",
-   "how": "Through Dec 4. Taco Bell Rewards members can add a Chalupa Supreme for $1 to any app order of $15 or more. One per member.",
-   "where": [
-    "App",
-    "Pickup"
-   ],
-   "code": "",
-   "ask": "No code. Find the offer in the Taco Bell app's Rewards tab.",
-   "ends": "2026-12-04",
-   "link": "https://www.tacobell.com/offers-and-deals",
-   "linkText": "See Taco Bell deals",
-   "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-10/",
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   }
  ],
  "apps": [],
