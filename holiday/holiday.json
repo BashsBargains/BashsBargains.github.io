@@ -1,5 +1,5 @@
 {
- "updated": 1796242421762,
+ "updated": 1796296493256,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -61,22 +61,22 @@
   {
    "id": "amazon",
    "name": "Amazon",
-   "status": "expected",
-   "early": "Not announced yet. Guides estimate about Dec 18 for Prime standard shipping; check the \"Arrives by\" date on each item",
-   "main": "Cyber Week sale has ended, though some deals are still live",
+   "status": "live",
+   "early": "Not announced yet. Check the \"Arrives by\" date on each item",
+   "main": "Cyber Week sale is over, but plenty of Cyber Monday prices are still live; same-day delivery offered on Dec 24 in many areas (slots fill up early)",
    "ad": "",
-   "src": "WDC News 6 (Dec 1, 2026)",
-   "srcUrl": "https://wdcnews6.com/10-stores-with-extended-cyber-week-sales-walmart-home-depot-best-buy-and-more/"
+   "src": "WTVR / Scripps (Nov 30, 2026)",
+   "srcUrl": "https://www.wtvr.com/life/holidays-and-celebrations/shipping-holiday-gifts-here-are-the-2026-christmas-delivery-deadlines"
   },
   {
    "id": "walmart",
    "name": "Walmart",
-   "status": "live",
+   "status": "expected",
    "early": "Not announced yet. Walmart says it doesn't guarantee delivery by Dec 25 (last year standard shipping closed Dec 23)",
-   "main": "Online Cyber Monday deals through today, Dec 2; stores close at 6pm on Christmas Eve",
+   "main": "Cyber Monday event ended Dec 2; Holiday Ham Meal Basket available Dec 1–24; stores close at 6pm on Christmas Eve",
    "ad": "",
-   "src": "Cool Mom Picks (Nov 29, 2026)",
-   "srcUrl": "https://coolmompicks.com/christmas-shipping-deadlines"
+   "src": "Walmart press release (Oct 26, 2026)",
+   "srcUrl": "https://www.businesswire.com/news/home/20261026164255/en/Walmart-Unwraps-Three-Major-Holiday-Shopping-Events-Bringing-Big-Savings-on-Gifts-and-Seasonal-Favorites"
   },
   {
    "id": "target",
@@ -93,17 +93,17 @@
    "name": "Best Buy",
    "status": "live",
    "early": "Not announced yet",
-   "main": "Cyber Week deals through Dec 6, plus \"24 Days of More\": a new set of 24-hour deals every day until Christmas",
+   "main": "Cyber Week deals through Sun, Dec 6, plus \"24 Days of More\": new 24-hour deals every day until Christmas. Extended returns: buys from Oct 30–Dec 31 can go back through Jan 15, 2027",
    "ad": "",
-   "src": "9to5Toys (Dec 1, 2026)",
-   "srcUrl": "https://9to5toys.com/2026/12/01/best-buy-cyber-week-deals-24-days-holiday-sale/"
+   "src": "Best Buy holiday FAQ",
+   "srcUrl": "https://www.bestbuy.com/site/help-topics/best-buy-holiday-faqs/pcmcat748300621076.c?id=pcmcat748300621076"
   },
   {
    "id": "home-depot",
    "name": "Home Depot",
-   "status": "live",
+   "status": "expected",
    "early": "Not announced yet",
-   "main": "Black Friday & Cyber savings end today, Dec 2 (tools, appliances, trees and holiday lights)",
+   "main": "Black Friday & Cyber savings ended Dec 2; free holiday kids' workshops and freebies this month",
    "ad": "",
    "src": "WDC News 6 (Dec 1, 2026)",
    "srcUrl": "https://wdcnews6.com/10-stores-with-extended-cyber-week-sales-walmart-home-depot-best-buy-and-more/"
@@ -113,7 +113,7 @@
    "name": "Lowe's",
    "status": "live",
    "early": "Not announced yet; MyLowe's Rewards members get free same-day delivery on eligible $25+ orders placed by 2pm",
-   "main": "Cyber Deals end today, Dec 2; December Deal Drops run Dec 3–24; stores closed Christmas Day",
+   "main": "December Deal Drops Dec 3–24; free holiday mug + reusable bag for MyLowe's Rewards members Dec 5 (while supplies last); stores closed Christmas Day",
    "ad": "",
    "src": "Lowe's press release (Nov 2026)",
    "srcUrl": "https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-holiday-2026-lineup-new-gifts-and-decor-mylowes-rewards-perks-and-weeks-of-black-friday-savings"
@@ -141,12 +141,12 @@
   {
    "id": "kohls",
    "name": "Kohl's",
-   "status": "expected",
-   "early": "Not announced yet",
-   "main": "December sale dates not announced yet",
+   "status": "live",
+   "early": "Order online by 1pm local time on Dec 24 for same-day store pickup; most stores open 7am–7pm Christmas Eve",
+   "main": "$10 Kohl's Cash for every $50 spent through Dec 24; up to 50% off + extra 25% off on Super Weekends Dec 5–6 and 12–13 and the Holiday Savings Blitz Dec 19–20",
    "ad": "",
-   "src": "Kohl's press release (Oct 30, 2026)",
-   "srcUrl": "https://www.stocktitan.net/news/KSS/now-arriving-at-the-north-kohl-s-november-holiday-savings-ng8imkh0ktac.html"
+   "src": "Kohl's newsroom (Dec 2026)",
+   "srcUrl": "https://corporate.kohls.com/news/the-holiday-countdown-is-on-at-kohls-december-savings-exclusive-giveaways-and-convenient-ways-to-shop"
   },
   {
    "id": "bjs",
@@ -208,12 +208,12 @@
    "id": "hol-amazon-bose-qc-headphones",
    "item": "Bose QuietComfort Headphones (2nd Gen)",
    "store": "Amazon",
-   "price": 199,
+   "price": 169,
    "was": 359,
-   "notes": "Record-low price. Cyber Week price as of Dec 1; may change.",
-   "at": 1796144400000,
-   "src": "TechRadar",
-   "srcUrl": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart"
+   "notes": "Price as of Dec 1; may change.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
   },
   {
    "id": "hol-walmart-airpods-4",
@@ -369,6 +369,237 @@
    "src": "Slickdeals",
    "srcUrl": "https://daily.slickdeals.net/black-friday/lowes-best-black-friday-deals/",
    "expires": 1800507540000
+  },
+  {
+   "id": "hol-amazon-hp-14-laptop",
+   "item": "HP 14\" Laptop",
+   "store": "Amazon",
+   "price": 440,
+   "was": 999,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-amazon-beats-studio-pro",
+   "item": "Beats Studio Pro Wireless Headphones",
+   "store": "Amazon",
+   "price": 150,
+   "was": 300,
+   "notes": "Half off. Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-amazon-craftsman-v20-hand-vac",
+   "item": "CRAFTSMAN V20 Cordless Hand Vacuum",
+   "store": "Amazon",
+   "price": 59,
+   "was": 100,
+   "notes": "Record-low price. As of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-amazon-hanes-ecosmart-crew",
+   "item": "Hanes Men's EcoSmart Fleece Crewneck Sweatshirt",
+   "store": "Amazon",
+   "price": 8,
+   "was": 22,
+   "notes": "Price as of Dec 2; sizes and colors vary.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-walmart-bissell-powerforce-helix",
+   "item": "Bissell PowerForce Helix Upright Vacuum",
+   "store": "Walmart",
+   "price": 60,
+   "was": 110,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-walmart-shark-500-air-purifier",
+   "item": "Shark 500 True HEPA Air Purifier",
+   "store": "Walmart",
+   "price": 79,
+   "was": 149,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-walmart-inse-stick-vac",
+   "item": "Inse Cordless Stick Vacuum",
+   "store": "Walmart",
+   "price": 43,
+   "was": 120,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-best-buy-insignia-55-qf-qled",
+   "item": "Insignia 55\" QF Series 4K QLED Fire TV",
+   "store": "Best Buy",
+   "price": 200,
+   "was": 400,
+   "notes": "Half off. Price as of Dec 2; may change.",
+   "at": 1796248800000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/amazon-is-selling-a-999-hp-laptop-for-just-440-plus-10-more-deals-220000606.html"
+  },
+  {
+   "id": "hol-amazon-airtag-2",
+   "item": "Apple AirTag (2nd Gen)",
+   "store": "Amazon",
+   "price": 18.99,
+   "was": 29,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796143800000,
+   "src": "NBC Select",
+   "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
+  },
+  {
+   "id": "hol-amazon-samsung-frame-65",
+   "item": "Samsung The Frame 65\" Smart TV (2025)",
+   "store": "Amazon",
+   "price": 857.69,
+   "was": 1497.99,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796143800000,
+   "src": "NBC Select",
+   "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
+  },
+  {
+   "id": "hol-amazon-ember-mug-3",
+   "item": "Ember Mug 3",
+   "store": "Amazon",
+   "price": 99.99,
+   "was": 149.95,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796143800000,
+   "src": "NBC Select",
+   "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
+  },
+  {
+   "id": "hol-amazon-lego-succulents",
+   "item": "LEGO Botanicals Succulents (10309)",
+   "store": "Amazon",
+   "price": 27.99,
+   "was": 49.99,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796143800000,
+   "src": "NBC Select",
+   "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
+  },
+  {
+   "id": "hol-amazon-jbl-charge-6",
+   "item": "JBL Charge 6 Bluetooth Speaker",
+   "store": "Amazon",
+   "price": 139.95,
+   "was": 199.95,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796143800000,
+   "src": "NBC Select",
+   "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
+  },
+  {
+   "id": "hol-amazon-oura-ring-5",
+   "item": "Oura Ring 5",
+   "store": "Amazon",
+   "price": 299,
+   "was": 399,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
+  },
+  {
+   "id": "hol-amazon-garmin-forerunner-570",
+   "item": "Garmin Forerunner 570",
+   "store": "Amazon",
+   "price": 449,
+   "was": 549,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
+  },
+  {
+   "id": "hol-amazon-ninja-air-fryer-pro",
+   "item": "Ninja Air Fryer Pro 4-in-1",
+   "store": "Amazon",
+   "price": 78,
+   "was": 129,
+   "notes": "Lowest price ever. As of Dec 1; may change.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
+  },
+  {
+   "id": "hol-amazon-lg-c6-65-oled",
+   "item": "LG C6 65\" 4K OLED TV",
+   "store": "Amazon",
+   "price": 1399,
+   "was": 2699,
+   "notes": "As of Dec 1; a bit above the $1,269 Cyber Monday low.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
+  },
+  {
+   "id": "hol-amazon-galaxy-s26-ultra",
+   "item": "Samsung Galaxy S26 Ultra",
+   "store": "Amazon",
+   "price": 999,
+   "was": 1399,
+   "notes": "As of Dec 1; may change.",
+   "at": 1796161226000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
+  },
+  {
+   "id": "hol-target-cuisinart-air-fryer-toaster",
+   "item": "Cuisinart Air Fryer Toaster Oven",
+   "store": "Target",
+   "price": 99.99,
+   "was": 229.99,
+   "notes": "As of Dec 1; may change.",
+   "at": 1796137320000,
+   "src": "TODAY",
+   "srcUrl": "https://www.today.com/shop/cyber-monday-best-gifts-on-sale-2026-rcna611791"
+  },
+  {
+   "id": "hol-target-staub-baking-dish-set",
+   "item": "Staub Ceramic Rectangular Baking Dish Set",
+   "store": "Target",
+   "price": 59.99,
+   "was": 142,
+   "notes": "As of Dec 1; may change.",
+   "at": 1796137320000,
+   "src": "TODAY",
+   "srcUrl": "https://www.today.com/shop/cyber-monday-best-gifts-on-sale-2026-rcna611791"
+  },
+  {
+   "id": "hol-naadam-alpaca-sweater",
+   "item": "Naadam Lofty Alpaca Boatneck Sweater",
+   "store": "Naadam",
+   "price": 59,
+   "was": 198,
+   "notes": "As of Dec 1; sizes vary.",
+   "at": 1796137320000,
+   "src": "TODAY",
+   "srcUrl": "https://www.today.com/shop/cyber-monday-best-gifts-on-sale-2026-rcna611791"
   }
  ]
 }
