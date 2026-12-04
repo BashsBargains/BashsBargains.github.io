@@ -1,5 +1,5 @@
 {
- "updated": 1796297234902,
+ "updated": 1796383852398,
  "offers": [
   {
    "id": "woot-mario-wonder-20261202",
@@ -117,24 +117,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Christmas-Decor-Lighting-Deals-at-Woot-Up-to-86-off-free-shipping-w-Prime/22455104.html",
    "notes": "String lights, inflatables, trees and wreaths from National Tree Company, Twinkly and Sunline. Free shipping with Prime."
-  },
-  {
-   "id": "woot-nfl-ncaa-holiday-20261203",
-   "title": "Woot NFL & NCAA Holiday Deals (up to 80% off)",
-   "price": 15,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors",
-    "Clothing"
-   ],
-   "url": "https://dealnews.com/NFL-NCAA-Holiday-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22462119.html",
-   "start": "2026-12-03T05:49:00-05:00",
-   "end": "2026-12-03T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/NFL-NCAA-Holiday-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22462119.html",
-   "notes": "Today only. Fan gear from $15 (e.g. an NFL AirPods Pro case). Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-kitchen-sale-20261203",
@@ -422,6 +404,178 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Coat-Outerwear-Cyber-Monday-Sale-for-Up-to-82-off-extra-10-off-50-free-shipping-w-Prime/22449563.html",
    "notes": "Amazon Essentials jackets from $9.99; extra $10 off $50 at checkout, no code. Free shipping with Prime."
+  },
+  {
+   "id": "woot-holiday-haul-20261204",
+   "title": "Woot Holiday Haul Deals (extra 20% off daily deals, 30% for new customers)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other",
+    "Holiday"
+   ],
+   "url": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html",
+   "start": "2026-12-04T03:45:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html",
+   "notes": "Code HOLIDAYHAUL: extra 20% off select daily deals (30% for new customers); max $40 off per order ($60 for new customers). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-open-box-clearance-20261201",
+   "title": "Woot Open-Box Clearance Sale (up to 78% off)",
+   "price": 218,
+   "was": 0,
+   "cond": "Open Box",
+   "cats": [
+    "Electronics",
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "notes": "Open-box items may be missing non-essential pieces and carry a reduced warranty. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-surface-pro9-openbox-20261201",
+   "title": "Microsoft Surface Pro 9 13\" Tablet (open box)",
+   "price": 617,
+   "was": 1190,
+   "cond": "Open Box",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "notes": "Part of the Open-Box Clearance Sale; reduced warranty. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-dyson-sv29-openbox-20261201",
+   "title": "Dyson SV29 Outsize Extra Cordless Vacuum (open box)",
+   "price": 218,
+   "was": 0,
+   "cond": "Open Box",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
+   "notes": "About 45% off per DealNews; open-box with reduced warranty. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-iphone13pro-refurb-20261203",
+   "title": "Apple iPhone 13 Pro 128GB, unlocked (Grade A refurb, replaced parts)",
+   "price": 300,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Grade-A-Refurb-Unlocked-Apple-iPhone-13-Pro-128-GB-Replaced-Parts-for-300-free-shipping-w-Prime/22462286.html",
+   "start": "2026-12-03T12:00:00-05:00",
+   "end": "2027-01-08T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Grade-A-Refurb-Unlocked-Apple-iPhone-13-Pro-128-GB-Replaced-Parts-for-300-free-shipping-w-Prime/22462286.html",
+   "notes": "Near the best price DealNews has seen. Has a replaced part (shows a notice in Settings), not AppleCare eligible, battery at least 85%. 90-day Woot warranty. Free shipping with Prime."
+  },
+  {
+   "id": "woot-high-sierra-lineage-20261204",
+   "title": "High Sierra Lineage Flap Backpack (new Woot customers)",
+   "price": 2.99,
+   "was": 70,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/High-Sierra-Lineage-Flap-Backpack-for-3-free-shipping-w-Prime/22462135.html",
+   "start": "2026-12-04T06:45:00-05:00",
+   "end": "2026-12-09T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/High-Sierra-Lineage-Flap-Backpack-for-3-free-shipping-w-Prime/22462135.html",
+   "notes": "Price with code JETSET, new Woot customers only. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-electronics-liquidation-20261204",
+   "title": "Woot Electronics Liquidation Sale (up to 71% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
+   "start": "2026-12-04T06:45:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-muddy-manifest-2pk-20261204",
+   "title": "MUDDY Manifest Trail Camera 2-Pack",
+   "price": 83,
+   "was": 285,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
+   "start": "2026-12-04T06:45:00-05:00",
+   "end": "2026-12-05T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
+   "notes": "Part of the Electronics Liquidation Sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-staff-picks-20261204",
+   "title": "Woot Black Friday Staff Pick Deals (up to 83% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Black-Friday-Staff-Pick-Deals-Up-to-83-off-free-shipping-w-Prime/22430644.html",
+   "start": "2026-12-04T06:45:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Black-Friday-Staff-Pick-Deals-Up-to-83-off-free-shipping-w-Prime/22430644.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-tumi-alpha-backpack-20261204",
+   "title": "Tumi Alpha Expandable Laptop Backpack",
+   "price": 355,
+   "was": 595,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
+   "start": "2026-12-04T06:45:00-05:00",
+   "end": "2026-12-09T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
+   "notes": "Part of the Woot Travel Sale (code JETSET may take an extra 15% off eligible items). Free shipping with Prime."
   }
  ]
 }
