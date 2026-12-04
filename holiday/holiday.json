@@ -1,5 +1,5 @@
 {
- "updated": 1796296493256,
+ "updated": 1796382864563,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -72,11 +72,11 @@
    "id": "walmart",
    "name": "Walmart",
    "status": "expected",
-   "early": "Not announced yet. Walmart says it doesn't guarantee delivery by Dec 25 (last year standard shipping closed Dec 23)",
+   "early": "No cutoff posted; Walmart says it doesn't guarantee delivery by Fri, Dec 25. Check the delivery date at checkout",
    "main": "Cyber Monday event ended Dec 2; Holiday Ham Meal Basket available Dec 1–24; stores close at 6pm on Christmas Eve",
    "ad": "",
-   "src": "Walmart press release (Oct 26, 2026)",
-   "srcUrl": "https://www.businesswire.com/news/home/20261026164255/en/Walmart-Unwraps-Three-Major-Holiday-Shopping-Events-Bringing-Big-Savings-on-Gifts-and-Seasonal-Favorites"
+   "src": "Walmart (Nov 13, 2026)",
+   "srcUrl": "https://corporate.walmart.com/askwalmart/when-should-i-order-from-walmart-for-delivery-before-christmas-2026"
   },
   {
    "id": "target",
@@ -93,7 +93,7 @@
    "name": "Best Buy",
    "status": "live",
    "early": "Not announced yet",
-   "main": "Cyber Week deals through Sun, Dec 6, plus \"24 Days of More\": new 24-hour deals every day until Christmas. Extended returns: buys from Oct 30–Dec 31 can go back through Jan 15, 2027",
+   "main": "Cyber Week deals through Sun, Dec 6, plus \"24 Days of More\": new 24-hour deals every day until Christmas (Dec 4: AirPods 5 for $99). Extended returns: buys from Oct 30–Dec 31 can go back through Jan 15, 2027",
    "ad": "",
    "src": "Best Buy holiday FAQ",
    "srcUrl": "https://www.bestbuy.com/site/help-topics/best-buy-holiday-faqs/pcmcat748300621076.c?id=pcmcat748300621076"
@@ -161,6 +161,18 @@
  ],
  "deals": [
   {
+   "id": "hol-best-buy-airpods-5",
+   "item": "Apple AirPods 5 (base model)",
+   "store": "Best Buy",
+   "price": 99,
+   "was": 129,
+   "notes": "Today only (Dec 4) in Best Buy's 24 Days of Deals. Lowest price tracked. Base model without the wireless charging case.",
+   "at": 1796373120000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/04/apples-new-airpods-5-hit-all-time-low-down-at-99-for-today-only/",
+   "expires": 1796446740000
+  },
+  {
    "id": "hol-amazon-tcl-75-qm8l",
    "item": "TCL 75\" QM8L Mini-LED TV",
    "store": "Amazon",
@@ -208,23 +220,12 @@
    "id": "hol-amazon-bose-qc-headphones",
    "item": "Bose QuietComfort Headphones (2nd Gen)",
    "store": "Amazon",
-   "price": 169,
+   "price": 199,
    "was": 359,
-   "notes": "Price as of Dec 1; may change.",
-   "at": 1796161226000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
-  },
-  {
-   "id": "hol-walmart-airpods-4",
-   "item": "Apple AirPods 4",
-   "store": "Walmart",
-   "price": 89,
-   "was": 129.99,
-   "notes": "Cyber Week price as of Dec 1; may change.",
-   "at": 1796144400000,
-   "src": "TechRadar",
-   "srcUrl": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart"
+   "notes": "Select colors only. Price as of Dec 2; may change.",
+   "at": 1796232660000,
+   "src": "Consequence",
+   "srcUrl": "https://consequence.net/2026/12/best-extended-cyber-monday-deals-still-live-2026/"
   },
   {
    "id": "hol-amazon-blink-doorbell-2k",
@@ -514,17 +515,6 @@
    "srcUrl": "https://nbcnews.com/select/shopping/amazon-black-friday-2026-deals-rcna611462"
   },
   {
-   "id": "hol-amazon-oura-ring-5",
-   "item": "Oura Ring 5",
-   "store": "Amazon",
-   "price": 299,
-   "was": 399,
-   "notes": "Lowest price ever. As of Dec 1; may change.",
-   "at": 1796161226000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://www.tomsguide.com/live/news/cyber-monday-deals-you-can-still-get-tuesday-1-december-26"
-  },
-  {
    "id": "hol-amazon-garmin-forerunner-570",
    "item": "Garmin Forerunner 570",
    "store": "Amazon",
@@ -600,6 +590,127 @@
    "at": 1796137320000,
    "src": "TODAY",
    "srcUrl": "https://www.today.com/shop/cyber-monday-best-gifts-on-sale-2026-rcna611791"
+  },
+  {
+   "id": "hol-amazon-samsung-odyssey-g9-49",
+   "item": "Samsung Odyssey G9 49\" Curved QD-OLED Gaming Monitor (G91SD)",
+   "store": "Amazon",
+   "price": 777.75,
+   "was": 1300,
+   "notes": "All-time low as of Dec 3; may change.",
+   "at": 1796317200000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/03/samsung-odyssey-qd-oled-curved-ultrawide-monitor-is-522-off-all-time-low/"
+  },
+  {
+   "id": "hol-amazon-hisense-75-u7",
+   "item": "Hisense 75\" U7 Mini-LED 4K TV (2026)",
+   "store": "Amazon",
+   "price": 997.99,
+   "was": 1999.99,
+   "notes": "Half off. Price as of Dec 1; may change.",
+   "at": 1796172900000,
+   "src": "iClarified",
+   "srcUrl": "https://www.iclarified.com/104001/deals-still-available-after-cyber-monday-2026"
+  },
+  {
+   "id": "hol-amazon-beats-solo-4",
+   "item": "Beats Solo 4 On-Ear Headphones",
+   "store": "Amazon",
+   "price": 99,
+   "was": 199.95,
+   "notes": "About half off. Price as of Dec 2; may change.",
+   "at": 1796232660000,
+   "src": "Consequence",
+   "srcUrl": "https://consequence.net/2026/12/best-extended-cyber-monday-deals-still-live-2026/"
+  },
+  {
+   "id": "hol-amazon-jbl-tour-pro-3",
+   "item": "JBL Tour Pro 3 Wireless Earbuds",
+   "store": "Amazon",
+   "price": 169.95,
+   "was": 329.95,
+   "notes": "Price as of Dec 1; may change.",
+   "at": 1796172900000,
+   "src": "iClarified",
+   "srcUrl": "https://www.iclarified.com/104001/deals-still-available-after-cyber-monday-2026"
+  },
+  {
+   "id": "hol-amazon-shark-ai-ultra-robot",
+   "item": "Shark AI Ultra Robot Vacuum",
+   "store": "Amazon",
+   "price": 249.99,
+   "was": 449.99,
+   "notes": "Price as of Dec 1; may change.",
+   "at": 1796172900000,
+   "src": "iClarified",
+   "srcUrl": "https://www.iclarified.com/104001/deals-still-available-after-cyber-monday-2026"
+  },
+  {
+   "id": "hol-amazon-shark-flexstyle",
+   "item": "Shark FlexStyle Air Styler",
+   "store": "Amazon",
+   "price": 199,
+   "was": 349.99,
+   "notes": "Price as of Dec 1; may change.",
+   "at": 1796172900000,
+   "src": "iClarified",
+   "srcUrl": "https://www.iclarified.com/104001/deals-still-available-after-cyber-monday-2026"
+  },
+  {
+   "id": "hol-amazon-garmin-inreach-mini-2",
+   "item": "Garmin inReach Mini 2 Satellite Communicator",
+   "store": "Amazon",
+   "price": 249,
+   "was": 399.99,
+   "notes": "Price as of Dec 1; may change.",
+   "at": 1796172900000,
+   "src": "iClarified",
+   "srcUrl": "https://www.iclarified.com/104001/deals-still-available-after-cyber-monday-2026"
+  },
+  {
+   "id": "hol-amazon-wall-climbing-rc-car",
+   "item": "Wall-Climbing Remote Control Car",
+   "store": "Amazon",
+   "price": 18.99,
+   "was": 38,
+   "notes": "Ships free. Price as of Dec 2; may change.",
+   "at": 1796241480000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/remote-control-car/"
+  },
+  {
+   "id": "hol-amazon-unicorn-train-set",
+   "item": "Unicorn Music & Lights Toy Train Set",
+   "store": "Amazon",
+   "price": 19.99,
+   "was": 40,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796237220000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kids-unicorn-train-set/"
+  },
+  {
+   "id": "hol-amazon-led-drawing-board",
+   "item": "Kids' LED Drawing Board with Lights & Music",
+   "store": "Amazon",
+   "price": 10.99,
+   "was": 28,
+   "notes": "Price as of Dec 2; may change.",
+   "at": 1796232720000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-led-drawing-board/"
+  },
+  {
+   "id": "hol-lowes-squishy-bucket-2pk",
+   "item": "Squishy Bucket Toys 2-Pack",
+   "store": "Lowe's",
+   "price": 9.98,
+   "was": 17,
+   "notes": "MyLowe's Rewards members; ships free. Price as of Dec 3.",
+   "at": 1796301960000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-squishy-toys/"
   }
  ]
 }
