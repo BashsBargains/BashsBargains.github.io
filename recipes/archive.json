@@ -2,6 +2,540 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-honey-garlic-drumsticks-cauliflower-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sticky honey-garlic drumsticks with roasted cauliflower & rice",
+   "serves": 5,
+   "total": 7,
+   "cal": 640,
+   "protein": 47,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Chicken drumsticks",
+     "store": "ShopRite",
+     "price": 1.29,
+     "unit": "/lb"
+    },
+    {
+     "item": "White cauliflower",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "honey",
+    "garlic",
+    "rice vinegar",
+    "sesame oil",
+    "red pepper flakes",
+    "garlic powder",
+    "vegetable oil",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Pat 3 lb drumsticks (10\u201312) dry, toss with 1 Tbsp oil, 1 tsp garlic powder, 1 tsp salt and \u00bd tsp pepper, and roast on a rack-lined sheet pan 25 minutes.",
+    "Cut 1 head cauliflower into florets, toss with 1 Tbsp oil, \u00bd tsp salt and \u00bd tsp red pepper flakes, and roast on a second pan for the rest of the cooking time. Start 1 cup rice.",
+    "Simmer the glaze 3 minutes: \u00bc cup honey, \u00bc cup soy sauce, 4 minced garlic cloves, 1 Tbsp rice vinegar, 1 tsp sesame oil and \u00bc tsp red pepper flakes, until syrupy.",
+    "Brush half the glaze over the drumsticks and roast 15\u201320 minutes more, until sticky and 175\u2013185\u00b0F at the bone (at least 165\u00b0F). Toss with the rest of the glaze and serve over rice with the cauliflower and sliced green onions."
+   ]
+  },
+  {
+   "id": "meal-smoky-beef-pepper-burrito-bowls-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky beef & pepper burrito bowls with lime crema",
+   "serves": 5,
+   "total": 12,
+   "cal": 750,
+   "protein": 37,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "80% lean ground beef",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Green bell peppers",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Shredded cheese",
+     "store": "ShopRite",
+     "price": 1.5
+    },
+    {
+     "item": "Sour cream",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "1 can black beans"
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "chili powder",
+    "cumin",
+    "smoked paprika",
+    "garlic",
+    "dried oregano",
+    "tomato paste",
+    "vegetable oil",
+    "white rice",
+    "hot sauce",
+    "salt"
+   ],
+   "steps": [
+    "Cook 1\u00bd cups rice. Stir in the zest of the lime, 2 Tbsp chopped cilantro and a pinch of salt when done.",
+    "Brown 1\u00bd lb ground beef in a large skillet 7\u20138 minutes, breaking it up, until no pink remains (160\u00b0F); spoon off extra fat. Add 1 diced onion and 2 sliced green peppers and cook 5 minutes.",
+    "Stir in 3 minced garlic cloves, 1 Tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika, 1 tsp oregano, 1 Tbsp tomato paste and 1 tsp salt; cook 1 minute, then add the drained black beans and \u00bd cup water and simmer 5 minutes.",
+    "Whisk \u00bd cup sour cream with the juice of the lime and a few dashes of hot sauce. Build bowls of rice, beef and peppers, 1 cup shredded cheese, lime crema and cilantro."
+   ]
+  },
+  {
+   "id": "meal-shrimp-fra-diavolo-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Spicy shrimp fra diavolo with garlic-butter linguine",
+   "serves": 4,
+   "total": 9,
+   "cal": 710,
+   "protein": 41,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Jumbo easy-peel shrimp, 2 lb bag",
+     "store": "ShopRite",
+     "price": 9.98
+    },
+    {
+     "item": "Bowl & Basket or De Cecco dry pasta, 1 lb",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "fresh parsley"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "garlic",
+    "red pepper flakes",
+    "dried oregano",
+    "Italian seasoning",
+    "grated Parmesan",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Thaw, peel and pat dry 1 lb of the shrimp (half the bag). Toss with \u00bd tsp salt, \u00bd tsp red pepper flakes and 1 tsp oregano. Start 1 lb pasta in well-salted boiling water.",
+    "Sear the shrimp in 2 Tbsp olive oil over high heat 1 minute per side; set aside (they finish in the sauce).",
+    "In the same pan, cook \u00bd diced onion in 1 Tbsp oil 4 minutes, add 5 sliced garlic cloves and \u00bd\u20131 tsp red pepper flakes for 1 minute, then a 28-oz can of tomatoes (crushed by hand), 1 tsp Italian seasoning and \u00bd tsp salt. Simmer 10 minutes.",
+    "Return the shrimp and simmer 2 minutes until opaque (145\u00b0F). Toss with the drained pasta, 2 Tbsp butter, a splash of pasta water, \u00bc cup Parmesan and chopped parsley."
+   ]
+  },
+  {
+   "id": "meal-lemon-oregano-salmon-smashed-potatoes-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Lemon-oregano salmon with crispy smashed potatoes",
+   "serves": 4,
+   "total": 15,
+   "cal": 700,
+   "protein": 39,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Fresh Atlantic salmon fillet",
+     "store": "ShopRite",
+     "price": 7.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "2 lemons"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "garlic",
+    "dried oregano",
+    "smoked paprika",
+    "garlic powder",
+    "red wine vinegar",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Boil 2 lb yellow potatoes in salted water 15\u201318 minutes until tender. Drain, smash each flat on an oiled sheet pan, drizzle with 3 Tbsp olive oil and season with 1 tsp salt, \u00bd tsp garlic powder and \u00bd tsp smoked paprika. Roast at 450\u00b0F 25 minutes until crisp.",
+    "Mix 1 Tbsp olive oil, 2 minced garlic cloves, 2 tsp oregano, the zest of 1 lemon, 1 tsp salt and \u00bd tsp pepper; rub over 1\u00bd lb salmon cut into 4 pieces.",
+    "Move the potatoes to the top rack, add the salmon to a second pan and roast 10\u201312 minutes until it flakes and reaches 145\u00b0F.",
+    "Melt 2 Tbsp butter with the juice of 1 lemon, 1 tsp red wine vinegar and a pinch of oregano; spoon over the salmon and potatoes and serve with the second lemon in wedges."
+   ]
+  },
+  {
+   "id": "meal-smothered-pork-chops-onion-gravy-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Southern smothered pork chops in onion gravy with creamy mashed potatoes",
+   "serves": 5,
+   "total": 11,
+   "cal": 630,
+   "protein": 45,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Boneless center-cut pork chops",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Yellow potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Half & half, 32 oz",
+     "store": "Lidl",
+     "price": 1.79
+    }
+   ],
+   "pantry": [
+    "flour",
+    "butter",
+    "vegetable oil",
+    "chicken broth",
+    "garlic powder",
+    "onion powder",
+    "smoked paprika",
+    "dried thyme",
+    "Worcestershire sauce",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Mix 1 tsp each garlic powder, onion powder and smoked paprika, \u00bd tsp thyme, 1\u00bd tsp salt and \u00bd tsp pepper. Season 2 lb boneless pork chops with half, then dredge lightly in \u00bc cup flour.",
+    "Brown the chops in 2 Tbsp oil over medium-high heat 3 minutes per side; set aside. Add 1 Tbsp butter and 2 thinly sliced onions to the pan and cook 10 minutes until golden.",
+    "Sprinkle 1 Tbsp flour and the rest of the seasoning over the onions, stir 1 minute, then whisk in 1\u00bd cups broth, 1 Tbsp Worcestershire and \u00bc cup half & half. Return the chops, cover and simmer on low 10\u201312 minutes until 145\u00b0F, then rest 3 minutes.",
+    "Meanwhile boil 2\u00bd lb peeled potatoes 15 minutes, drain and mash with 2 Tbsp butter, \u00bd cup warm half & half and 1 tsp salt. Serve the chops and gravy over the potatoes."
+   ]
+  },
+  {
+   "id": "meal-cauliflower-chickpea-curry-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Creamy cauliflower & chickpea curry (meatless)",
+   "serves": 4,
+   "total": 8,
+   "cal": 680,
+   "protein": 20,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "White cauliflower",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Half & half, 32 oz",
+     "store": "Lidl",
+     "price": 1.79
+    },
+    {
+     "item": "2 cans chickpeas"
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "vegetable oil",
+    "garlic",
+    "curry powder",
+    "cumin",
+    "chili powder",
+    "ground ginger",
+    "brown sugar",
+    "white rice",
+    "salt"
+   ],
+   "steps": [
+    "Toss 1 head cauliflower florets with 1 Tbsp oil and \u00bd tsp salt and roast at 425\u00b0F 20 minutes until browned at the edges. Start 1\u00bd cups rice.",
+    "In a large pot, cook 1 diced onion in 2 Tbsp oil 6 minutes. Add 4 minced garlic cloves, 2 Tbsp curry powder, 1 tsp cumin, \u00bd tsp ground ginger and \u00bc\u2013\u00bd tsp chili powder; stir 1 minute until fragrant.",
+    "Add half a 28-oz can of tomatoes (about 1\u00be cups), 2 drained cans chickpeas, \u00bd cup water, 1 tsp brown sugar and 1 tsp salt; simmer 10 minutes.",
+    "Stir in the roasted cauliflower and 1 cup half & half and simmer 5 minutes more without boiling. Finish with lime juice and cilantro; serve over rice."
+   ]
+  },
+  {
+   "id": "meal-chicken-paprikash-dec6",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Hungarian-style chicken paprikash with peppers over buttered noodles",
+   "serves": 5,
+   "total": 10,
+   "cal": 620,
+   "protein": 51,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Boneless skinless chicken breast, family size",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Green bell peppers",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Sour cream",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Bowl & Basket or De Cecco dry pasta, 1 lb",
+     "store": "ShopRite",
+     "price": 0.99
+    }
+   ],
+   "pantry": [
+    "butter",
+    "vegetable oil",
+    "sweet paprika",
+    "smoked paprika",
+    "garlic",
+    "flour",
+    "chicken broth",
+    "tomato paste",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Cut 2 lb chicken breast into 1\u00bd-inch pieces and season with 1 tsp salt, \u00bd tsp pepper and 1 tsp paprika. Brown in 1 Tbsp oil and 1 Tbsp butter over medium-high heat 4 minutes; set aside.",
+    "Add 1 Tbsp butter, 1 sliced onion and 2 sliced green peppers; cook 6 minutes. Stir in 3 minced garlic cloves, 2 Tbsp sweet paprika, 1 tsp smoked paprika, 1 Tbsp tomato paste and 1 Tbsp flour for 1 minute.",
+    "Whisk in 1\u00bd cups broth, return the chicken and simmer 8\u201310 minutes until the chicken reaches 165\u00b0F. Meanwhile cook 12 oz pasta.",
+    "Off the heat, stir \u00bd cup of the hot sauce into \u00be cup sour cream, then stir it all back into the pan (don't boil). Season to taste and serve over the pasta tossed with a little butter."
+   ]
+  },
+  {
+   "id": "meal-dijon-glazed-ham-honeycrisp-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Brown sugar-Dijon glazed ham with roasted Honeycrisp apples & red onions",
+   "serves": 6,
+   "total": 15,
+   "cal": 730,
+   "protein": 40,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Dulano hickory-smoked bone-in ham portion",
+     "store": "Lidl",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Honeycrisp apples, 2 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Red onions, 2 lb bag",
+     "store": "Lidl",
+     "price": 1.69
+    },
+    {
+     "item": "Head lettuce",
+     "store": "Lidl",
+     "price": 1.49
+    },
+    {
+     "item": "Ciabatta rolls",
+     "store": "Lidl",
+     "price": 0.5
+    }
+   ],
+   "pantry": [
+    "brown sugar",
+    "Dijon mustard",
+    "apple cider vinegar",
+    "butter",
+    "olive oil",
+    "ground cinnamon",
+    "ground cloves",
+    "dried thyme",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 325\u00b0F. Score the fat of a ham portion (about 7\u20138 lb; you'll have leftovers) in a diamond pattern, set it in a roasting pan with \u00bd cup water, cover with foil and bake about 15 minutes per lb until it reaches 140\u00b0F (it's already cooked).",
+    "Simmer the glaze 2 minutes: \u2153 cup brown sugar, 3 Tbsp Dijon, 2 Tbsp butter, 1 Tbsp cider vinegar, \u00bc tsp cinnamon and a pinch of cloves.",
+    "For the last 30 minutes, raise the oven to 400\u00b0F, uncover and brush the ham with glaze twice. Toss 2 lb sliced Honeycrisp apples and 2 red onions in wedges with 2 Tbsp oil, 1 tsp thyme and \u00bd tsp salt and roast alongside until caramelized.",
+    "Make a quick salad: lettuce tossed with 3 Tbsp olive oil, 1 Tbsp cider vinegar, 1 tsp Dijon and a pinch of salt. Slice the ham and serve with the apples, onions, salad and warm ciabatta rolls."
+   ]
+  },
+  {
+   "id": "meal-meatball-parm-subs-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlicky meatball parm subs on toasted ciabatta",
+   "serves": 6,
+   "total": 17,
+   "cal": 820,
+   "protein": 48,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "85% lean ground beef, 2 lb",
+     "store": "Lidl",
+     "price": 9.95
+    },
+    {
+     "item": "Ciabatta rolls",
+     "store": "Lidl",
+     "price": 0.5
+    },
+    {
+     "item": "Sliced fresh mozzarella, 8 oz",
+     "store": "Lidl",
+     "price": 1.79
+    },
+    {
+     "item": "Shredded Parmesan, 5 oz",
+     "store": "Lidl",
+     "price": 1.99
+    }
+   ],
+   "pantry": [
+    "eggs",
+    "breadcrumbs",
+    "garlic",
+    "Italian seasoning",
+    "red pepper flakes",
+    "olive oil",
+    "canned crushed tomatoes",
+    "sugar",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Mix 2 lb ground beef with 1 egg, \u00bd cup breadcrumbs, \u00bd cup shredded Parmesan, 4 minced garlic cloves, 2 tsp Italian seasoning, 1\u00bd tsp salt and \u00bd tsp pepper; roll into 18 meatballs.",
+    "Brown the meatballs in 2 Tbsp olive oil 6\u20138 minutes, turning. Add a 28-oz can crushed tomatoes, 1 tsp Italian seasoning, \u00bd tsp red pepper flakes, 1 tsp sugar and \u00bd tsp salt; cover and simmer 15 minutes until the meatballs reach 160\u00b0F.",
+    "Split 6 ciabatta rolls, brush with a little olive oil and garlic, and toast under the broiler 1\u20132 minutes.",
+    "Fill each roll with 3 meatballs and sauce, top with fresh mozzarella and a sprinkle of Parmesan, and broil 2\u20133 minutes until bubbly."
+   ]
+  },
+  {
+   "id": "meal-chili-lime-pork-chops-grapefruit-salsa-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Chili-lime pork chops with grapefruit & red onion salsa",
+   "serves": 4,
+   "total": 11,
+   "cal": 610,
+   "protein": 42,
+   "week": "2026-12-06",
+   "ingredients": [
+    {
+     "item": "Rib-end pork chops",
+     "store": "Lidl",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Extra-large grapefruit, 5 lb bag",
+     "store": "Lidl",
+     "price": 3.99
+    },
+    {
+     "item": "Red onions, 2 lb bag",
+     "store": "Lidl",
+     "price": 1.69
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "cilantro"
+    }
+   ],
+   "pantry": [
+    "chili powder",
+    "cumin",
+    "garlic powder",
+    "smoked paprika",
+    "brown sugar",
+    "honey",
+    "vegetable oil",
+    "white rice",
+    "red pepper flakes",
+    "salt"
+   ],
+   "steps": [
+    "Rub 2 lb rib-end pork chops with a mix of 2 tsp chili powder, 1 tsp cumin, 1 tsp garlic powder, 1 tsp smoked paprika, 1 tsp brown sugar, 1\u00bd tsp salt, the zest of 1 lime and 1 Tbsp oil. Let sit 15 minutes; start 1 cup rice.",
+    "Make the salsa: segment 2 grapefruit and chop, then mix with \u00bd finely diced red onion, 2 Tbsp chopped cilantro, the juice of \u00bd lime, 1 tsp honey, a pinch of red pepper flakes and a pinch of salt.",
+    "Sear the chops in 1 Tbsp oil in a hot skillet 4\u20135 minutes per side until 145\u00b0F; rest 3 minutes.",
+    "Stir the rest of the lime juice and some cilantro into the rice. Serve the chops over the rice, topped with the grapefruit salsa."
+   ]
+  },
+  {
    "id": "meal-cuban-mojo-pork-black-beans-dec2",
    "kind": "meal",
    "type": "Dinner",
