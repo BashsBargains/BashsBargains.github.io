@@ -1,5 +1,5 @@
 {
- "updated": 1796469243834,
+ "updated": 1796555983291,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -83,7 +83,7 @@
    "name": "Target",
    "status": "live",
    "early": "Shipping cutoff not posted yet; stores close at 8pm on Christmas Eve",
-   "main": "Deal of the Day every day through Dec 24; Holiday Price Match Guarantee through Dec 24; Circle members save 10% on Target GiftCards Dec 5–6 (up to $50)",
+   "main": "Deal of the Day every day through Dec 24 (Dec 6: 40% off select Super Mario toys; Dec 7: 40% off OtterBox); Holiday Price Match Guarantee through Dec 24; Circle members save 10% on Target GiftCards through today, Dec 6 (up to $50)",
    "ad": "",
    "src": "Target holiday fact sheet (Nov 2026)",
    "srcUrl": "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
@@ -93,7 +93,7 @@
    "name": "Best Buy",
    "status": "live",
    "early": "Order by 10:30am CT Dec 23 for free next-day delivery on select gifts; same-day delivery orders by noon Dec 24; store pickup orders by 5pm Dec 24 (stores open until 7pm)",
-   "main": "Cyber Week deals through Sun, Dec 6, plus a new one-day deal every day through Dec 24. Coming up: Apple Sales Event Dec 7–10, Gift-Ready Deals Dec 11–17 (up to 50% off), Last-Minute Savings Dec 18–24",
+   "main": "Cyber Week deals end tonight (Sun, Dec 6), plus a new one-day deal every day through Dec 24. Coming up: Apple Sales Event Dec 7–10, Gift-Ready Deals Dec 11–17 (up to 50% off), Last-Minute Savings Dec 18–24",
    "ad": "Year-End Sale Dec 25–31",
    "src": "Best Buy Corporate News (Dec 4, 2026)",
    "srcUrl": "https://corporate.bestbuy.com/2026/holiday-deals/"
@@ -160,6 +160,94 @@
   }
  ],
  "deals": [
+  {
+   "id": "hol-amazon-pixel-11-pro-xl",
+   "item": "Google Pixel 11 Pro XL 256GB (Obsidian, unlocked)",
+   "store": "Amazon",
+   "price": 849,
+   "was": 1299,
+   "notes": "Amazon all-time low, $50 under its Black Friday price. Only the 256GB Obsidian model has this price",
+   "at": 1796551080000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/06/google-pixel-11-pro-xl-amazon-lowest-price/"
+  },
+  {
+   "id": "hol-amazon-airpods-5",
+   "item": "Apple AirPods 5",
+   "store": "Amazon",
+   "price": 89,
+   "was": 129,
+   "notes": "Lowest price yet; Apple prices on Amazon change fast, so grab it soon",
+   "at": 1796548920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/06/ends-today-best-buy-2026-cyber-week-deals/"
+  },
+  {
+   "id": "hol-amazon-airpods-pro-3",
+   "item": "Apple AirPods Pro 3",
+   "store": "Amazon",
+   "price": 149,
+   "was": 249,
+   "notes": "$100 off; price can change at any time",
+   "at": 1796548920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/06/ends-today-best-buy-2026-cyber-week-deals/"
+  },
+  {
+   "id": "hol-minky-couture-santa-blanket",
+   "item": "Minky Couture 9-lb Santa Weighted Blanket",
+   "store": "Minky Couture",
+   "price": 99,
+   "was": 289,
+   "notes": "Cozy gift at about 66% off",
+   "at": 1796522400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/minky-couture-blankets/"
+  },
+  {
+   "id": "hol-amazon-uno-advent-calendar",
+   "item": "UNO Advent Calendar",
+   "store": "Amazon",
+   "price": 10.79,
+   "was": 24.99,
+   "notes": "Lowest price Hip2Save has seen; Macy's has the same price. Could sell out",
+   "at": 1796521500000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/uno-advent-calendar/"
+  },
+  {
+   "id": "hol-sams-club-grinch-inflatable",
+   "item": "Dr. Seuss Grinch 7.5-ft Pre-Lit Inflatable",
+   "store": "Sam's Club",
+   "price": 60.76,
+   "was": 170,
+   "notes": "Holiday yard decor at about 64% off",
+   "at": 1796486340000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/dr-seuss-inflatable/"
+  },
+  {
+   "id": "hol-lowes-mrbeast-advent-calendar",
+   "item": "MrBeast Advent Calendar",
+   "store": "Lowe's",
+   "price": 12.48,
+   "was": 50,
+   "notes": "Shipped price for MyLowe's Rewards members (free to join). Expected to sell out",
+   "at": 1796475120000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-advent-calendars/"
+  },
+  {
+   "id": "hol-amazon-ipad-pro-13-m5",
+   "item": "Apple 13\" iPad Pro (M5, 256GB)",
+   "store": "Amazon",
+   "price": 1084,
+   "was": 1499,
+   "notes": "Over $400 off, an Amazon all-time low",
+   "at": 1796472000000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/05/this-week-best-appl-deals-airpods-silver-red/"
+  },
   {
    "id": "hol-walmart-garmin-dash-cam-mini-3",
    "item": "Garmin Dash Cam Mini 3",
@@ -260,6 +348,29 @@
    "srcUrl": "https://swikblog.com/walmart-deals-december-4-2026/"
   },
   {
+   "id": "hol-best-buy-nest-wifi-pro",
+   "item": "Google Nest Wifi Pro Router",
+   "store": "Best Buy",
+   "price": 70,
+   "was": 0,
+   "notes": "65% off in Best Buy's Cyber Week sale, which ends tonight at midnight",
+   "at": 1796385600000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/",
+   "expires": 1796619540000
+  },
+  {
+   "id": "hol-amazon-funko-pop-ryu",
+   "item": "Funko POP! Ryu (Street Fighter)",
+   "store": "Amazon",
+   "price": 7.5,
+   "was": 0,
+   "notes": "63% off, an Amazon all-time low. Easy stocking stuffer",
+   "at": 1796385600000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/"
+  },
+  {
    "id": "hol-amazon-samsung-odyssey-g9-49",
    "item": "Samsung Odyssey G9 49\" Curved QD-OLED Gaming Monitor (G91SD)",
    "store": "Amazon",
@@ -280,6 +391,17 @@
    "at": 1796301960000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/lowes-squishy-toys/"
+  },
+  {
+   "id": "hol-amazon-yankee-candles",
+   "item": "Yankee Candle Sale (select candles)",
+   "store": "Amazon",
+   "price": 14,
+   "was": 0,
+   "notes": "Up to 53% off, starting at $14",
+   "at": 1796299200000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/"
   },
   {
    "id": "hol-amazon-hp-14-laptop",
@@ -423,6 +545,17 @@
    "at": 1796232660000,
    "src": "Consequence",
    "srcUrl": "https://consequence.net/2026/12/best-extended-cyber-monday-deals-still-live-2026/"
+  },
+  {
+   "id": "hol-amazon-philips-sonicare-6700",
+   "item": "Philips Sonicare 6700 Toothbrush + 3 Brush Heads",
+   "store": "Amazon",
+   "price": 90,
+   "was": 170,
+   "notes": "Low price on a great stocking-stuffer upgrade",
+   "at": 1796212800000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/"
   },
   {
    "id": "hol-amazon-hisense-75-u7",
