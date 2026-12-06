@@ -1,6 +1,18 @@
 {
- "updated": 1796553468365,
+ "updated": 1796553546375,
  "deals": [
+  {
+   "id": "web-rubbermaid-easy-store-30pc-target-20261206",
+   "item": "Rubbermaid Easy Store 30-Piece Food Storage Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Listed on Target's online clearance page; half off while stock lasts.",
+   "at": 1796553546375,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-husky-impact-socket-adapters-hd-20261205",
    "item": "Husky 6-Piece 1/4\" Drive Impact Socket Adapter Set",
