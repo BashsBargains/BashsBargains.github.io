@@ -1,5 +1,5 @@
 {
- "updated": 1796469968606,
+ "updated": 1796556379508,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -206,55 +206,6 @@
    "notes": "Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-mario-wonder-20261202",
-   "title": "Super Mario Bros. Wonder (Nintendo Switch)",
-   "price": 37.59,
-   "was": 60,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://slickdeals.net/f/20458281",
-   "start": "2026-12-02T10:31:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20458281",
-   "notes": "Code SUPER20 at checkout ($46.99 before it). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-mario-kart8-20261201",
-   "title": "Mario Kart 8 Deluxe (Nintendo Switch)",
-   "price": 34.79,
-   "was": 60,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-79-woot",
-   "start": "2026-12-01T10:51:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-79-woot",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-nordvpn-1yr-20261201",
-   "title": "NordVPN Standard, 1 year, 10 devices (digital code)",
-   "price": 19.99,
-   "was": 70,
-   "cond": "New",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99",
-   "start": "2026-12-01T09:58:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99",
-   "notes": "Delivered digitally."
-  },
-  {
    "id": "woot-jansport-crosstown-20261201",
    "title": "JanSport Cross Town 26L daypack (new Woot customers only)",
    "price": 2,
@@ -270,23 +221,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20459181-new-woot-members-26l-jansport-cross-town-12-daypack-backpack-1-99-free-shipping-w-prime",
    "notes": "Only if you've never bought on Woot. Needs the coupon code on the deal post. One per customer. Free shipping with Prime."
-  },
-  {
-   "id": "woot-liquidation-sale-20261201",
-   "title": "Woot Liquidation Sale (up to 80% off home, electronics, tools & more)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
-   "notes": "Holiday overstock clearance. Free shipping with Prime."
   },
   {
    "id": "woot-refurb-iphones-20261201",
@@ -440,56 +374,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Overstock-Clearance-Sale-Up-to-87-off-extra-30-off-3-free-shipping-w-Prime/22458620.html",
    "notes": "Extra 30% off automatically when you buy 3+ items from the event. Home, sports, tools, grocery and tech. Free shipping with Prime."
-  },
-  {
-   "id": "woot-holiday-gaming-20261202",
-   "title": "Woot Super Awesome Holiday Gaming Sale (up to 85% off + extra 20% off)",
-   "price": 2.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
-   "start": "2026-12-02T08:38:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
-   "notes": "Code SUPER20: extra 20% off (max $40, once per customer). Cases and stands from $2.99, controllers $9.99+. Free shipping with Prime."
-  },
-  {
-   "id": "woot-switch-oled-refurb-20261202",
-   "title": "Nintendo Switch OLED Console",
-   "price": 229,
-   "was": 0,
-   "cond": "Refurbished",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
-   "start": "2026-12-02T08:38:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Super-Awesome-Holiday-Gaming-Sale-Up-to-85-off-extra-20-off-free-shipping-w-Prime/22458821.html",
-   "notes": "Grade A refurbished, in the Holiday Gaming Sale; code SUPER20 may take up to $40 more off. Free shipping with Prime."
-  },
-  {
-   "id": "woot-hyperkin-captain-20261202",
-   "title": "Hyperkin Captain+ Wired Hall Effect Controller for N64",
-   "price": 11.99,
-   "was": 30,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://slickdeals.net/f/20459508-11-99-hyperkin-captain-wired-hall-effect-controller-for-n64-m64-at-woot",
-   "start": "2026-12-02T04:39:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20459508-11-99-hyperkin-captain-wired-hall-effect-controller-for-n64-m64-at-woot",
-   "notes": "$14.99 before code SUPER20. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-travel-sale-20261202",
@@ -664,40 +548,6 @@
    "notes": "Price with code JETSET, new Woot customers only. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-electronics-liquidation-20261204",
-   "title": "Woot Electronics Liquidation Sale (up to 71% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
-   "start": "2026-12-04T06:45:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-muddy-manifest-2pk-20261204",
-   "title": "MUDDY Manifest Trail Camera 2-Pack",
-   "price": 83,
-   "was": 285,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors"
-   ],
-   "url": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
-   "start": "2026-12-04T06:45:00-05:00",
-   "end": "2026-12-05T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Electronics-Liquidation-Sale-Up-to-71-off-free-shipping-w-Prime/22455177.html",
-   "notes": "Part of the Electronics Liquidation Sale. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-staff-picks-20261204",
    "title": "Woot Black Friday Staff Pick Deals (up to 83% off)",
    "price": 0,
@@ -730,6 +580,94 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
    "notes": "Part of the Woot Travel Sale (code JETSET may take an extra 15% off eligible items). Free shipping with Prime."
+  },
+  {
+   "id": "woot-overstock-grocery-tech-20261204",
+   "title": "Woot Grocery, Tech & More Overstock Deals (up to 80% off)",
+   "price": 3,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Grocery",
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Grocery-Tech-More-Overstock-Deals-Up-to-80-off-extra-30-off-3-items-free-shipping-w-Prime/22464846.html",
+   "start": "2026-12-04T09:02:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Grocery-Tech-More-Overstock-Deals-Up-to-80-off-extra-30-off-3-items-free-shipping-w-Prime/22464846.html",
+   "notes": "Extra 30% off when you buy 3+ items. Examples: Dell WD25 Pro dock $150, JLab Buds Talk USB mic $25. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-coffee-deals-20261204",
+   "title": "Woot Coffee Deals: Nespresso blends (up to 55% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Grocery",
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Coffee-Deals-at-Woot-Up-to-55-off-extra-20-to-30-off-free-shipping-w-Prime/22464807.html",
+   "start": "2026-12-04T08:32:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Coffee-Deals-at-Woot-Up-to-55-off-extra-20-to-30-off-free-shipping-w-Prime/22464807.html",
+   "notes": "Code HOLIDAYHAUL: extra 30% off for new customers, 20% off for returning. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-anova-sous-vide-mini-20261204",
+   "title": "Anova Culinary Sous Vide Precision Cooker Mini 850W (2024 model)",
+   "price": 17.59,
+   "was": 100,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://slickdeals.net/f/20477187-17-59-850w-anova-culinary-sous-vide-precision-cooker-mini-2024-model-at-woot",
+   "start": "2026-12-04T16:39:00-05:00",
+   "end": "2026-12-06T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20477187-17-59-850w-anova-culinary-sous-vide-precision-cooker-mini-2024-model-at-woot",
+   "notes": "$21.99 sale price, $17.59 after code HOLIDAYHAUL (20% off; new customers get 30%). Must be logged in. Limit 3. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-indoor-lighting-fans-20261205",
+   "title": "Woot Indoor Lighting & Fans Sale (up to 87% off)",
+   "price": 5.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen",
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Woot-Indoor-Lighting-Fans-Sale-Up-to-87-off-free-shipping-w-Prime/22466939.html",
+   "start": "2026-12-05T04:53:00-05:00",
+   "end": "2026-12-18T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Indoor-Lighting-Fans-Sale-Up-to-87-off-free-shipping-w-Prime/22466939.html",
+   "notes": "Sylvania LED BR30 floods from $5.99, refurbished Hunter ceiling fans from $47.99, Lutron Sunnata dimmers from $67.99. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-ugg-hunter-boots-20261205",
+   "title": "Woot Boots Sale: UGG, Hunter & more (up to 74% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://dealsfinders.com/ugg-hunter-boots-sale-woot/",
+   "start": "2026-12-05T05:11:00-05:00",
+   "end": "2026-12-07T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealsFinders",
+   "srcUrl": "https://dealsfinders.com/ugg-hunter-boots-sale-woot/",
+   "notes": "Extra 20% off on top of sale prices; selection and sizes vary. Free shipping with Prime, otherwise $6."
   }
  ]
 }
