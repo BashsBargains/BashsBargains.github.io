@@ -1,5 +1,5 @@
 {
- "updated": 1796556379508,
+ "updated": 1796642817891,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -444,76 +444,6 @@
    "notes": "Amazon Essentials jackets from $9.99; extra $10 off $50 at checkout, no code. Free shipping with Prime."
   },
   {
-   "id": "woot-holiday-haul-20261204",
-   "title": "Woot Holiday Haul Deals (extra 20% off daily deals, 30% for new customers)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other",
-    "Holiday"
-   ],
-   "url": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html",
-   "start": "2026-12-04T03:45:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html",
-   "notes": "Code HOLIDAYHAUL: extra 20% off select daily deals (30% for new customers); max $40 off per order ($60 for new customers). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-open-box-clearance-20261201",
-   "title": "Woot Open-Box Clearance Sale (up to 78% off)",
-   "price": 218,
-   "was": 0,
-   "cond": "Open Box",
-   "cats": [
-    "Electronics",
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "notes": "Open-box items may be missing non-essential pieces and carry a reduced warranty. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-surface-pro9-openbox-20261201",
-   "title": "Microsoft Surface Pro 9 13\" Tablet (open box)",
-   "price": 617,
-   "was": 1190,
-   "cond": "Open Box",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "notes": "Part of the Open-Box Clearance Sale; reduced warranty. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-dyson-sv29-openbox-20261201",
-   "title": "Dyson SV29 Outsize Extra Cordless Vacuum (open box)",
-   "price": 218,
-   "was": 0,
-   "cond": "Open Box",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Open-Box-Clearance-Sale-Up-to-78-off-free-shipping-w-Prime/22455164.html",
-   "notes": "About 45% off per DealNews; open-box with reduced warranty. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-iphone13pro-refurb-20261203",
    "title": "Apple iPhone 13 Pro 128GB, unlocked (Grade A refurb, replaced parts)",
    "price": 300,
@@ -546,23 +476,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/High-Sierra-Lineage-Flap-Backpack-for-3-free-shipping-w-Prime/22462135.html",
    "notes": "Price with code JETSET, new Woot customers only. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-staff-picks-20261204",
-   "title": "Woot Black Friday Staff Pick Deals (up to 83% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Black-Friday-Staff-Pick-Deals-Up-to-83-off-free-shipping-w-Prime/22430644.html",
-   "start": "2026-12-04T06:45:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Black-Friday-Staff-Pick-Deals-Up-to-83-off-free-shipping-w-Prime/22430644.html",
-   "notes": "Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-tumi-alpha-backpack-20261204",
@@ -600,41 +513,6 @@
    "notes": "Extra 30% off when you buy 3+ items. Examples: Dell WD25 Pro dock $150, JLab Buds Talk USB mic $25. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-coffee-deals-20261204",
-   "title": "Woot Coffee Deals: Nespresso blends (up to 55% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Grocery",
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Coffee-Deals-at-Woot-Up-to-55-off-extra-20-to-30-off-free-shipping-w-Prime/22464807.html",
-   "start": "2026-12-04T08:32:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Coffee-Deals-at-Woot-Up-to-55-off-extra-20-to-30-off-free-shipping-w-Prime/22464807.html",
-   "notes": "Code HOLIDAYHAUL: extra 30% off for new customers, 20% off for returning. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-anova-sous-vide-mini-20261204",
-   "title": "Anova Culinary Sous Vide Precision Cooker Mini 850W (2024 model)",
-   "price": 17.59,
-   "was": 100,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://slickdeals.net/f/20477187-17-59-850w-anova-culinary-sous-vide-precision-cooker-mini-2024-model-at-woot",
-   "start": "2026-12-04T16:39:00-05:00",
-   "end": "2026-12-06T23:59:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20477187-17-59-850w-anova-culinary-sous-vide-precision-cooker-mini-2024-model-at-woot",
-   "notes": "$21.99 sale price, $17.59 after code HOLIDAYHAUL (20% off; new customers get 30%). Must be logged in. Limit 3. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-indoor-lighting-fans-20261205",
    "title": "Woot Indoor Lighting & Fans Sale (up to 87% off)",
    "price": 5.99,
@@ -668,6 +546,157 @@
    "src": "DealsFinders",
    "srcUrl": "https://dealsfinders.com/ugg-hunter-boots-sale-woot/",
    "notes": "Extra 20% off on top of sale prices; selection and sizes vary. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-dyson-sv29-refurb-20261206",
+   "title": "Dyson SV29 Outsize Plus Extra Cordless Vacuum (Nickel)",
+   "price": 227.99,
+   "was": 549.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://electronics.woot.com/offers/dyson-sv29-outsize-extra-cordless-vacuum-21",
+   "start": "2026-12-06T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
+   "notes": "Free shipping with Prime, otherwise $6. Sells out when stock is gone."
+  },
+  {
+   "id": "woot-galaxy-watch-ultra-20261206",
+   "title": "Samsung Galaxy Watch Ultra (2024, GPS + Cellular)",
+   "price": 299.99,
+   "was": 649.99,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/new-samsung-galaxy-watch-ultra-smart-watch-gps-cellular-1",
+   "start": "2026-12-06T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-shark-rv2400ws-20261206",
+   "title": "Shark RV2400WS 2-in-1 Robot Vacuum & Mop (Black)",
+   "price": 269.99,
+   "was": 699.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/2-in-1-robot-vacuum-mop-1",
+   "start": "2026-12-06T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
+   "notes": "Factory reconditioned. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-sony-wf1000xm5-20261206",
+   "title": "Sony WF-1000XM5 Noise Canceling Earbuds",
+   "price": 149.99,
+   "was": 329,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/sony-wf-1000xm5-wireless-bluetooth-anc-earbuds-grade-a-refurbished-1",
+   "start": "2026-12-06T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
+   "notes": "Grade A refurbished. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-team-spirit-20261206",
+   "title": "Woot Team Spirit Sale: NFL & college fan gear (up to 82% off)",
+   "price": 21.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors",
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Woot-Team-Spirit-Sale-Up-to-82-off-free-shipping-w-Prime/22469988.html",
+   "start": "2026-12-06T14:05:00-05:00",
+   "end": "2026-12-19T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Team-Spirit-Sale-Up-to-82-off-free-shipping-w-Prime/22469988.html",
+   "notes": "Lowest: Foco NFL oversized wearable throw $21.99 (list $75). Free shipping with Prime."
+  },
+  {
+   "id": "woot-craftsman-wrench-set-20261206",
+   "title": "Craftsman CMMT87011 7-Piece Metric Long-Panel Wrench Set",
+   "price": 16.2,
+   "was": 50,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://slickdeals.net/f/20485254-craftsman-cmmt87011-metric-long-panel-wrench-set-16-2",
+   "start": "2026-12-06T01:47:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20485254-craftsman-cmmt87011-metric-long-panel-wrench-set-16-2",
+   "notes": "$18 before code GET10 (10% off). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-skullcandy-indy-20261206",
+   "title": "Skullcandy Indy True Wireless Earbuds (new Woot customers)",
+   "price": 4.99,
+   "was": 34.99,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://sellout.woot.com/offers/new-skullcandy-indy-true-wireless-bluetooth-earbuds-4",
+   "start": "2026-12-06T15:00:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/skull-candy-electronics/",
+   "notes": "$19.99 before code HOWDY ($15 off, new customers only). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-toypalooza-20261206",
+   "title": "Woot Toypalooza toy sale (extra 25% off)",
+   "price": 11.24,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Toys & Games",
+    "Holiday"
+   ],
+   "url": "https://home.woot.com/plus/toypalooza-6",
+   "start": "2026-12-06T13:55:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/woot-toys/",
+   "notes": "Code PLAY for extra 25% off; e.g. LEGO Minifigures puzzle 6-pack $11.24. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-tools-overstock-20261204",
+   "title": "Woot Tools Overstock Deals (up to 87% off + extra 30% off 3+)",
+   "price": 126,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Woot-Tools-Overstock-Deals-Up-to-87-off-extra-30-off-3-items-free-shipping-w-Prime/22464871.html",
+   "start": "2026-12-04T12:00:00-05:00",
+   "end": "2026-12-13T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Tools-Overstock-Deals-Up-to-87-off-extra-30-off-3-items-free-shipping-w-Prime/22464871.html",
+   "notes": "e.g. Litheli 16\" cordless mower w/ 2 batteries $126 (list $230). Extra 30% off 3+ items. Free shipping with Prime."
   }
  ]
 }
