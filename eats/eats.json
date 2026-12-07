@@ -1,5 +1,5 @@
 {
- "updated": 1796295441909,
+ "updated": 1796640953839,
  "deals": [
   {
    "id": "dominos-half-off-pizzas-dec-2026",
@@ -19,7 +19,7 @@
    "link": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday",
    "linkText": "See Domino's deal",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
@@ -39,7 +39,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "dunkin-free-donut-fridays-dec-2026",
@@ -60,50 +60,27 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
-   "id": "subway-cookie-day-2026",
-   "chain": "Subway",
-   "cat": "Sandwiches",
-   "offer": "Free cookie with any order on National Cookie Day (Dec 4)",
-   "how": "Friday, Dec 4 only. Get a free fresh-baked cookie with any order. Reports say it's for Subway Sub Club (rewards) members, so sign in to the app or scan your account. Participating locations.",
-   "where": [
-    "In store",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Scan your Subway rewards account or order in the app on Dec 4.",
-   "start": "2026-12-04",
-   "ends": "2026-12-04",
-   "link": "https://www.subway.com/en-us",
-   "linkText": "Go to Subway",
-   "official": false,
-   "src": "NerdWallet",
-   "srcUrl": "https://www.nerdwallet.com/finance/news/national-cookie-day",
-   "checked": "2026-12-03"
-  },
-  {
-   "id": "insomnia-cookie-day-2026",
-   "chain": "Insomnia Cookies",
-   "cat": "Dessert",
-   "offer": "Buy a Chocolate Meltdown cookie, get a free Classic Cookie (Dec 4)",
-   "how": "Friday, Dec 4 only (National Cookie Day). Buy the one-day Chocolate Meltdown cookie and get a Classic Cookie free, in store or online, while supplies last. Insomnia has several Philly-area shops.",
+   "id": "dunkin-free-donut-dec-21-2026",
+   "chain": "Dunkin'",
+   "cat": "Breakfast",
+   "offer": "Free classic donut with any drink on Monday, Dec 21",
+   "how": "Monday, Dec 21 only. Dunkin' Rewards members get a free classic donut with any drink. Order ahead in the app, scan your Rewards ID or pay with your enrolled Dunkin' card. One per member; fancies and specialty donuts don't count, and the drink can't be part of a Meal Deal.",
    "where": [
     "In store",
     "Pickup",
-    "Delivery"
+    "App"
    ],
    "code": "",
-   "ask": "No code. Just ask for the National Cookie Day deal.",
-   "start": "2026-12-04",
-   "ends": "2026-12-04",
-   "link": "https://insomniacookies.com/",
-   "linkText": "Go to Insomnia Cookies",
-   "official": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/national-cookie-day-deals",
-   "checked": "2026-12-03"
+   "ask": "No code. Scan your Dunkin' Rewards ID or order in the app on Dec 21.",
+   "start": "2026-12-21",
+   "ends": "2026-12-21",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
+   "linkText": "See Dunkin's deal",
+   "official": true,
+   "checked": "2026-12-07"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -124,8 +101,8 @@
    "linkText": "Go to Popeyes",
    "official": false,
    "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-10/",
-   "checked": "2026-12-03"
+   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
+   "checked": "2026-12-07"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -142,7 +119,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -160,7 +137,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "outback-kids-eat-free",
@@ -179,7 +156,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -196,7 +173,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "outback-tuesday-tails",
@@ -213,28 +190,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-03"
-  },
-  {
-   "id": "wendys-half-off-daves-single-foxbignoon",
-   "chain": "Wendy's",
-   "cat": "Burgers",
-   "offer": "Half off a Dave's Single with any purchase, once a week",
-   "how": "Wendy's Rewards members ordering in the Wendy's app or online can get 50% off a Dave's Single with any purchase. Enter the code once in Redeem Promo Code; it can be used once a week (resets Saturdays) through Dec 4. Boo! Books don't count as the purchase.",
-   "where": [
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "FOXBIGNOON",
-   "start": "2026-09-05",
-   "ends": "2026-12-04",
-   "link": "https://www.wendys.com/offers-coupons",
-   "linkText": "See Wendy's deals",
-   "official": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/food-promo-codes",
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "shake-shack-chicken-sundays",
@@ -254,7 +210,7 @@
    "link": "https://shakeshack.com/national-regional-offers",
    "linkText": "See Shake Shack's offers",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "shake-shack-shack-sundays-2026",
@@ -274,9 +230,9 @@
    "link": "https://shakeshack.com/national-regional-offers",
    "linkText": "See Shake Shack's offers",
    "official": false,
-   "src": "Living On The Cheap",
-   "srcUrl": "https://livingonthecheap.com/shake-shack-sundays-free-burger-chicken-sandwich-promo-code/",
-   "checked": "2026-12-03"
+   "src": "Sporked",
+   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
+   "checked": "2026-12-07"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -295,7 +251,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -313,7 +269,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -331,7 +287,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
@@ -351,7 +307,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -369,7 +325,8 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07",
+   "ends": "2026-12-31"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -735,7 +692,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -753,15 +710,11 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-07"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Cookie Day",
-   "date": "2026-12-04"
-  },
   {
    "name": "National Pastry Day",
    "date": "2026-12-09"
@@ -773,6 +726,10 @@
   {
    "name": "National Cupcake Day",
    "date": "2026-12-15"
+  },
+  {
+   "name": "National Eggnog Day",
+   "date": "2026-12-24"
   }
  ]
 }
