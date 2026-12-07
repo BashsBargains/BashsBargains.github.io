@@ -1,5 +1,5 @@
 {
- "updated": 1796555983291,
+ "updated": 1796642292409,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -73,7 +73,7 @@
    "name": "Walmart",
    "status": "expected",
    "early": "No cutoff posted; Walmart says it doesn't guarantee delivery by Fri, Dec 25. Check the delivery date at checkout",
-   "main": "Cyber Monday event ended Dec 2; Holiday Ham Meal Basket available Dec 1–24; stores close at 6pm on Christmas Eve",
+   "main": "Holiday Tech Rollbacks up to 52% off running now; Holiday Ham Meal Basket Dec 1–24; stores close at 6pm on Christmas Eve",
    "ad": "",
    "src": "Walmart (Nov 13, 2026)",
    "srcUrl": "https://corporate.walmart.com/askwalmart/when-should-i-order-from-walmart-for-delivery-before-christmas-2026"
@@ -82,21 +82,21 @@
    "id": "target",
    "name": "Target",
    "status": "live",
-   "early": "Shipping cutoff not posted yet; stores close at 8pm on Christmas Eve",
-   "main": "Deal of the Day every day through Dec 24 (Dec 6: 40% off select Super Mario toys; Dec 7: 40% off OtterBox); Holiday Price Match Guarantee through Dec 24; Circle members save 10% on Target GiftCards through today, Dec 6 (up to $50)",
+   "early": "Shipping cutoff not posted yet; stores close at 8pm on Christmas Eve and are closed Christmas Day",
+   "main": "Deal of the Day every day through Dec 24; Holiday Price Match Guarantee through Dec 24; holiday return window starts Dec 26",
    "ad": "",
-   "src": "Target holiday fact sheet (Nov 2026)",
-   "srcUrl": "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
+   "src": "Digital Citizen (Dec 2026)",
+   "srcUrl": "https://www.digitalcitizen.life/green-monday-2026-december-14-free-shipping-day-christmas-sales-end-best-buy-target-walmart/"
   },
   {
    "id": "best-buy",
    "name": "Best Buy",
    "status": "live",
    "early": "Order by 10:30am CT Dec 23 for free next-day delivery on select gifts; same-day delivery orders by noon Dec 24; store pickup orders by 5pm Dec 24 (stores open until 7pm)",
-   "main": "Cyber Week deals end tonight (Sun, Dec 6), plus a new one-day deal every day through Dec 24. Coming up: Apple Sales Event Dec 7–10, Gift-Ready Deals Dec 11–17 (up to 50% off), Last-Minute Savings Dec 18–24",
+   "main": "Apple Holiday Sales Event Dec 7–10 and 12 Days of Gaming (new one-day game deals Dec 7–18), plus Gift-Ready Deals Dec 11–17 (up to 50% off) and Last-Minute Savings Dec 18–24",
    "ad": "Year-End Sale Dec 25–31",
-   "src": "Best Buy Corporate News (Dec 4, 2026)",
-   "srcUrl": "https://corporate.bestbuy.com/2026/holiday-deals/"
+   "src": "9to5Toys (Dec 7, 2026)",
+   "srcUrl": "https://9to5toys.com/2026/12/07/best-buy-12-days-gaming-2026-now-live/"
   },
   {
    "id": "home-depot",
@@ -113,7 +113,7 @@
    "name": "Lowe's",
    "status": "live",
    "early": "Not announced yet; MyLowe's Rewards members get free same-day delivery on eligible $25+ orders placed by 2pm",
-   "main": "December Deal Drops Dec 3–24; free holiday mug + reusable bag for MyLowe's Rewards members Dec 5 (while supplies last); stores closed Christmas Day",
+   "main": "December Deal Drops Dec 3–24; stores closed Christmas Day",
    "ad": "",
    "src": "Lowe's press release (Nov 2026)",
    "srcUrl": "https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-holiday-2026-lineup-new-gifts-and-decor-mylowes-rewards-perks-and-weeks-of-black-friday-savings"
@@ -122,7 +122,7 @@
    "id": "costco",
    "name": "Costco",
    "status": "live",
-   "early": "Not announced yet",
+   "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
    "main": "Holiday coupon book Nov 16 – Dec 20 (like $130 off the Ninja Luxe Cafe Pro and $60 off the Ninja Slushi Max)",
    "ad": "",
    "src": "Costco Insider",
@@ -143,7 +143,7 @@
    "name": "Kohl's",
    "status": "live",
    "early": "Order online by 1pm local time on Dec 24 for same-day store pickup; most stores open 7am–7pm Christmas Eve",
-   "main": "$10 Kohl's Cash for every $50 spent through Dec 24; up to 50% off + extra 25% off on Super Weekends Dec 5–6 and 12–13 and the Holiday Savings Blitz Dec 19–20",
+   "main": "$10 Kohl's Cash for every $50 spent through Dec 24; up to 50% off + extra 25% off on the Super Weekend Dec 12–13 and the Holiday Savings Blitz Dec 19–20",
    "ad": "",
    "src": "Kohl's newsroom (Dec 2026)",
    "srcUrl": "https://corporate.kohls.com/news/the-holiday-countdown-is-on-at-kohls-december-savings-exclusive-giveaways-and-convenient-ways-to-shop"
@@ -160,6 +160,53 @@
   }
  ],
  "deals": [
+  {
+   "id": "hol-best-buy-magic-mouse-usb-c",
+   "item": "Apple Magic Mouse (USB-C)",
+   "store": "Best Buy",
+   "price": 50,
+   "was": 79,
+   "notes": "Best Buy Apple Holiday Sales Event, through Thu, Dec 10",
+   "at": 1796642292409,
+   "src": "Wisevoter / 9to5Toys",
+   "srcUrl": "https://wisevoter.com/world/us/2026/12/07/best-buy-apple-holiday-sales-event",
+   "expires": 1796965199000
+  },
+  {
+   "id": "hol-best-buy-madden-27",
+   "item": "Madden NFL 27 (PS5, Xbox or Switch 2)",
+   "store": "Best Buy",
+   "price": 30,
+   "was": 70,
+   "notes": "12 Days of Gaming Day 1 deal; one day only",
+   "at": 1796630460000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/07/best-buy-12-days-gaming-2026-now-live/",
+   "expires": 1796705999000
+  },
+  {
+   "id": "hol-best-buy-ac-black-flag-resynced",
+   "item": "Assassin's Creed Black Flag Resynced (PS5 or Xbox)",
+   "store": "Best Buy",
+   "price": 30,
+   "was": 60,
+   "notes": "Half off. 12 Days of Gaming Day 1 deal; one day only",
+   "at": 1796630460000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/07/best-buy-12-days-gaming-2026-now-live/",
+   "expires": 1796705999000
+  },
+  {
+   "id": "hol-amazon-alexa-tablet-11",
+   "item": "Amazon Alexa Tablet 11 (new)",
+   "store": "Amazon",
+   "price": 174.99,
+   "was": 329,
+   "notes": "Ships free. Price as of Dec 6; may change",
+   "at": 1796566680000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-alexa-tablet/"
+  },
   {
    "id": "hol-amazon-pixel-11-pro-xl",
    "item": "Google Pixel 11 Pro XL 256GB (Obsidian, unlocked)",
@@ -348,18 +395,6 @@
    "srcUrl": "https://swikblog.com/walmart-deals-december-4-2026/"
   },
   {
-   "id": "hol-best-buy-nest-wifi-pro",
-   "item": "Google Nest Wifi Pro Router",
-   "store": "Best Buy",
-   "price": 70,
-   "was": 0,
-   "notes": "65% off in Best Buy's Cyber Week sale, which ends tonight at midnight",
-   "at": 1796385600000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/",
-   "expires": 1796619540000
-  },
-  {
    "id": "hol-amazon-funko-pop-ryu",
    "item": "Funko POP! Ryu (Street Fighter)",
    "store": "Amazon",
@@ -369,6 +404,28 @@
    "at": 1796385600000,
    "src": "9to5Toys",
    "srcUrl": "https://9to5toys.com/2026/12/05/this-weeks-best-deals-15/"
+  },
+  {
+   "id": "hol-walmart-hisense-65-roku",
+   "item": "Hisense 65\" 4K Roku TV",
+   "store": "Walmart",
+   "price": 228,
+   "was": 398,
+   "notes": "Walmart Holiday Tech Rollback; free shipping on $35+. As of Dec 6",
+   "at": 1796317200000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Tech-Rollbacks-Up-to-52-off-free-shipping-w-35/22461985.html"
+  },
+  {
+   "id": "hol-walmart-airpods-4",
+   "item": "Apple AirPods 4",
+   "store": "Walmart",
+   "price": 89,
+   "was": 130,
+   "notes": "Walmart Holiday Tech Rollback. As of Dec 6",
+   "at": 1796317200000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Tech-Rollbacks-Up-to-52-off-free-shipping-w-35/22461985.html"
   },
   {
    "id": "hol-amazon-samsung-odyssey-g9-49",
@@ -806,28 +863,6 @@
    "price": 797.99,
    "was": 1497.99,
    "notes": "Record-low price. Cyber Week price as of Dec 1; may change.",
-   "at": 1796144400000,
-   "src": "TechRadar",
-   "srcUrl": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart"
-  },
-  {
-   "id": "hol-best-buy-lg-48-b6-oled",
-   "item": "LG 48\" B6 OLED 4K TV",
-   "store": "Best Buy",
-   "price": 699,
-   "was": 1199.99,
-   "notes": "Record-low price. Best Buy Cyber Week runs through Dec 6.",
-   "at": 1796144400000,
-   "src": "TechRadar",
-   "srcUrl": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart"
-  },
-  {
-   "id": "hol-best-buy-roku-65-plus",
-   "item": "Roku 65\" Plus Series 4K TV",
-   "store": "Best Buy",
-   "price": 429.99,
-   "was": 649.99,
-   "notes": "Best Buy Cyber Week runs through Dec 6.",
    "at": 1796144400000,
    "src": "TechRadar",
    "srcUrl": "https://www.techradar.com/seasonal-sales/early-cyber-monday-sales-are-live-ive-found-the-55-best-deals-on-tvs-laptops-apple-products-appliances-and-more-from-amazon-best-buy-and-walmart"
