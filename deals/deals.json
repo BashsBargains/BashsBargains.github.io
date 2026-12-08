@@ -1,6 +1,18 @@
 {
- "updated": 1796726245393,
+ "updated": 1796726322595,
  "deals": [
+  {
+   "id": "web-wild-fable-pullon-shorts-target-20261208",
+   "item": "Wild Fable Women's Low-Rise Pull-On Shorts",
+   "store": "Target",
+   "price": 6,
+   "was": 12,
+   "notes": "Half off on Target clearance; sizes and colors vary.",
+   "at": 1796726322595,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
+  },
   {
    "id": "web-lego-xmas-table-decor-20261207",
    "item": "LEGO Christmas Table Decoration",
@@ -222,7 +234,8 @@
    "notes": "Free shipping for My Best Buy members or with store pickup.",
    "at": 1796641260000,
    "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20496075"
+   "srcUrl": "https://slickdeals.net/f/20496075",
+   "url": "https://www.bestbuy.com/product/marvels-spider-man-2-standard-edition-playstation-5/JXHQ3CCL82"
   },
   {
    "id": "web-north-face-surge-31l-20261207",
