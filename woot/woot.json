@@ -1,5 +1,5 @@
 {
- "updated": 1796642817891,
+ "updated": 1796729479573,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -36,40 +36,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Toy-Haul-Clearance-for-Up-to-80-off-extra-10-off-30-free-shipping-w-Prime/22466950.html",
    "notes": "Price after code TOYHAUL ($10 off $30). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-wild-card-clearance-20261205",
-   "title": "Woot Wild Card Clearance (up to 78% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Wild-Card-Clearance-Deals-Up-to-78-off-extra-30-off-free-shipping-w-Prime/22466920.html",
-   "start": "2026-12-05T04:37:00-05:00",
-   "end": "2026-12-07T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Wild-Card-Clearance-Deals-Up-to-78-off-extra-30-off-free-shipping-w-Prime/22466920.html",
-   "notes": "Code HOLIDAYHAUL: extra 30% off for new customers, 20% for existing (max $60/$40) through Dec 6. Free shipping with Prime."
-  },
-  {
-   "id": "woot-samsung-frame-tv-20261205",
-   "title": "Samsung The Frame QLED 4K TV (2024)",
-   "price": 1998,
-   "was": 4298,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Woot-Wild-Card-Clearance-Deals-Up-to-78-off-extra-30-off-free-shipping-w-Prime/22466920.html",
-   "start": "2026-12-05T04:37:00-05:00",
-   "end": "2026-12-07T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Wild-Card-Clearance-Deals-Up-to-78-off-extra-30-off-free-shipping-w-Prime/22466920.html",
-   "notes": "Part of the Wild Card Clearance; code HOLIDAYHAUL may take more off through Dec 6."
   },
   {
    "id": "woot-prestige-beauty-20261205",
@@ -427,23 +393,6 @@
    "notes": "Code WOOTDOCK25 may take an extra 25% off. Free shipping with Prime."
   },
   {
-   "id": "woot-coat-outerwear-20261130",
-   "title": "Woot Coat & Outerwear Sale (up to 82% off + extra $10 off $50)",
-   "price": 9.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Woot-Coat-Outerwear-Cyber-Monday-Sale-for-Up-to-82-off-extra-10-off-50-free-shipping-w-Prime/22449563.html",
-   "start": "2026-11-30T05:49:00-05:00",
-   "end": "2026-12-07T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Coat-Outerwear-Cyber-Monday-Sale-for-Up-to-82-off-extra-10-off-50-free-shipping-w-Prime/22449563.html",
-   "notes": "Amazon Essentials jackets from $9.99; extra $10 off $50 at checkout, no code. Free shipping with Prime."
-  },
-  {
    "id": "woot-iphone13pro-refurb-20261203",
    "title": "Apple iPhone 13 Pro 128GB, unlocked (Grade A refurb, replaced parts)",
    "price": 300,
@@ -529,23 +478,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Indoor-Lighting-Fans-Sale-Up-to-87-off-free-shipping-w-Prime/22466939.html",
    "notes": "Sylvania LED BR30 floods from $5.99, refurbished Hunter ceiling fans from $47.99, Lutron Sunnata dimmers from $67.99. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-ugg-hunter-boots-20261205",
-   "title": "Woot Boots Sale: UGG, Hunter & more (up to 74% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://dealsfinders.com/ugg-hunter-boots-sale-woot/",
-   "start": "2026-12-05T05:11:00-05:00",
-   "end": "2026-12-07T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealsFinders",
-   "srcUrl": "https://dealsfinders.com/ugg-hunter-boots-sale-woot/",
-   "notes": "Extra 20% off on top of sale prices; selection and sizes vary. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-dyson-sv29-refurb-20261206",
@@ -679,7 +611,7 @@
    "soldout": false,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/woot-toys/",
-   "notes": "Code PLAY for extra 25% off; e.g. LEGO Minifigures puzzle 6-pack $11.24. Free shipping with Prime, otherwise $6."
+   "notes": "Code PLAY for extra 25% off; e.g. LEGO Minifigures puzzle 6-pack $11.24. Free shipping with Prime, otherwise $6. Code PLAY takes an extra 25% off select toys through Dec 10."
   },
   {
    "id": "woot-tools-overstock-20261204",
@@ -697,6 +629,195 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Tools-Overstock-Deals-Up-to-87-off-extra-30-off-3-items-free-shipping-w-Prime/22464871.html",
    "notes": "e.g. Litheli 16\" cordless mower w/ 2 batteries $126 (list $230). Extra 30% off 3+ items. Free shipping with Prime."
+  },
+  {
+   "id": "woot-dec-prime-exclusive-20261207",
+   "title": "Woot December Prime Exclusive Deals (up to 73% off)",
+   "price": 114,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/December-Prime-Exclusive-Deals-at-Woot-Up-to-73-off-free-shipping-w-Prime/22472655.html",
+   "start": "2026-12-07T07:15:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/December-Prime-Exclusive-Deals-at-Woot-Up-to-73-off-free-shipping-w-Prime/22472655.html",
+   "notes": "Prime members only (log in with Amazon); e.g. Razer Viper V3 Pro mouse $114, Brickell 3-pc luggage $170. Free shipping with Prime."
+  },
+  {
+   "id": "woot-stocking-stuffers-20261207",
+   "title": "Woot Holiday Stocking Stuffers Clearance (up to 86% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Holiday"
+   ],
+   "url": "https://www.dealnews.com/Holiday-Stocking-Stuffers-Clearance-Sale-at-Woot-Up-to-86-off-free-shipping-w-Prime/22472684.html",
+   "start": "2026-12-07T07:40:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Holiday-Stocking-Stuffers-Clearance-Sale-at-Woot-Up-to-86-off-free-shipping-w-Prime/22472684.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-heaters-humidifiers-20261207",
+   "title": "Woot Heaters, Humidifiers, Purifiers & ACs Sale (up to 68% off + extra 10%)",
+   "price": 15,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Heaters-Humidifiers-Purifiers-ACs-Sale-at-Woot-Up-to-68-off-extra-10-off-free-shipping-w-Prime/22472634.html",
+   "start": "2026-12-07T06:58:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Heaters-Humidifiers-Purifiers-ACs-Sale-at-Woot-Up-to-68-off-extra-10-off-free-shipping-w-Prime/22472634.html",
+   "notes": "Code HEAT10 takes an extra 10% off. Humidifiers from $15, heaters from $18 before code. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-frigidaire-window-ac-20261207",
+   "title": "Frigidaire 10,000 BTU Window Air Conditioner",
+   "price": 200,
+   "was": 499,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Heaters-Humidifiers-Purifiers-ACs-Sale-at-Woot-Up-to-68-off-extra-10-off-free-shipping-w-Prime/22472634.html",
+   "start": "2026-12-07T06:58:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Heaters-Humidifiers-Purifiers-ACs-Sale-at-Woot-Up-to-68-off-extra-10-off-free-shipping-w-Prime/22472634.html",
+   "notes": "Code HEAT10 may take an extra 10% off. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-hoka-mach6-mens-20261207",
+   "title": "HOKA Mach 6 Men's Running Shoes",
+   "price": 87.99,
+   "was": 160,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/hoka-mach-6-mens-shoes-14",
+   "start": "2026-12-07T22:00:00-07:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hoka-running-shoes/",
+   "notes": "Listed $109.99; extra 20% off applies automatically at checkout (new customers 30% off through Dec 9). Women's Mach 6 same price. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-hoka-cielo-x1-20261207",
+   "title": "HOKA Cielo X1 Unisex Racing Shoes",
+   "price": 139.99,
+   "was": 275,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/hoka-cielo-x1-unisex-shoes-6",
+   "start": "2026-12-07T22:00:00-07:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hoka-running-shoes/",
+   "notes": "Listed $174.99; extra 20% off applies automatically at checkout (new customers 30% off through Dec 9). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-seasons-eatings-20261207",
+   "title": "Woot Season's Eatings Food Sale (up to 53% off)",
+   "price": 22,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Grocery"
+   ],
+   "url": "https://www.dealnews.com/Seasons-Eatings-Sale-at-Woot-Up-to-53-off-free-shipping-w-Prime/22472653.html",
+   "start": "2026-12-07T07:08:00-05:00",
+   "end": "2026-12-08T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Seasons-Eatings-Sale-at-Woot-Up-to-53-off-free-shipping-w-Prime/22472653.html",
+   "notes": "Ends today. Lay's Jalapeño Cheddar 64-pack $22, Omaha Steaks bundles from $120. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-switch-oled-20261208",
+   "title": "Nintendo Switch OLED Console (White)",
+   "price": 295.2,
+   "was": 399.99,
+   "cond": "",
+   "cats": [
+    "Video Games"
+   ],
+   "url": "https://electronics.woot.com/offers/nintendo-115461-switch-oled-game-console-white-0",
+   "start": "2026-12-08T06:30:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Listed $369; source says as low as $295.20 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-ember-cup-6oz-20261208",
+   "title": "Ember Temperature Control Smart Cup, 6 oz",
+   "price": 32.99,
+   "was": 129.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/ember-temperature-control-smart-cup-6-oz-6",
+   "start": "2026-12-08T06:30:00-05:00",
+   "end": "2026-12-09T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-foldable-wagon-20261208",
+   "title": "Yozoia 3-in-1 Foldable Wagon Cart, 120L",
+   "price": 23.99,
+   "was": 49.99,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://electronics.woot.com/offers/yozoia-3-in-1-wagons-carts-foldable-0",
+   "start": "2026-12-08T06:30:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-reindeer-yard-3ct-20261208",
+   "title": "Lighted Christmas Reindeer Family Yard Decor, 3-Piece",
+   "price": 79.99,
+   "was": 159.99,
+   "cond": "",
+   "cats": [
+    "Holiday"
+   ],
+   "url": "https://electronics.woot.com/offers/yonica-bc3302926114668-christmas-reindeer-family-yard-0",
+   "start": "2026-12-08T06:30:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Listed $99.99; as low as $79.99 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
   }
  ]
 }
