@@ -1,5 +1,5 @@
 {
- "updated": 1796729479573,
+ "updated": 1796815881511,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -124,54 +124,6 @@
    "notes": "90-day Woot warranty. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-rtic-craft-can-20261205",
-   "title": "RTIC Double-Wall Insulated Craft Can",
-   "price": 2.24,
-   "was": 24,
-   "cond": "New",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22466916.html",
-   "start": "2026-12-05T04:31:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22466916.html",
-   "notes": "Code HOWDY, new Woot customers only, one per account. 90-day Woot warranty. Free shipping with Prime."
-  },
-  {
-   "id": "woot-shark-rv2310-20261204",
-   "title": "Shark RV2310 Matrix Robot Vacuum",
-   "price": 145.99,
-   "was": 449.99,
-   "cond": "Refurbished",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/shark-rv2310-matrix-robot-vacuum-1",
-   "start": "2026-12-04T08:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-4-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-beats-studio3-20261204",
-   "title": "Beats Studio3 Wireless Noise Cancelling Headphones (White)",
-   "price": 118.99,
-   "was": 349.95,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://sellout.woot.com/offers/beats-studio3-anc-wireless-headphones-30",
-   "start": "2026-12-04T08:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-4-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-jansport-crosstown-20261201",
    "title": "JanSport Cross Town 26L daypack (new Woot customers only)",
    "price": 2,
@@ -289,23 +241,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-December-Best-Sellers-Up-to-99-off-free-shipping-w-Prime/22458518.html",
    "notes": "Like-new Echo devices from $4, clothing from $8, scratch & dent Shark handheld vac $90. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-home-kitchen-clearance-20261202",
-   "title": "Woot Home & Kitchen Clearance (up to 84% off + extra $10 off $50)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Home-Kitchen-Clearance-for-Up-to-84-off-extra-10-off-50-free-shipping-w-Prime/22458739.html",
-   "start": "2026-12-02T06:55:00-05:00",
-   "end": "2026-12-08T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Home-Kitchen-Clearance-for-Up-to-84-off-extra-10-off-50-free-shipping-w-Prime/22458739.html",
-   "notes": "Code HOMETEN takes $10 off $50 (2 uses per customer). Items from under $2; 6-piece knife set $19. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-desktop-sale-20261202",
@@ -735,23 +670,6 @@
    "notes": "Listed $174.99; extra 20% off applies automatically at checkout (new customers 30% off through Dec 9). Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-seasons-eatings-20261207",
-   "title": "Woot Season's Eatings Food Sale (up to 53% off)",
-   "price": 22,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Grocery"
-   ],
-   "url": "https://www.dealnews.com/Seasons-Eatings-Sale-at-Woot-Up-to-53-off-free-shipping-w-Prime/22472653.html",
-   "start": "2026-12-07T07:08:00-05:00",
-   "end": "2026-12-08T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Seasons-Eatings-Sale-at-Woot-Up-to-53-off-free-shipping-w-Prime/22472653.html",
-   "notes": "Ends today. Lay's Jalapeño Cheddar 64-pack $22, Omaha Steaks bundles from $120. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-switch-oled-20261208",
    "title": "Nintendo Switch OLED Console (White)",
    "price": 295.2,
@@ -818,6 +736,214 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "Listed $99.99; as low as $79.99 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-best-of-woot-20261208",
+   "title": "Best of Woot Sale (up to 83% off)",
+   "price": 190,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics",
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
+   "start": "2026-12-08T08:14:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
+   "notes": "Headphones, monitors, refurb Sonos, shoes, fragrances and watches. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-odyssey-g6-oled-20261208",
+   "title": "Samsung Odyssey G6 27\" OLED Gaming Monitor",
+   "price": 340,
+   "was": 800,
+   "cond": "",
+   "cats": [
+    "Computers",
+    "Video Games"
+   ],
+   "url": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
+   "start": "2026-12-08T08:14:00-05:00",
+   "end": "2026-12-10T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
+   "notes": "Part of the Best of Woot Sale. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-furniture-fire-sale-20261208",
+   "title": "Woot Furniture Fire Sale (up to 64% off)",
+   "price": 50,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
+   "start": "2026-12-08T08:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
+   "notes": "Beds from $80, mattresses from $170, office chairs from $70, outdoor rugs from $50. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-novogratz-bushwick-bed-20261208",
+   "title": "Novogratz Bushwick Queen Metal Bed Frame",
+   "price": 80,
+   "was": 200,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
+   "start": "2026-12-08T08:00:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
+   "notes": "Part of the Furniture Fire Sale. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-scents-season-20261207",
+   "title": "Woot Scents of the Season Sale (up to 60% off + extra 50% off 10+ items)",
+   "price": 2,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen",
+    "Holiday"
+   ],
+   "url": "https://www.dealnews.com/Woot-Scents-of-the-Season-Sale-Up-to-60-off-extra-50-off-10-items-free-shipping-w-Prime/22472654.html",
+   "start": "2026-12-07T12:00:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Scents-of-the-Season-Sale-Up-to-60-off-extra-50-off-10-items-free-shipping-w-Prime/22472654.html",
+   "notes": "Wax melts from $2 (incl. Yankee Candle), 64-count soy wax melts $10 (was $23); extra 50% off when you buy 10+ items. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-ugg-hunter-boots-20261208",
+   "title": "Woot UGG, Hunter & More Boots Sale (up to 74% off + extra 20% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/UGG-Hunter-More-Boots-Sale-at-Woot-Up-to-74-off-extra-20-off-free-shipping-w-Prime/22477298.html",
+   "start": "2026-12-08T08:49:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/UGG-Hunter-More-Boots-Sale-at-Woot-Up-to-74-off-extra-20-off-free-shipping-w-Prime/22477298.html",
+   "notes": "UGG, Hunter, Sorel, Timberland, Muck and Bearpaw; extra 20% off applied at checkout. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-wild-card-clearance-20261207",
+   "title": "Woot Wild Card Clearance (up to 78% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics",
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Wild-Card-Clearance-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22472720.html",
+   "start": "2026-12-07T12:00:00-05:00",
+   "end": "2026-12-25T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Wild-Card-Clearance-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22472720.html",
+   "notes": "Includes Samsung The Frame 4K QLED TV (2024) for $1,998 (was $4,298) and a Ryzen 7 gaming PC for $616; some items under $10. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-customer-favorites-home-20261208",
+   "title": "Woot Customer Favorites: Home Edition (up to 76% off)",
+   "price": 10,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Customer-Favorites-Home-Edition-Up-to-76-off-free-shipping-w-Prime/22477167.html",
+   "start": "2026-12-08T07:25:00-05:00",
+   "end": "2026-12-14T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Customer-Favorites-Home-Edition-Up-to-76-off-free-shipping-w-Prime/22477167.html",
+   "notes": "Queen hybrid mattress $176, 20-bar espresso machine $79, cold press juicer $78, factory-reconditioned Dyson V15 Detect $360. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-vevor-20261208",
+   "title": "Vevor Deals at Woot (up to 53% off)",
+   "price": 20,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Vevor-Deals-at-Woot-Up-to-53-off-free-shipping-w-Prime/22477277.html",
+   "start": "2026-12-08T08:39:00-05:00",
+   "end": "2027-01-01T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Vevor-Deals-at-Woot-Up-to-53-off-free-shipping-w-Prime/22477277.html",
+   "notes": "Pegboard kit $20, 12-ton shop press $115, 7-piece outdoor furniture set $500 (was $1,059). Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-graphic-hoodie-5-20261207",
+   "title": "Woot Graphic Hoodies, various designs (new Woot customers)",
+   "price": 5,
+   "was": 20,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://slickdeals.net/f/20495961-new-woot-customers-5-hoodies-free-shipping",
+   "start": "2026-12-07T12:00:00-05:00",
+   "end": "2026-12-15T23:59:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20495961-new-woot-customers-5-hoodies-free-shipping",
+   "notes": "New Woot customers only; code HOODIEFIVE, limit one per customer, free shipping."
+  },
+  {
+   "id": "woot-birkenstock-arizona-20261209",
+   "title": "Birkenstock Arizona Sandals (unisex)",
+   "price": 31.99,
+   "was": 50,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/plus/9999birkenstock-footwear",
+   "start": "2026-12-09T06:31:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "\"As low as\" price; 20% off (30% for new customers) in the Birkenstock event. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-bamboo-bread-slicer-20261209",
+   "title": "Bamboo Bread Slicing Guide with Knife",
+   "price": 17.59,
+   "was": 39.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://electronics.woot.com/offers/bamboo-bread-slicing-guide-with-knife-21",
+   "start": "2026-12-09T06:31:00-05:00",
+   "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
   }
  ]
 }
