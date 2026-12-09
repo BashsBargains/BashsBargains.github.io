@@ -2,6 +2,458 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-sesame-ginger-thigh-stir-fry-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sesame-ginger chicken thigh stir-fry with peppers & onions over rice",
+   "serves": 4,
+   "total": 9,
+   "cal": 680,
+   "protein": 51,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "One Fine Chicken boneless skinless chicken thighs, family pack",
+     "store": "Aldi",
+     "price": 2.29,
+     "unit": "/lb"
+    },
+    {
+     "item": "Green bell peppers",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "1 small knob fresh ginger"
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "honey",
+    "rice vinegar",
+    "sesame oil",
+    "garlic",
+    "cornstarch",
+    "red pepper flakes",
+    "vegetable oil",
+    "white rice"
+   ],
+   "steps": [
+    "Start 1\u00bd cups rice. Cut 2 lb chicken thighs into bite-size pieces and toss with 1 Tbsp soy sauce and 2 tsp cornstarch.",
+    "Whisk the sauce: \u00bc cup soy sauce, 2 Tbsp honey, 1 Tbsp rice vinegar, 1 tsp sesame oil, 1 Tbsp grated ginger, 4 minced garlic cloves, \u00bd tsp red pepper flakes, 1 tsp cornstarch and \u00bc cup water.",
+    "Heat 1 Tbsp oil in a large skillet over high heat. Sear the chicken in 2 batches, 5\u20136 minutes per batch, until browned and 165\u00b0F inside; set aside.",
+    "Add 1 Tbsp oil, 3 sliced green peppers and 1 sliced onion; stir-fry 4 minutes until crisp-tender. Return the chicken, pour in the sauce and toss 1\u20132 minutes until glossy. Serve over rice topped with sliced green onions."
+   ]
+  },
+  {
+   "id": "meal-tuscan-chicken-pappardelle-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Creamy Tuscan garlic-Parmesan chicken with pappardelle & spinach",
+   "serves": 5,
+   "total": 14,
+   "cal": 670,
+   "protein": 55,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Tyson fresh chicken breasts",
+     "store": "Aldi",
+     "price": 1.69,
+     "unit": "/lb"
+    },
+    {
+     "item": "Specially Selected pappardelle or tagliatelle nests, 17.6 oz",
+     "store": "Aldi",
+     "price": 2.99
+    },
+    {
+     "item": "Shredded Parmesan, 5 oz",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Good & Gather cream cheese, 8 oz",
+     "store": "Target",
+     "price": 1.69
+    },
+    {
+     "item": "5 oz baby spinach"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "garlic",
+    "Italian seasoning",
+    "smoked paprika",
+    "red pepper flakes",
+    "chicken broth",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Halve 2 lb chicken breasts into thin cutlets; season with 2 tsp Italian seasoning, 1 tsp smoked paprika, 1 tsp salt and \u00bd tsp pepper. Cook 12 oz pasta nests in salted water; save \u00bd cup pasta water.",
+    "Sear the chicken in 2 Tbsp olive oil over medium-high heat, 4\u20135 minutes per side, until 165\u00b0F. Move to a plate.",
+    "Lower heat to medium, add 1 Tbsp butter, 5 minced garlic cloves and \u00bd tsp red pepper flakes for 1 minute. Stir in a 14.5 oz can diced tomatoes, 1 cup broth and 4 oz cream cheese until smooth; simmer 4 minutes.",
+    "Stir in \u00bd cup shredded Parmesan and the spinach until wilted. Toss in the pasta with splashes of pasta water, slice the chicken on top and spoon over the sauce."
+   ]
+  },
+  {
+   "id": "meal-hot-honey-chicken-tender-sandwiches-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Hot honey fried chicken tender sandwiches with tangy red onion slaw",
+   "serves": 4,
+   "total": 10,
+   "cal": 770,
+   "protein": 49,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Chicken breast tenderloins, family pack",
+     "store": "Aldi",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Ciabatta rolls",
+     "store": "Lidl",
+     "price": 0.5
+    },
+    {
+     "item": "Head lettuce",
+     "store": "Lidl",
+     "price": 1.49
+    },
+    {
+     "item": "Red onions, 2 lb bag",
+     "store": "Lidl",
+     "price": 1.69
+    },
+    {
+     "item": "dill pickle chips"
+    }
+   ],
+   "pantry": [
+    "flour",
+    "eggs",
+    "garlic powder",
+    "smoked paprika",
+    "cayenne",
+    "honey",
+    "hot sauce",
+    "butter",
+    "vegetable oil",
+    "mayonnaise",
+    "cider vinegar",
+    "sugar",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Quick slaw: toss 3 cups shredded lettuce and \u00bd thinly sliced red onion with 2 Tbsp mayo, 1 Tbsp cider vinegar, 1 tsp sugar and a pinch of salt; chill.",
+    "Mix \u00be cup flour with 1 tsp each garlic powder, smoked paprika and salt, \u00bd tsp cayenne and \u00bd tsp pepper. Beat 2 eggs with 1 Tbsp hot sauce. Dredge 1\u00bd lb chicken tenders in flour, then egg, then flour again.",
+    "Heat \u00bd inch oil in a heavy skillet to 350\u00b0F. Fry the tenders in batches 3\u20134 minutes per side, until golden and 165\u00b0F inside; drain on a rack.",
+    "Melt 2 Tbsp butter with \u00bc cup honey, 1 Tbsp hot sauce and \u00bd tsp cayenne. Brush over the hot tenders and pile onto toasted ciabatta rolls with pickles and the slaw."
+   ]
+  },
+  {
+   "id": "meal-greek-turkey-kofta-bowls-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Greek turkey kofta bowls with garlicky tzatziki & lemon rice",
+   "serves": 5,
+   "total": 14,
+   "cal": 740,
+   "protein": 44,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Butterball 85% lean ground turkey, 1 lb",
+     "store": "Lidl",
+     "price": 2.99
+    },
+    {
+     "item": "Red onions, 2 lb bag",
+     "store": "Lidl",
+     "price": 1.69
+    },
+    {
+     "item": "Head lettuce",
+     "store": "Lidl",
+     "price": 1.49
+    },
+    {
+     "item": "1 cucumber"
+    },
+    {
+     "item": "1 cup plain Greek yogurt"
+    },
+    {
+     "item": "1 lemon"
+    }
+   ],
+   "pantry": [
+    "garlic",
+    "dried oregano",
+    "cumin",
+    "smoked paprika",
+    "breadcrumbs",
+    "eggs",
+    "olive oil",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Mix 2 lb ground turkey with \u00bd grated red onion, 3 minced garlic cloves, 2 tsp oregano, 1\u00bd tsp cumin, 1 tsp smoked paprika, 1\u00bd tsp salt, \u2153 cup breadcrumbs and 1 egg. Shape into 15 small logs on an oiled sheet pan.",
+    "Brush with 1 Tbsp olive oil and roast 15\u201318 minutes, until browned and 165\u00b0F inside.",
+    "Meanwhile cook 1\u00bd cups rice; stir in 1 Tbsp olive oil, the zest of the lemon and 1 Tbsp lemon juice.",
+    "Tzatziki: grate half the cucumber, squeeze dry and stir into the yogurt with 1 minced garlic clove, 1 Tbsp lemon juice, \u00bd tsp oregano and salt. Serve kofta over rice with chopped lettuce, the rest of the cucumber, sliced red onion and tzatziki."
+   ]
+  },
+  {
+   "id": "meal-cajun-shrimp-cheesy-grits-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cajun shrimp & peppers over cheesy grits",
+   "serves": 4,
+   "total": 13,
+   "cal": 590,
+   "protein": 49,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Jumbo easy-peel shrimp, 2 lb bag",
+     "store": "ShopRite",
+     "price": 9.98
+    },
+    {
+     "item": "Green bell peppers",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Shredded cheese",
+     "store": "ShopRite",
+     "price": 1.5
+    },
+    {
+     "item": "quick-cooking grits"
+    }
+   ],
+   "pantry": [
+    "butter",
+    "milk",
+    "chicken broth",
+    "garlic",
+    "smoked paprika",
+    "garlic powder",
+    "onion powder",
+    "dried thyme",
+    "cayenne",
+    "hot sauce",
+    "vegetable oil",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Cajun rub: 2 tsp smoked paprika, 1 tsp each garlic powder, onion powder and thyme, \u00bd tsp cayenne, \u00bd tsp salt, \u00bc tsp pepper. Toss 1\u00bd lb peeled, thawed shrimp with half the rub.",
+    "Bring 2 cups milk and 2 cups broth to a simmer, whisk in 1 cup grits and cook 5\u20137 minutes, stirring, until thick. Stir in 1 cup shredded cheese, 2 Tbsp butter and salt to taste; keep warm.",
+    "In a large skillet, cook 2 sliced green peppers and 1 sliced onion in 1 Tbsp oil and 1 Tbsp butter over medium-high heat 5 minutes with the rest of the rub and 3 minced garlic cloves.",
+    "Push the vegetables aside, add the shrimp and cook 2 minutes per side until pink and 145\u00b0F. Splash in 2 tsp hot sauce and \u00bc cup broth, scrape the pan, and spoon everything over the grits."
+   ]
+  },
+  {
+   "id": "meal-pork-chops-apple-onion-pan-sauce-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Seared pork chops with apple & red onion Dijon pan sauce and roasted Brussels sprouts",
+   "serves": 5,
+   "total": 15,
+   "cal": 570,
+   "protein": 41,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Boneless center-cut pork loin chops",
+     "store": "Lidl",
+     "price": 3.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Honeycrisp apples, 2 lb bag",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Red onions, 2 lb bag",
+     "store": "Lidl",
+     "price": 1.69
+    },
+    {
+     "item": "Bacon & balsamic or fire-roasted Brussels sprouts, 14 oz",
+     "store": "Aldi",
+     "price": 4.29
+    }
+   ],
+   "pantry": [
+    "butter",
+    "vegetable oil",
+    "brown sugar",
+    "Dijon mustard",
+    "cider vinegar",
+    "chicken broth",
+    "dried thyme",
+    "garlic powder",
+    "white rice",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Spread the Brussels sprouts on a sheet pan and roast 20\u201325 minutes, until crisp at the edges. Start 1 cup rice.",
+    "Pat 2 lb boneless pork chops dry and season with 1 tsp salt, \u00bd tsp pepper, 1 tsp thyme and 1 tsp garlic powder. Sear in 1 Tbsp oil over medium-high heat 4\u20135 minutes per side, until 145\u00b0F; rest on a plate.",
+    "Lower heat to medium; add 1 Tbsp butter, 2 sliced Honeycrisp apples and 1 sliced red onion and cook 5 minutes until golden. Stir in 1 Tbsp brown sugar and cook 1 minute.",
+    "Add \u00be cup broth, 1 Tbsp Dijon and 1 Tbsp cider vinegar; simmer 3 minutes until slightly thick, then swirl in 1 Tbsp butter. Return the chops and juices, spoon the sauce over, and serve with rice and the sprouts."
+   ]
+  },
+  {
+   "id": "meal-butternut-black-bean-enchiladas-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky butternut squash & black bean enchiladas (meatless)",
+   "serves": 5,
+   "total": 13,
+   "cal": 710,
+   "protein": 26,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Season's Choice butternut squash or sweet potato blend, 16 oz",
+     "store": "Aldi",
+     "price": 3.29
+    },
+    {
+     "item": "Shredded cheese",
+     "store": "ShopRite",
+     "price": 1.5
+    },
+    {
+     "item": "Sour cream",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "8 flour tortillas (8-inch)"
+    },
+    {
+     "item": "2 cans black beans"
+    },
+    {
+     "item": "1 lime"
+    }
+   ],
+   "pantry": [
+    "vegetable oil",
+    "flour",
+    "chili powder",
+    "cumin",
+    "smoked paprika",
+    "garlic",
+    "dried oregano",
+    "vegetable broth",
+    "salt"
+   ],
+   "steps": [
+    "Sauce: cook 2 Tbsp flour in 2 Tbsp oil 1 minute, add 2 Tbsp chili powder, 1 tsp cumin and 1 tsp oregano for 30 seconds, then whisk in a 14.5 oz can tomatoes (blended or crushed) and 1 cup broth. Simmer 8 minutes; salt to taste.",
+    "Heat oven to 375\u00b0F. Saut\u00e9 1 diced onion and 3 minced garlic cloves 4 minutes, add the 16 oz squash blend, 1 tsp smoked paprika and 1 tsp cumin and cook 6 minutes, mashing lightly. Stir in the drained black beans and \u00bd cup sauce.",
+    "Spread \u00bd cup sauce in a 9x13 dish. Fill each tortilla with the squash mixture and a little cheese, roll and set seam-side down. Pour over the rest of the sauce and top with the remaining cheese (1\u00bd cups total).",
+    "Bake covered 15 minutes, then uncovered 10 more until bubbly. Stir the lime juice into \u00bd cup sour cream and spoon over before serving."
+   ]
+  },
+  {
+   "id": "meal-smoky-ham-potato-kale-soup-dec9",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky ham, potato & kale chowder with toasted ciabatta",
+   "serves": 6,
+   "total": 10,
+   "cal": 560,
+   "protein": 30,
+   "week": "2026-12-09",
+   "ingredients": [
+    {
+     "item": "Dulano hickory-smoked bone-in ham portion",
+     "store": "Lidl",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Ciabatta rolls",
+     "store": "Lidl",
+     "price": 0.5
+    },
+    {
+     "item": "1 bunch kale"
+    }
+   ],
+   "pantry": [
+    "butter",
+    "flour",
+    "garlic",
+    "chicken broth",
+    "milk",
+    "dried thyme",
+    "smoked paprika",
+    "bay leaf",
+    "red pepper flakes",
+    "cider vinegar",
+    "salt and pepper"
+   ],
+   "steps": [
+    "Dice 3 cups (about 1 lb) of the ham. Melt 2 Tbsp butter in a large pot over medium heat; cook 1 diced onion and the ham 6 minutes until lightly browned. Add 4 minced garlic cloves, 1 tsp thyme, 1 tsp smoked paprika and \u00bc tsp red pepper flakes for 1 minute.",
+    "Stir in 3 Tbsp flour, then slowly add 6 cups broth. Add 2\u00bd lb diced potatoes and a bay leaf; simmer 15 minutes until tender (the ham is precooked\u2014just heat it through to 165\u00b0F).",
+    "Mash some potatoes against the pot to thicken. Stir in 1\u00bd cups milk and the chopped kale; simmer 5 minutes.",
+    "Finish with 1 tsp cider vinegar, salt and pepper to taste. Serve with ciabatta rolls toasted with a little butter."
+   ]
+  },
+  {
    "id": "meal-honey-garlic-drumsticks-cauliflower-dec6",
    "kind": "meal",
    "type": "Dinner",
