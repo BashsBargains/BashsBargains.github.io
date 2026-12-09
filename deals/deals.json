@@ -1,6 +1,101 @@
 {
- "updated": 1796726322595,
+ "updated": 1796812645995,
  "deals": [
+  {
+   "id": "web-carhartt-paxton-hoodie-lowes-20261209",
+   "item": "Carhartt Men's Paxton Rain Defender Graphic Hoodie",
+   "store": "Lowe's",
+   "price": 33.5,
+   "was": 66.99,
+   "notes": "Half off at Lowe's; free shipping with a free MyLowe's Rewards account. Some sizes already sold out.",
+   "at": 1796791200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/carhartt-hoodie/"
+  },
+  {
+   "id": "web-barefoot-dreams-contrast-throw-20261209",
+   "item": "Barefoot Dreams CozyChic Contrast Tip Throw",
+   "store": "Barefoot Dreams",
+   "price": 59.97,
+   "was": 145,
+   "notes": "Holiday deal week pricing on barefootdreams.com, through Dec 12 or while supplies last.",
+   "at": 1796782800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/barefoot-dreams-sale/",
+   "url": "https://www.barefootdreams.com/products/cozychic-contrast-tip-blanket",
+   "expires": 1797138000000
+  },
+  {
+   "id": "web-barefoot-dreams-hooded-robe-20261209",
+   "item": "Barefoot Dreams CozyChic Ribbed Hooded Robe",
+   "store": "Barefoot Dreams",
+   "price": 59.97,
+   "was": 158,
+   "notes": "Holiday deal week pricing on barefootdreams.com, through Dec 12 or while supplies last.",
+   "at": 1796782800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/barefoot-dreams-sale/",
+   "url": "https://www.barefootdreams.com/products/cozychic-ribbed-hooded-robe",
+   "expires": 1797138000000
+  },
+  {
+   "id": "web-vanlgs-engraving-pen-20261209",
+   "item": "VANLGS Electric Engraving Pen Kit",
+   "store": "Amazon",
+   "price": 23.99,
+   "was": 49.99,
+   "notes": "Enter promo code KUMGKI2C at checkout to get the low price; code listed as good through Dec 24.",
+   "at": 1796778600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/engraving-pen/",
+   "url": "https://www.amazon.com/dp/B0GXZTP81N",
+   "expires": 1798174800000
+  },
+  {
+   "id": "web-vitaup-magnesium-120ct-20261208",
+   "item": "VitaUp Magnesium Glycinate 200mg Sleep Support 120-Count",
+   "store": "Amazon",
+   "price": 10.77,
+   "was": 26.91,
+   "notes": "Clip the 40% off on-page coupon and check out with Subscribe & Save (cancel anytime) for this price.",
+   "at": 1796769000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/vitaup-sleep-support/"
+  },
+  {
+   "id": "web-yokimisu-heated-blanket-20261208",
+   "item": "Yokimisu Wearable Heated Blanket",
+   "store": "Amazon",
+   "price": 29.99,
+   "was": 69.99,
+   "notes": "Lowest price is on select colors/sizes; no code needed.",
+   "at": 1796756940000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/wearable-heated-blanket/",
+   "url": "https://www.amazon.com/dp/B0GDDRSRCG"
+  },
+  {
+   "id": "web-atfixm-headlamp-3pk-20261208",
+   "item": "ATFIXM Rechargeable Motion-Sensor LED Headlamp 3-Pack",
+   "store": "Amazon",
+   "price": 11.99,
+   "was": 23.98,
+   "notes": "Enter code P4YX17UV at checkout; commenters say it works on multiple sets.",
+   "at": 1796755500000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20499438-3-pack-atfixm-rechargeable-motion-sensor-led-head-lamp-11-99-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-forlivese-cluster-lights-20261208",
+   "item": "Forlivese 59 ft 1200-LED Warm White Cluster Christmas Lights with Remote",
+   "store": "Amazon",
+   "price": 14.99,
+   "was": 49.99,
+   "notes": "Use code A09HM5N2 at checkout (takes $15 off the $29.99 sale price).",
+   "at": 1796751240000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20499066-forlivese-1200-led-59-warm-white-christmas-cluster-string-lights-w-remote-timer-14-99-free-shipping-w-prime-or-on-35"
+  },
   {
    "id": "web-wild-fable-pullon-shorts-target-20261208",
    "item": "Wild Fable Women's Low-Rise Pull-On Shorts",
@@ -12,6 +107,17 @@
    "src": "Target",
    "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
    "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
+  },
+  {
+   "id": "web-honey-can-do-tabletop-ironing-board-20261208",
+   "item": "Honey-Can-Do 32\"x12\" Folding Tabletop Ironing Board (Blue)",
+   "store": "Woot",
+   "price": 4.99,
+   "was": 20,
+   "notes": "Woot sale; free shipping for Prime members.",
+   "at": 1796719740000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20496519-32-x-12-honey-can-do-folding-tabletop-ironing-board-w-iron-rest-blue-4-99-free-shipping-w-prime"
   },
   {
    "id": "web-lego-xmas-table-decor-20261207",
@@ -110,6 +216,28 @@
    "url": "https://www.amazon.com/dp/B0FYZ9QQ9Z"
   },
   {
+   "id": "web-holiday-living-gingerbread-boy-lowes-20261208",
+   "item": "Holiday Living 2 ft LED Gingerbread Boy Yard Decoration",
+   "store": "Lowe's",
+   "price": 29.98,
+   "was": 49.98,
+   "notes": "Lowe's holiday clearance online; pickup may be available, stock varies by store.",
+   "at": 1796701800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-holiday-living-gingerbread-girl-lowes-20261208",
+   "item": "Holiday Living 2 ft LED Gingerbread Girl Yard Decoration",
+   "store": "Lowe's",
+   "price": 29.98,
+   "was": 49.98,
+   "notes": "Lowe's holiday clearance online; pickup may be available, stock varies by store.",
+   "at": 1796701800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
    "id": "web-holiday-living-animated-santa-lowes-20261207",
    "item": "Holiday Living 2.9 ft Lighted Dancing Animated Santa",
    "store": "Lowe's",
@@ -141,6 +269,29 @@
    "at": 1796701800000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-nike-ava-x-mesh-20261208",
+   "item": "Nike Men's Ava X Mesh Shoes",
+   "store": "Nike",
+   "price": 50.98,
+   "was": 125,
+   "notes": "Add to cart and use code GIFTS for an extra 25% off; 2 colors.",
+   "at": 1796698860000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20501727-nike-men-s-ava-x-mesh-shoes-2-colors-50-98"
+  },
+  {
+   "id": "web-costway-floor-chair-walmart-20261208",
+   "item": "Costway 14-Position Folding Floor Chair with Back Support",
+   "store": "Walmart",
+   "price": 39.99,
+   "was": 79,
+   "notes": "Coffee, Gray and Tan at this price (other colors slightly more); ships free.",
+   "at": 1796696460000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20501559-costway-14-position-folding-floor-chair-w-back-support-3-colors-39-99-free-shipping",
+   "url": "https://www.walmart.com/ip/20050820215"
   },
   {
    "id": "web-hilife-clothes-steamer-20261207",
@@ -215,6 +366,17 @@
    "expires": 1797138000000
   },
   {
+   "id": "web-mangoin-warming-mat-20261207",
+   "item": "Mangoin 49\"x16\" Electric Food Warming Mat (Gray)",
+   "store": "Amazon",
+   "price": 34.99,
+   "was": 69.98,
+   "notes": "Apply promo code CLRK24N6 at checkout; ships free.",
+   "at": 1796666880000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20492688-49-x16-mangoin-electric-warming-mat-35-free-s-h"
+  },
+  {
    "id": "web-dewalt-green-line-laser-20261207",
    "item": "DEWALT Rechargeable Green Line Laser 3x180 Kit (DCLE14301G)",
    "store": "Amazon",
@@ -236,192 +398,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20496075",
    "url": "https://www.bestbuy.com/product/marvels-spider-man-2-standard-edition-playstation-5/JXHQ3CCL82"
-  },
-  {
-   "id": "web-north-face-surge-31l-20261207",
-   "item": "The North Face Surge 31L Commuter Backpack (Cedar/Lava Red)",
-   "store": "Amazon",
-   "price": 88.18,
-   "was": 150,
-   "notes": "About 41% off this laptop backpack in the Cedar/Lava Red color.",
-   "at": 1796637600000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20495850"
-  },
-  {
-   "id": "web-dearfoams-mens-scuff-walmart-20261207",
-   "item": "Dearfoams Men's Quilted Vamp Scuff Slipper",
-   "store": "Walmart",
-   "price": 8,
-   "was": 20,
-   "notes": "60% off in five colors; sizes and colors vary.",
-   "at": 1796632860000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20495505"
-  },
-  {
-   "id": "web-oil-eater-degreaser-gal-20261207",
-   "item": "Oil Eater Original Cleaner & Degreaser 1 Gallon",
-   "store": "Amazon",
-   "price": 5.79,
-   "was": 19.99,
-   "notes": "About 71% off list; Home Depot was matching the price too.",
-   "at": 1796629260000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20495319"
-  },
-  {
-   "id": "web-hyper-tough-shop-lights-3pk-20261207",
-   "item": "Hyper Tough 4 ft 4400-Lumen Linkable LED Shop Lights 3-Pack",
-   "store": "Walmart",
-   "price": 29.97,
-   "was": 49.97,
-   "notes": "40% off; free shipping with Walmart+ or on $35+.",
-   "at": 1796624400000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20494953"
-  },
-  {
-   "id": "web-old-navy-toddler-tops-20261206",
-   "item": "Old Navy Toddler Girls Tops (clearance)",
-   "store": "Old Navy",
-   "price": 1.47,
-   "was": 9.99,
-   "notes": "Up to 85% off Old Navy clearance; select styles are final sale.",
-   "at": 1796610000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/old-navy-clearance/"
-  },
-  {
-   "id": "web-yeti-spaghetti-game-20261206",
-   "item": "Yeti in My Spaghetti Board Game",
-   "store": "Amazon",
-   "price": 7.82,
-   "was": 12.99,
-   "notes": "Kids' game at about 40% off list; ships free with Prime or a qualifying order.",
-   "at": 1796607000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/yeti-in-my-spaghetti-game/",
-   "url": "https://www.amazon.com/dp/B00UPAYY5C"
-  },
-  {
-   "id": "web-roku-mini-projector-bestbuy-20261206",
-   "item": "Happrun Roku TV Smart Mini Projector (K200-B)",
-   "store": "Best Buy",
-   "price": 99.99,
-   "was": 299.99,
-   "notes": "Sold by a marketplace seller on Best Buy; 720p projector with Roku built in.",
-   "at": 1796604420000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20487999"
-  },
-  {
-   "id": "web-yiderbo-first-aid-kit-20261206",
-   "item": "YIDERBO 277-Piece First-Aid Kit",
-   "store": "Amazon",
-   "price": 8.99,
-   "was": 19.99,
-   "notes": "Price after promo code D7AJRH3Y at checkout (lists at $17.99 before the code).",
-   "at": 1796596200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/first-aid-kit/",
-   "url": "https://www.amazon.com/dp/B0B8Z3VD43"
-  },
-  {
-   "id": "web-funwater-paddle-board-20261206",
-   "item": "FUNWATER Inflatable Paddle Board with Accessories",
-   "store": "Amazon",
-   "price": 70.99,
-   "was": 199.95,
-   "notes": "Off-season low: use promo code T4I1FMZ5 (valid through Dec 15) to drop it to about $71 shipped.",
-   "at": 1796589600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/inflatable-paddle-board/",
-   "url": "https://www.amazon.com/dp/B0DFPGLB9D",
-   "expires": 1797397140000
-  },
-  {
-   "id": "web-wootoycar-monster-truck-train-20261206",
-   "item": "WootoyCar 32-Piece Wooden Monster Truck Train Set",
-   "store": "Amazon",
-   "price": 16.99,
-   "was": 33.99,
-   "notes": "Half off with promo code 06MEX8P3; code good through Dec 9.",
-   "at": 1796586000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/wooden-train-set/",
-   "url": "https://www.amazon.com/dp/B0H1N42DWX",
-   "expires": 1796878740000
-  },
-  {
-   "id": "web-lego-fortnite-tomatohead-walmart-20261206",
-   "item": "LEGO Fortnite Tomatohead Set",
-   "store": "Walmart",
-   "price": 5.49,
-   "was": 17.99,
-   "notes": "$9.99 at Walmart, then $4.50 back in Walmart Cash (limit 1).",
-   "at": 1796585400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-legos/"
-  },
-  {
-   "id": "web-lego-one-piece-chopper-walmart-20261206",
-   "item": "LEGO ONE PIECE Tony Tony Chopper Set",
-   "store": "Walmart",
-   "price": 35,
-   "was": 69.99,
-   "notes": "$45 at Walmart, then $10 back in Walmart Cash (limit 1 per transaction).",
-   "at": 1796585400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-legos/"
-  },
-  {
-   "id": "web-hurley-graphic-backpack-kohls-20261206",
-   "item": "Hurley Graphic Backpack",
-   "store": "Kohl's",
-   "price": 24.75,
-   "was": 55,
-   "notes": "Clearance $33, then extra 25% off with code SHOP25.",
-   "at": 1796578620000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/kohls-clearance/",
-   "url": "https://www.kohls.com/product/prd-7885011/hurley-graphic-backpack.jsp"
-  },
-  {
-   "id": "web-mingle-dinnerware-kohls-20261206",
-   "item": "Mingle & Co. 12-Piece Giselle Aqua Dinnerware Set",
-   "store": "Kohl's",
-   "price": 53.99,
-   "was": 119.99,
-   "notes": "Clearance $71.99, then extra 25% off with code SHOP25.",
-   "at": 1796578620000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/kohls-clearance/",
-   "url": "https://www.kohls.com/product/prd-7655379/mingle-co-12-pc-giselle-aqua-dinnerware-set.jsp"
-  },
-  {
-   "id": "web-big-chill-puffer-walmart-20261206",
-   "item": "Big Chill Men's Midweight Quilted Puffer Jacket",
-   "store": "Walmart",
-   "price": 16.98,
-   "was": 0,
-   "notes": "Walmart clearance on men's puffers; other Big Chill and Ozark Trail styles from $18.98.",
-   "at": 1796558880000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20490192",
-   "url": "https://www.walmart.com/ip/20468467289"
-  },
-  {
-   "id": "web-rubbermaid-easy-store-30pc-target-20261206",
-   "item": "Rubbermaid Easy Store 30-Piece Food Storage Set (Moss Green)",
-   "store": "Target",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "Listed on Target's online clearance page; half off while stock lasts.",
-   "at": 1796553546375,
-   "src": "Target",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
   }
  ]
 }
