@@ -1,26 +1,6 @@
 {
- "updated": 1796640953839,
+ "updated": 1796900415835,
  "deals": [
-  {
-   "id": "dominos-half-off-pizzas-dec-2026",
-   "chain": "Domino's",
-   "cat": "Pizza",
-   "offer": "50% off all menu-priced pizzas",
-   "how": "Through Dec 9. Half off any menu-priced pizza, any size, specialty pizzas included, when you order on dominos.com or in the Domino's app. Sides aren't included. Phone and walk-in orders don't count.",
-   "where": [
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Order online or in the Domino's app and the half-off price shows up.",
-   "start": "2026-11-30",
-   "ends": "2026-12-09",
-   "link": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday",
-   "linkText": "See Domino's deal",
-   "official": true,
-   "checked": "2026-12-07"
-  },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
    "chain": "McDonald's",
@@ -39,7 +19,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "dunkin-free-donut-fridays-dec-2026",
@@ -60,7 +40,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "dunkin-free-donut-dec-21-2026",
@@ -80,7 +60,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -100,9 +80,9 @@
    "link": "https://www.popeyes.com/",
    "linkText": "Go to Popeyes",
    "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-07"
+   "src": "Brand Eating",
+   "srcUrl": "https://www.brandeating.com/2026/",
+   "checked": "2026-12-10"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -119,7 +99,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -137,7 +117,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "outback-kids-eat-free",
@@ -156,7 +136,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -173,7 +153,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "outback-tuesday-tails",
@@ -190,7 +170,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "shake-shack-chicken-sundays",
@@ -230,9 +210,9 @@
    "link": "https://shakeshack.com/national-regional-offers",
    "linkText": "See Shake Shack's offers",
    "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-07"
+   "src": "Living On The Cheap",
+   "srcUrl": "https://livingonthecheap.com/shake-shack-sundays-free-burger-chicken-sandwich-promo-code/",
+   "checked": "2026-12-10"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -251,7 +231,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -269,7 +249,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -287,7 +267,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
@@ -307,7 +287,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -325,7 +305,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-07",
+   "checked": "2026-12-10",
    "ends": "2026-12-31"
   },
   {
@@ -692,7 +672,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -710,15 +690,66 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "outback-aussie-3-course-2026",
+   "chain": "Outback Steakhouse",
+   "cat": "Family",
+   "offer": "Aussie 3-Course Meal with a 6oz sirloin from $15.99",
+   "how": "Dine-in only, limited time. Start with a soup or salad, pick a 6oz sirloin, Bloomin' Burger, coconut shrimp or grilled shrimp, and finish with cheesecake. Bread comes first. Upgrades cost extra; price and participation vary by location. Not for takeout or delivery.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Ask your server for the Aussie 3-Course Meal.",
+   "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
+   "linkText": "See Outback's 3-Course Meal",
+   "official": true,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "papa-johns-899-large-carryout",
+   "chain": "Papa John's",
+   "cat": "Pizza",
+   "offer": "Large 1-topping pizza from $8.99 for carryout",
+   "how": "For a limited time, a large 1-topping Original or Thin Crust pizza starts at $8.99 when you pick it up. Price varies by location; can't be combined with other coupons.",
+   "where": [
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Pick the 1-Topping Carryout Special on Papa John's website or app, or ask for it in store.",
+   "link": "https://www.papajohns.com/specials/",
+   "linkText": "See Papa John's specials",
+   "official": true,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "shake-shack-ourtreat-dec-2026",
+   "chain": "Shake Shack",
+   "cat": "Burgers",
+   "offer": "Free Shack sandwich with a $10+ order all December (sandwich changes weekly)",
+   "how": "Through Dec 31. Enter the code in all caps on a kiosk order in the Shack, or for pickup or delivery in the Shake Shack app or website, with at least $10 of other food or drinks. The free sandwich changes each week (a ShackBurger Dec 1–7, a Chicken Shack Dec 8–14, later weeks to be announced). One per order. Not at drive-thrus, airports or stadiums, or on third-party delivery apps.",
+   "where": [
+    "In store",
+    "Pickup",
+    "Delivery",
+    "App"
+   ],
+   "code": "OURTREAT",
+   "start": "2026-12-01",
+   "ends": "2026-12-31",
+   "link": "https://shakeshack.com/national-regional-offers",
+   "linkText": "See Shake Shack's offers",
+   "official": false,
+   "src": "South Florida on the Cheap",
+   "srcUrl": "https://miamionthecheap.com/shake-shack-offers-free-shack-sandwich-every-week-in-december/",
+   "checked": "2026-12-10"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Pastry Day",
-   "date": "2026-12-09"
-  },
   {
    "name": "National Cocoa Day",
    "date": "2026-12-13"
@@ -730,6 +761,10 @@
   {
    "name": "National Eggnog Day",
    "date": "2026-12-24"
+  },
+  {
+   "name": "National Fruitcake Day",
+   "date": "2026-12-27"
   }
  ]
 }
