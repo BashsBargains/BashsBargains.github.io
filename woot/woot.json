@@ -1,5 +1,5 @@
 {
- "updated": 1796815881511,
+ "updated": 1796901954266,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -122,23 +122,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Refurb-1-st-Gen-Apple-Air-Pods-Max-for-329-free-shipping-w-Prime/22464853.html",
    "notes": "90-day Woot warranty. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-jansport-crosstown-20261201",
-   "title": "JanSport Cross Town 26L daypack (new Woot customers only)",
-   "price": 2,
-   "was": 40,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://slickdeals.net/f/20459181-new-woot-members-26l-jansport-cross-town-12-daypack-backpack-1-99-free-shipping-w-prime",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-09T23:59:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20459181-new-woot-members-26l-jansport-cross-town-12-daypack-backpack-1-99-free-shipping-w-prime",
-   "notes": "Only if you've never bought on Woot. Needs the coupon code on the deal post. One per customer. Free shipping with Prime."
   },
   {
    "id": "woot-refurb-iphones-20261201",
@@ -277,23 +260,6 @@
    "notes": "Extra 30% off automatically when you buy 3+ items from the event. Home, sports, tools, grocery and tech. Free shipping with Prime."
   },
   {
-   "id": "woot-travel-sale-20261202",
-   "title": "Woot Travel Sale (up to 78% off + free items for new customers)",
-   "price": 1.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
-   "start": "2026-12-02T06:12:00-05:00",
-   "end": "2026-12-09T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
-   "notes": "Code JETSET (new customers, once per account): Travelon RFID sling bag $1.99, JanSport 15\" laptop backpack $4.99, some items free. Tumi Alpha backpack $355."
-  },
-  {
    "id": "woot-dock-adapter-20261203",
    "title": "Woot Dock & Adapter Deals (up to 75% off + extra 25% off)",
    "price": 14,
@@ -343,40 +309,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Grade-A-Refurb-Unlocked-Apple-iPhone-13-Pro-128-GB-Replaced-Parts-for-300-free-shipping-w-Prime/22462286.html",
    "notes": "Near the best price DealNews has seen. Has a replaced part (shows a notice in Settings), not AppleCare eligible, battery at least 85%. 90-day Woot warranty. Free shipping with Prime."
-  },
-  {
-   "id": "woot-high-sierra-lineage-20261204",
-   "title": "High Sierra Lineage Flap Backpack (new Woot customers)",
-   "price": 2.99,
-   "was": 70,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors"
-   ],
-   "url": "https://www.dealnews.com/High-Sierra-Lineage-Flap-Backpack-for-3-free-shipping-w-Prime/22462135.html",
-   "start": "2026-12-04T06:45:00-05:00",
-   "end": "2026-12-09T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/High-Sierra-Lineage-Flap-Backpack-for-3-free-shipping-w-Prime/22462135.html",
-   "notes": "Price with code JETSET, new Woot customers only. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-tumi-alpha-backpack-20261204",
-   "title": "Tumi Alpha Expandable Laptop Backpack",
-   "price": 355,
-   "was": 595,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
-   "start": "2026-12-04T06:45:00-05:00",
-   "end": "2026-12-09T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Travel-Sale-Up-to-78-off-extra-15-off-free-items-free-shipping-w-Prime/22458670.html",
-   "notes": "Part of the Woot Travel Sale (code JETSET may take an extra 15% off eligible items). Free shipping with Prime."
   },
   {
    "id": "woot-overstock-grocery-tech-20261204",
@@ -687,23 +619,6 @@
    "notes": "Listed $369; source says as low as $295.20 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-ember-cup-6oz-20261208",
-   "title": "Ember Temperature Control Smart Cup, 6 oz",
-   "price": 32.99,
-   "was": 129.99,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/ember-temperature-control-smart-cup-6-oz-6",
-   "start": "2026-12-08T06:30:00-05:00",
-   "end": "2026-12-09T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-foldable-wagon-20261208",
    "title": "Yozoia 3-in-1 Foldable Wagon Cart, 120L",
    "price": 23.99,
@@ -940,6 +855,308 @@
    "url": "https://electronics.woot.com/offers/bamboo-bread-slicing-guide-with-knife-21",
    "start": "2026-12-09T06:31:00-05:00",
    "end": "2026-12-11T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-philips-hue-sale-20261209",
+   "title": "Philips Hue Smart Lighting Sale (up to 61% off + extra 20%)",
+   "price": 30,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics",
+    "Home & Kitchen"
+   ],
+   "url": "https://dealnews.com/Philips-Hue-Smart-Lighting-Deals-at-Woot-Up-to-61-off-extra-20-off-free-shipping-w-Prime/22481386.html",
+   "start": "2026-12-09T07:11:00-05:00",
+   "end": "2026-12-23T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Philips-Hue-Smart-Lighting-Deals-at-Woot-Up-to-61-off-extra-20-off-free-shipping-w-Prime/22481386.html",
+   "notes": "Code LIGHTS takes an extra 20% off (once per customer, max $40). $30 = Gradient Lightstrip (list $77) before code. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-electronics-liquidation-20261209",
+   "title": "Woot Electronics Liquidation Sale (up to 64% off)",
+   "price": 3,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Electronics-Liquidation-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22481411.html",
+   "start": "2026-12-09T07:27:00-05:00",
+   "end": "2026-12-21T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Electronics-Liquidation-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22481411.html",
+   "notes": "Phone cases from $3; MUDDY Manifest cellular trail cam $83. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-random-tech-20261208",
+   "title": "Woot Random Tech Sale (up to 75% off)",
+   "price": 9.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://dealnews.com/Random-Tech-Sale-at-Woot-Up-to-75-off-free-shipping-w-Prime/22477169.html",
+   "start": "2026-12-08T07:28:00-05:00",
+   "end": "2026-12-22T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Random-Tech-Sale-at-Woot-Up-to-75-off-free-shipping-w-Prime/22477169.html",
+   "notes": "Power banks from $9.99; PUTRIMS 4K Google TV projector $211 (list $500). Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-fragrances-20261208",
+   "title": "Fragrances at Woot (up to 70% off)",
+   "price": 28.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Beauty",
+    "Holiday"
+   ],
+   "url": "https://dealnews.com/Fragrances-at-Woot-Up-to-70-off-free-shipping-w-Prime/22477207.html",
+   "start": "2026-12-08T07:52:00-05:00",
+   "end": "2026-12-14T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Fragrances-at-Woot-Up-to-70-off-free-shipping-w-Prime/22477207.html",
+   "notes": "D&G Q EDP 3.3 oz $53.99 (list $155). Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-dyson-tp07-refurb-20261209",
+   "title": "Dyson Purifier Cool TP07 Smart Air Purifier & Fan (refurb)",
+   "price": 379.99,
+   "was": 649.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/dyson-purifier-smart-air-purifier-and-fan",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-ninja-fireside360-20261209",
+   "title": "Ninja Fireside360 Fire Pit & Heater (80,000 BTU)",
+   "price": 329.99,
+   "was": 499.99,
+   "cond": "New",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://tools.woot.com/offers/ninja-fireside360-fire-pit-heater-black-1",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-jbl-xtreme4-refurb-20261209",
+   "title": "JBL Xtreme 4 Portable Bluetooth Speaker (Grade A refurb)",
+   "price": 214.99,
+   "was": 379.95,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/jbl-xtreme-4-portable-bluetooth-speaker-grade-a-refurbished",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-jbl-tune-flex-refurb-20261209",
+   "title": "JBL Tune Flex ANC Earbuds, Ghost Edition (Grade A refurb)",
+   "price": 41.99,
+   "was": 99.95,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/jbl-tune-flex-anc-wireless-earbuds-ghost-edition-grade-a-refurbished-2",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-apple-smart-folio-air-20261209",
+   "title": "Apple Smart Folio for iPad Air (4th/5th Gen)",
+   "price": 26.99,
+   "was": 79,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://sellout.woot.com/offers/apple-smart-folio-for-ipad-air-4th-5th-gen-11",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-apple-sport-band-20261209",
+   "title": "Apple Watch Sport Band",
+   "price": 14.99,
+   "was": 49,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/apple-watch-sport-band-4",
+   "start": "2026-12-09T10:00:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-9-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-squatz-walking-pad-20261210",
+   "title": "Squatz 2-in-1 Walking Pad Treadmill",
+   "price": 99.99,
+   "was": 209.9,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/squatz-2-in-1-walking-pad-treadmill-black-pink-0",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-sunny-elliptical-20261210",
+   "title": "Sunny Health & Fitness Elliptical Machine",
+   "price": 199.99,
+   "was": 479.98,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/sunny-health-fitness-elliptical-exercise-machine-0",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-yes4all-weight-rack-20261210",
+   "title": "Yes4All Multi-Functional Weight Storage Rack",
+   "price": 44.99,
+   "was": 135.83,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/yes4all-multi-functional-weight-storage-rack-6",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-pet-proof-trash-cabinet-20261210",
+   "title": "Movecom Pet-Proof Double Tilt-Out Trash Cabinet (20 gal)",
+   "price": 129.99,
+   "was": 330.76,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/movecom-pet-proof-double-tilt-out-trash-can-cabinet-20-gallon-1",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-basicwise-storage-chest-20261210",
+   "title": "Basicwise Wooden End-of-Bed Storage Chest",
+   "price": 79.99,
+   "was": 184.91,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/basicwise-wooden-end-of-bed-storage-chest-brown-9",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-nutrichef-cookware-14pc-20261210",
+   "title": "NutriChef 14-Piece Ceramic Cookware Set",
+   "price": 69.99,
+   "was": 139.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/nutrichef-14-piece-pots-and-pans-set-ceramic-cookware-set-0",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-stone-lain-dinnerware-20261210",
+   "title": "Stone Lain Albie 16-Piece Stoneware Dinnerware Set",
+   "price": 29.99,
+   "was": 64.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/stone-lain-albie-stoneware-16-piece-modern-dinnerware-set-6",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-maelstrom-hydration-vest-20261210",
+   "title": "Maelstrom Hydration Running Vest (camo)",
+   "price": 16.99,
+   "was": 39.99,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/maelstrom-hydration-running-vest-camo-0",
+   "start": "2026-12-10T06:30:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
    "soldout": false,
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
