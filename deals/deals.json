@@ -1,6 +1,18 @@
 {
- "updated": 1796899067314,
+ "updated": 1796899136231,
  "deals": [
+  {
+   "id": "web-rubbermaid-easy-store-30pc-target-20261210",
+   "item": "Rubbermaid 30pc Easy Store Food Storage Container Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19,
+   "notes": "Online clearance on Target.com; color-specific price.",
+   "at": 1796899136231,
+   "src": "Target.com clearance",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-vizio-50-qled-walmart-20261210",
    "item": "VIZIO 50\" Quantum 4K QLED HDR Smart TV",
