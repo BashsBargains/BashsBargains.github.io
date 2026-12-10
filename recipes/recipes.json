@@ -1,6 +1,77 @@
 {
  "recipes": [
   {
+   "id": "maple-dijon-salmon-garlic-potatoes-smoky-cauliflower",
+   "week": "2026-12-09",
+   "name": "Maple-Dijon glazed salmon with garlicky roasted potatoes & smoky cauliflower",
+   "blurb": "A cozy one-pan supper: salmon brushed with a sticky maple-Dijon glaze, roasted next to crispy garlic potatoes and smoky paprika cauliflower. ShopRite's $7.99/lb salmon keeps dinner for four around $17, or about $4.25 a plate.",
+   "serves": 4,
+   "total": 17,
+   "cal": 700,
+   "protein": 41,
+   "video": null,
+   "ingredients": [
+    {
+     "qty": "1½ lb",
+     "item": "fresh Atlantic salmon fillet, cut into 4 pieces",
+     "store": "ShopRite",
+     "price": 7.99,
+     "note": "$7.99/lb, ShopRite sale thru Dec 12"
+    },
+    {
+     "qty": "1 head",
+     "item": "cauliflower, cut into bite-size florets",
+     "store": "ShopRite",
+     "price": 1.99,
+     "note": "$1.99 each, ShopRite sale thru Dec 12"
+    },
+    {
+     "qty": "2 lb",
+     "item": "yellow potatoes, cut into 1-inch chunks",
+     "store": "ShopRite",
+     "price": 1.99,
+     "note": "$1.99 for a 5 lb bag, ShopRite sale thru Dec 12"
+    },
+    {
+     "qty": "3 tbsp",
+     "item": "maple syrup (or honey)"
+    },
+    {
+     "qty": "2 tbsp",
+     "item": "Dijon mustard"
+    },
+    {
+     "qty": "1 tbsp",
+     "item": "soy sauce"
+    },
+    {
+     "qty": "4 cloves",
+     "item": "garlic, minced (split)"
+    },
+    {
+     "qty": "1",
+     "item": "lemon"
+    },
+    {
+     "qty": "3 tbsp",
+     "item": "olive or vegetable oil (split)"
+    },
+    {
+     "qty": "",
+     "item": "seasoning: kosher salt, black pepper, 1 tsp smoked paprika, ½ tsp garlic powder, a pinch of red pepper flakes, chopped parsley if you have it"
+    }
+   ],
+   "steps": [
+    "Heat the oven to 425°F. Toss the potatoes with 1½ tbsp oil, half the garlic, ½ tsp salt and pepper. Spread them on one side of a large sheet pan and roast 15 minutes.",
+    "Meanwhile, toss the cauliflower with the remaining 1½ tbsp oil, the smoked paprika, garlic powder, red pepper flakes and ½ tsp salt. Stir the maple syrup, Dijon, soy sauce, the rest of the garlic and 1 tsp lemon juice together for the glaze.",
+    "After 15 minutes, flip the potatoes and add the cauliflower to the pan (use a second pan if it's crowded). Roast 10 more minutes.",
+    "Push the vegetables aside and lay the salmon on the pan, skin side down. Pat it dry, season lightly with salt and pepper, and brush on about two-thirds of the glaze. Roast 10–12 minutes, until the salmon flakes easily and reaches 145°F in the thickest part.",
+    "Turn on the broiler for the last 1–2 minutes to make the glaze bubble and caramelize (watch it so it doesn't burn). Brush the salmon with the remaining glaze, squeeze the rest of the lemon over the vegetables, sprinkle with parsley and serve."
+   ],
+   "type": "Dinner",
+   "season": "Winter"
+  },
+  {
    "id": "garlic-butter-ribeye-roasted-potatoes-honey-balsamic-sprouts",
    "week": "2026-12-02",
    "name": "Garlic-butter ribeye with crispy roasted potatoes & honey-balsamic Brussels sprouts",
