@@ -1,6 +1,66 @@
 {
- "updated": 1796899136231,
+ "updated": 1796985380650,
  "deals": [
+  {
+   "id": "web-wootoycar-monster-truck-train-20261211",
+   "item": "WootoyCar 32-Piece Wooden Monster Truck Train Set",
+   "store": "Amazon",
+   "price": 16.99,
+   "was": 33.99,
+   "notes": "Use promo code 06MEX8P3 at checkout; ships free.",
+   "at": 1796950200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/wooden-train-set/",
+   "url": "https://www.amazon.com/dp/B0H1N42DWX"
+  },
+  {
+   "id": "web-back-heating-pad-wrap-20261210",
+   "item": "Wearable Back Relief Heating Pad Wrap (12x24\")",
+   "store": "Amazon",
+   "price": 16.99,
+   "was": 39.99,
+   "notes": "Enter promo code MRE4C7DX at checkout. Code runs through Dec 14.",
+   "at": 1796940600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/heating-pad-wrap/",
+   "url": "https://www.amazon.com/dp/B0H32Q3BZ4",
+   "expires": 1797321600000
+  },
+  {
+   "id": "web-heydude-austin-lift-mules-20261210",
+   "item": "HEYDUDE Women's Austin Lift Platform Mules",
+   "store": "Amazon",
+   "price": 35,
+   "was": 79.99,
+   "notes": "Price drop on select colors/sizes; ships free. Limited-time price.",
+   "at": 1796940300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-heydude/",
+   "url": "https://www.amazon.com/dp/B0CPB359PK"
+  },
+  {
+   "id": "web-ghirardelli-gift-tower-2pk-20261210",
+   "item": "Ghirardelli Chocolate Gift Tower 2-Pack",
+   "store": "Amazon",
+   "price": 37.78,
+   "was": 79.9,
+   "notes": "Two towers for the price; ships free. Estimated delivery Dec 20-28, so may miss Christmas.",
+   "at": 1796931600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ghirardelli-chocolates/",
+   "url": "https://www.amazon.com/dp/B0GHCJ2SN4"
+  },
+  {
+   "id": "web-horizon-zero-dawn-remastered-ps5-20261210",
+   "item": "Horizon Zero Dawn Remastered (PS5)",
+   "store": "Best Buy",
+   "price": 9.99,
+   "was": 50,
+   "notes": "80% off. Free shipping for My Best Buy members or free store pickup.",
+   "at": 1796911500000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20513859"
+  },
   {
    "id": "web-rubbermaid-easy-store-30pc-target-20261210",
    "item": "Rubbermaid 30pc Easy Store Food Storage Container Set (Moss Green)",
@@ -12,6 +72,17 @@
    "src": "Target.com clearance",
    "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
    "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
+  {
+   "id": "web-craftsman-16gal-shop-vac-20261210",
+   "item": "CRAFTSMAN 16-Gallon 6 HP Corded Shop Vacuum w/ Accessories (CMXECXA8101645)",
+   "store": "Lowe's",
+   "price": 59.98,
+   "was": 119,
+   "notes": "About half off; free shipping or store pickup where available.",
+   "at": 1796897040000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20512890"
   },
   {
    "id": "web-vizio-50-qled-walmart-20261210",
@@ -108,6 +179,17 @@
    "url": "https://www.amazon.com/dp/B0G2BYQ2BB"
   },
   {
+   "id": "web-tnf-jester-backpack-brown-20261209",
+   "item": "The North Face Jester 28L Laptop Backpack (Leather Brown/TNF Black)",
+   "store": "Amazon",
+   "price": 40.36,
+   "was": 90,
+   "notes": "Clip the on-page coupon (about $31.57 off) to get this price.",
+   "at": 1796850240000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20503848"
+  },
+  {
    "id": "web-joybright-lip-glossary-ulta-20261209",
    "item": "JoyBright Lip Glossary Gift Set",
    "store": "Ulta Beauty",
@@ -189,157 +271,6 @@
    "at": 1796826180000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20503191-under-armour-unisex-ua-velociti-pro-2-running-shoes-3-colors-58-38"
-  },
-  {
-   "id": "web-turtle-beach-rematch-mario-20261209",
-   "item": "Turtle Beach Rematch Wireless Controller for Switch / Switch 2 (Super Mario Star)",
-   "store": "Amazon",
-   "price": 29.99,
-   "was": 59.99,
-   "notes": "Half off; same price also at Best Buy, Target and Walmart.",
-   "at": 1796805780000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99"
-  },
-  {
-   "id": "web-carhartt-shirt-jac-dungarees-20261209",
-   "item": "Carhartt Men's Rain Defender Relaxed Fit Heavyweight Hooded Shirt Jac",
-   "store": "Dungarees",
-   "price": 59.99,
-   "was": 110,
-   "notes": "Various colors; Big & Tall about $65.",
-   "at": 1796793600000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20507217-carhartt-105022-rain-defender-relaxed-fit-heavyweight-hooded-shirt-jacket-various-colors-59-99"
-  },
-  {
-   "id": "web-sams-grinch-jumbo-plush-20261209",
-   "item": "Dr. Seuss The Grinch 40\" Jumbo Plush",
-   "store": "Sam's Club",
-   "price": 20.91,
-   "was": 35,
-   "notes": "Membership required; free shipping for Plus members on $50+, otherwise about $12 shipping.",
-   "at": 1796791620000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20500992-sams-club-40-dr-seuss-the-grinch-jumbo-plush-20-91"
-  },
-  {
-   "id": "web-barefoot-dreams-contrast-throw-20261209",
-   "item": "Barefoot Dreams CozyChic Contrast Tip Throw",
-   "store": "Barefoot Dreams",
-   "price": 59.97,
-   "was": 145,
-   "notes": "Holiday deal week pricing on barefootdreams.com, through Dec 12 or while supplies last.",
-   "at": 1796782800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/barefoot-dreams-sale/",
-   "url": "https://www.barefootdreams.com/products/cozychic-contrast-tip-blanket",
-   "expires": 1797138000000
-  },
-  {
-   "id": "web-barefoot-dreams-hooded-robe-20261209",
-   "item": "Barefoot Dreams CozyChic Ribbed Hooded Robe",
-   "store": "Barefoot Dreams",
-   "price": 59.97,
-   "was": 158,
-   "notes": "Holiday deal week pricing on barefootdreams.com, through Dec 12 or while supplies last.",
-   "at": 1796782800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/barefoot-dreams-sale/",
-   "url": "https://www.barefootdreams.com/products/cozychic-ribbed-hooded-robe",
-   "expires": 1797138000000
-  },
-  {
-   "id": "web-vanlgs-engraving-pen-20261209",
-   "item": "VANLGS Electric Engraving Pen Kit",
-   "store": "Amazon",
-   "price": 23.99,
-   "was": 49.99,
-   "notes": "Enter promo code KUMGKI2C at checkout to get the low price; code listed as good through Dec 24.",
-   "at": 1796778600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/engraving-pen/",
-   "url": "https://www.amazon.com/dp/B0GXZTP81N",
-   "expires": 1798174800000
-  },
-  {
-   "id": "web-vitaup-magnesium-120ct-20261208",
-   "item": "VitaUp Magnesium Glycinate 200mg Sleep Support 120-Count",
-   "store": "Amazon",
-   "price": 10.77,
-   "was": 26.91,
-   "notes": "Clip the 40% off on-page coupon and check out with Subscribe & Save (cancel anytime) for this price.",
-   "at": 1796769000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/vitaup-sleep-support/"
-  },
-  {
-   "id": "web-carote-water-bottles-2pk-20261208",
-   "item": "Carote Insulated Stainless Steel Water Bottles 2-Pack with Infusers",
-   "store": "Walmart",
-   "price": 11.99,
-   "was": 40,
-   "notes": "About $6 per bottle; free shipping with Walmart+ or $35+. Bottles hold roughly 16 oz.",
-   "at": 1796768040000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20498952-2-pack-carote-insulated-stainless-steel-water-bottle-w-one-click-lids-built-in-infusers-various-11-99-6-each-free-shipping-w-walmart-or-on-35"
-  },
-  {
-   "id": "web-yokimisu-heated-blanket-20261208",
-   "item": "Yokimisu Wearable Heated Blanket",
-   "store": "Amazon",
-   "price": 29.99,
-   "was": 69.99,
-   "notes": "Lowest price is on select colors/sizes; no code needed.",
-   "at": 1796756940000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/wearable-heated-blanket/",
-   "url": "https://www.amazon.com/dp/B0GDDRSRCG"
-  },
-  {
-   "id": "web-atfixm-headlamp-3pk-20261208",
-   "item": "ATFIXM Rechargeable Motion-Sensor LED Headlamp 3-Pack",
-   "store": "Amazon",
-   "price": 11.99,
-   "was": 23.98,
-   "notes": "Enter code P4YX17UV at checkout; commenters say it works on multiple sets.",
-   "at": 1796755500000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20499438-3-pack-atfixm-rechargeable-motion-sensor-led-head-lamp-11-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-neat-bumblebee-mic-woot-20261208",
-   "item": "Neat Bumblebee II USB Condenser Microphone",
-   "store": "Woot",
-   "price": 14.99,
-   "was": 100,
-   "notes": "New condition; free shipping for Prime members. Not PS5 compatible per buyers.",
-   "at": 1796754360000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20497383-15-prime-fs-woot-new-neat-bumblebee-ii-professional-cardioid-directional-usb-condenser-microphone"
-  },
-  {
-   "id": "web-forlivese-cluster-lights-20261208",
-   "item": "Forlivese 59 ft 1200-LED Warm White Cluster Christmas Lights with Remote",
-   "store": "Amazon",
-   "price": 14.99,
-   "was": 49.99,
-   "notes": "Use code A09HM5N2 at checkout (takes $15 off the $29.99 sale price).",
-   "at": 1796751240000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20499066-forlivese-1200-led-59-warm-white-christmas-cluster-string-lights-w-remote-timer-14-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-wild-fable-pullon-shorts-target-20261208",
-   "item": "Wild Fable Women's Low-Rise Pull-On Shorts",
-   "store": "Target",
-   "price": 6,
-   "was": 12,
-   "notes": "Half off on Target clearance; sizes and colors vary.",
-   "at": 1796726322595,
-   "src": "Target",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
   }
  ]
 }
