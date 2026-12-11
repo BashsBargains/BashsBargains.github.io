@@ -1,5 +1,5 @@
 {
- "updated": 1796901954266,
+ "updated": 1796988706627,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -73,57 +73,6 @@
    "notes": "$10 off when you buy 2 or more. Blankets, chairs, speakers, inflatables. Free shipping with Prime."
   },
   {
-   "id": "woot-warehouse-clean-out-20261204",
-   "title": "Woot Warehouse Clean Out Sale (up to 80% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Warehouse-Clean-Out-Sale-Up-to-80-off-free-shipping-w-Prime/22464852.html",
-   "start": "2026-12-04T09:09:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Warehouse-Clean-Out-Sale-Up-to-80-off-free-shipping-w-Prime/22464852.html",
-   "notes": "Dewalt tools, Shark vacuums, Philips Hue, drones and more. Free shipping with Prime."
-  },
-  {
-   "id": "woot-galaxy-s25-edge-20261204",
-   "title": "Samsung Galaxy S25 Edge (Unlocked)",
-   "price": 550,
-   "was": 1100,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Woot-Warehouse-Clean-Out-Sale-Up-to-80-off-free-shipping-w-Prime/22464852.html",
-   "start": "2026-12-04T09:09:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Warehouse-Clean-Out-Sale-Up-to-80-off-free-shipping-w-Prime/22464852.html",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-airpods-max-refurb-20261204",
-   "title": "Apple AirPods Max (1st Gen)",
-   "price": 329,
-   "was": 549,
-   "cond": "Refurbished",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Refurb-1-st-Gen-Apple-Air-Pods-Max-for-329-free-shipping-w-Prime/22464853.html",
-   "start": "2026-12-04T09:00:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Refurb-1-st-Gen-Apple-Air-Pods-Max-for-329-free-shipping-w-Prime/22464853.html",
-   "notes": "90-day Woot warranty. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-refurb-iphones-20261201",
    "title": "Refurbished Apple iPhones, Grade A (iPhone 14 from $255, iPhone 15 $410)",
    "price": 255,
@@ -156,40 +105,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Christmas-Decor-Lighting-Deals-at-Woot-Up-to-86-off-free-shipping-w-Prime/22455104.html",
    "notes": "String lights, inflatables, trees and wreaths from National Tree Company, Twinkly and Sunline. Free shipping with Prime."
-  },
-  {
-   "id": "woot-kitchen-sale-20261203",
-   "title": "Woot Kitchen Sale (up to 80% off)",
-   "price": 7,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
-   "start": "2026-12-03T05:37:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
-   "notes": "Gadgets like milk frothers and wine openers from $7; Ninja Woodfire Oven & Smoker $252. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-philips-baristina-20261203",
-   "title": "Philips Baristina Espresso Machine + Milk Frother Bundle",
-   "price": 195,
-   "was": 530,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
-   "start": "2026-12-03T05:37:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Kitchen-Sale-Up-to-80-off-free-shipping-w-Prime/22462099.html",
-   "notes": "Part of the Woot Kitchen Sale. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-solar-generator-sale-20261203",
@@ -260,40 +175,6 @@
    "notes": "Extra 30% off automatically when you buy 3+ items from the event. Home, sports, tools, grocery and tech. Free shipping with Prime."
   },
   {
-   "id": "woot-dock-adapter-20261203",
-   "title": "Woot Dock & Adapter Deals (up to 75% off + extra 25% off)",
-   "price": 14,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
-   "start": "2026-12-03T05:43:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
-   "notes": "Code WOOTDOCK25 for an extra 25% off. Sabrent USB-C to HDMI 2-pack $14, Steam Deck dock $40. Free shipping with Prime."
-  },
-  {
-   "id": "woot-belkin-11in1-dock-20261203",
-   "title": "Belkin Connect 11-in-1 Universal USB-C Pro Dock",
-   "price": 50,
-   "was": 120,
-   "cond": "",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
-   "start": "2026-12-03T05:43:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Dock-Adapter-Deals-Up-to-75-off-extra-25-off-free-shipping-w-Prime/22462102.html",
-   "notes": "Code WOOTDOCK25 may take an extra 25% off. Free shipping with Prime."
-  },
-  {
    "id": "woot-iphone13pro-refurb-20261203",
    "title": "Apple iPhone 13 Pro 128GB, unlocked (Grade A refurb, replaced parts)",
    "price": 300,
@@ -347,70 +228,6 @@
    "notes": "Sylvania LED BR30 floods from $5.99, refurbished Hunter ceiling fans from $47.99, Lutron Sunnata dimmers from $67.99. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-dyson-sv29-refurb-20261206",
-   "title": "Dyson SV29 Outsize Plus Extra Cordless Vacuum (Nickel)",
-   "price": 227.99,
-   "was": 549.99,
-   "cond": "Refurbished",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://electronics.woot.com/offers/dyson-sv29-outsize-extra-cordless-vacuum-21",
-   "start": "2026-12-06T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
-   "notes": "Free shipping with Prime, otherwise $6. Sells out when stock is gone."
-  },
-  {
-   "id": "woot-galaxy-watch-ultra-20261206",
-   "title": "Samsung Galaxy Watch Ultra (2024, GPS + Cellular)",
-   "price": 299.99,
-   "was": 649.99,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/new-samsung-galaxy-watch-ultra-smart-watch-gps-cellular-1",
-   "start": "2026-12-06T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-shark-rv2400ws-20261206",
-   "title": "Shark RV2400WS 2-in-1 Robot Vacuum & Mop (Black)",
-   "price": 269.99,
-   "was": 699.99,
-   "cond": "Refurbished",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/2-in-1-robot-vacuum-mop-1",
-   "start": "2026-12-06T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
-   "notes": "Factory reconditioned. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-sony-wf1000xm5-20261206",
-   "title": "Sony WF-1000XM5 Noise Canceling Earbuds",
-   "price": 149.99,
-   "was": 329,
-   "cond": "Refurbished",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/sony-wf-1000xm5-wireless-bluetooth-anc-earbuds-grade-a-refurbished-1",
-   "start": "2026-12-06T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-6-2026",
-   "notes": "Grade A refurbished. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-team-spirit-20261206",
    "title": "Woot Team Spirit Sale: NFL & college fan gear (up to 82% off)",
    "price": 21.99,
@@ -461,24 +278,6 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/skull-candy-electronics/",
    "notes": "$19.99 before code HOWDY ($15 off, new customers only). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-toypalooza-20261206",
-   "title": "Woot Toypalooza toy sale (extra 25% off)",
-   "price": 11.24,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Toys & Games",
-    "Holiday"
-   ],
-   "url": "https://home.woot.com/plus/toypalooza-6",
-   "start": "2026-12-06T13:55:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/woot-toys/",
-   "notes": "Code PLAY for extra 25% off; e.g. LEGO Minifigures puzzle 6-pack $11.24. Free shipping with Prime, otherwise $6. Code PLAY takes an extra 25% off select toys through Dec 10."
   },
   {
    "id": "woot-tools-overstock-20261204",
@@ -651,42 +450,6 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "Listed $99.99; as low as $79.99 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-best-of-woot-20261208",
-   "title": "Best of Woot Sale (up to 83% off)",
-   "price": 190,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Electronics",
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
-   "start": "2026-12-08T08:14:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
-   "notes": "Headphones, monitors, refurb Sonos, shoes, fragrances and watches. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-odyssey-g6-oled-20261208",
-   "title": "Samsung Odyssey G6 27\" OLED Gaming Monitor",
-   "price": 340,
-   "was": 800,
-   "cond": "",
-   "cats": [
-    "Computers",
-    "Video Games"
-   ],
-   "url": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
-   "start": "2026-12-08T08:14:00-05:00",
-   "end": "2026-12-10T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-of-Woot-Sale-Up-to-83-off-free-shipping-w-Prime/22477236.html",
-   "notes": "Part of the Best of Woot Sale. Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-furniture-fire-sale-20261208",
@@ -1161,6 +924,179 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-market-tool-sale-20261210",
+   "title": "Woot Market Tool Sale (up to 71% off + extra 15% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Woot-Market-Tool-Sale-Up-to-71-off-extra-15-off-free-shipping-w-Prime/22485697.html",
+   "start": "2026-12-10T06:58:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Market-Tool-Sale-Up-to-71-off-extra-15-off-free-shipping-w-Prime/22485697.html",
+   "notes": "Code TOOL10 takes an extra 15% off tools & garden items (one use per customer). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-stock-the-shelves-20261210",
+   "title": "Woot Stock the Shelves Grocery Clearance (up to 64% off)",
+   "price": 1.91,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Grocery"
+   ],
+   "url": "https://www.dealnews.com/Woot-Stock-the-Shelves-Clearance-Sale-Up-to-64-off-free-shipping-w-Prime/22485711.html",
+   "start": "2026-12-10T07:07:00-05:00",
+   "end": "2026-12-14T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Stock-the-Shelves-Clearance-Sale-Up-to-64-off-free-shipping-w-Prime/22485711.html",
+   "notes": "Snacks, sauces, cookies, tea & more; e.g. 20-count gourmet cookie variety pack $24.99 (was $70). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-liquidation-clearance-20261209",
+   "title": "Woot Liquidation Clearance Sale (up to 80% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22481408.html",
+   "start": "2026-12-09T07:22:00-05:00",
+   "end": "2026-12-21T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22481408.html",
+   "notes": "Clearance across many categories. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-workwear-dickies-carhartt-20261210",
+   "title": "Woot Workwear Sale: Dickies, Carhartt & more (up to 78% off)",
+   "price": 6.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Dickies-Carhartt-Workear-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22485710.html",
+   "start": "2026-12-10T07:04:00-05:00",
+   "end": "2026-12-24T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Dickies-Carhartt-Workear-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22485710.html",
+   "notes": "Dickies 874 work pants $13.99 (was $30); Amazon Essentials utility shirts $6.99. Some sizes sold out. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-home-storage-20261209",
+   "title": "Woot Home Storage Solutions Sale (up to 80% off)",
+   "price": 9,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Home-Storage-Solutions-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22481406.html",
+   "start": "2026-12-09T07:21:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Home-Storage-Solutions-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22481406.html",
+   "notes": "Bins, racks, hangers, organizers; Systembuild 2-door closet tower $170 (was $450). Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-ae-cargo-fleece-sweatpants-20261208",
+   "title": "Amazon Essentials Men's Cargo Fleece Sweatpants",
+   "price": 8.99,
+   "was": 25,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Amazon-Essentials-Mens-Cargo-Fleece-Sweatpants-for-9-free-shipping-w-Prime/22477212.html",
+   "start": "2026-12-08T08:00:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Amazon-Essentials-Mens-Cargo-Fleece-Sweatpants-for-9-free-shipping-w-Prime/22477212.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-nfl-blanket-bottle-pack-20261210",
+   "title": "NFL Fleece Blanket & Stainless Bottle Gift Pack (various teams)",
+   "price": 29.99,
+   "was": 79.99,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors",
+    "Holiday"
+   ],
+   "url": "https://sport.woot.com/offers/nfl-fleece-blanket-stainless-bottle-gift-pack-1",
+   "start": "2026-12-10T18:20:00-07:00",
+   "end": "2026-12-21T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/woot-sports-fan-gear/",
+   "notes": "Extra $10 off automatically when you buy 2+ qualifying fan-gear items. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-nfl-bluetooth-speaker-20261210",
+   "title": "NFL Team Bluetooth Speaker (various teams)",
+   "price": 21.99,
+   "was": 44.99,
+   "cond": "",
+   "cats": [
+    "Electronics",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/nfl-bluetooth-speaker-4",
+   "start": "2026-12-10T18:20:00-07:00",
+   "end": "2026-12-21T23:59:00-05:00",
+   "soldout": false,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/woot-sports-fan-gear/",
+   "notes": "Extra $10 off automatically when you buy 2+ qualifying fan-gear items. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-roomba-combo-i5-20261211",
+   "title": "iRobot Roomba Combo i5 Robot Vacuum & Mop",
+   "price": 100,
+   "was": 350,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/iRobot-Roomba-Combo-i5-Robot-Vacuum-Mop-for-100-free-shipping-w-Prime/22489268.html",
+   "start": "2026-12-11T06:03:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/iRobot-Roomba-Combo-i5-Robot-Vacuum-Mop-for-100-free-shipping-w-Prime/22489268.html",
+   "notes": "DealNews calls it the best price it has found. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-toybox-treasures-20261211",
+   "title": "Woot Toybox Treasures Clearance (up to 51% off + extra 70% off 7+)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Toys & Games",
+    "Holiday"
+   ],
+   "url": "https://www.dealnews.com/Woot-Toybox-Treasures-Clearance-Up-to-51-off-extra-70-off-7-free-shipping-w-Prime/22489252.html",
+   "start": "2026-12-11T05:49:00-05:00",
+   "end": "2026-12-22T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Toybox-Treasures-Clearance-Up-to-51-off-extra-70-off-7-free-shipping-w-Prime/22489252.html",
+   "notes": "Add 7+ toys for an extra 70% off; Squishmallows, figures, dolls, puzzles, games. While supplies last. Free shipping with Prime, otherwise $6."
   }
  ]
 }
