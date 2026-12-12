@@ -1,5 +1,5 @@
 {
- "updated": 1796988706627,
+ "updated": 1797074773840,
  "offers": [
   {
    "id": "woot-toy-haul-20261205",
@@ -36,23 +36,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Toy-Haul-Clearance-for-Up-to-80-off-extra-10-off-30-free-shipping-w-Prime/22466950.html",
    "notes": "Price after code TOYHAUL ($10 off $30). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-prestige-beauty-20261205",
-   "title": "Woot Prestige Beauty & Personal Care Sale (up to 74% off)",
-   "price": 4.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Beauty"
-   ],
-   "url": "https://www.dealnews.com/Woot-Prestige-Beauty-Personal-Care-Sale-Up-to-74-off-extra-20-to-30-off-free-shipping-w-Prime/22466903.html",
-   "start": "2026-12-05T05:00:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Prestige-Beauty-Personal-Care-Sale-Up-to-74-off-extra-20-to-30-off-free-shipping-w-Prime/22466903.html",
-   "notes": "Extra 20% off at checkout, 30% off 2+ items (max $40 off). Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-nfl-ncaa-holiday-20261203",
@@ -139,23 +122,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-December-Best-Sellers-Up-to-99-off-free-shipping-w-Prime/22458518.html",
    "notes": "Like-new Echo devices from $4, clothing from $8, scratch & dent Shark handheld vac $90. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-desktop-sale-20261202",
-   "title": "Woot Desktop Sale (refurb mini PCs from $110)",
-   "price": 110,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://www.dealnews.com/Woot-Desktop-Sale-for-Up-to-38-off-refurbs-from-110-free-shipping-w-Prime/22458696.html",
-   "start": "2026-12-02T06:29:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Desktop-Sale-for-Up-to-38-off-refurbs-from-110-free-shipping-w-Prime/22458696.html",
-   "notes": "Up to 38% off; refurbished Lenovo ThinkCentre minis from $110, MSI RTX 5060 gaming desktops from $1,221. Free shipping with Prime."
   },
   {
    "id": "woot-overstock-clearance-20261202",
@@ -401,57 +367,6 @@
    "notes": "Listed $174.99; extra 20% off applies automatically at checkout (new customers 30% off through Dec 9). Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-switch-oled-20261208",
-   "title": "Nintendo Switch OLED Console (White)",
-   "price": 295.2,
-   "was": 399.99,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://electronics.woot.com/offers/nintendo-115461-switch-oled-game-console-white-0",
-   "start": "2026-12-08T06:30:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Listed $369; source says as low as $295.20 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-foldable-wagon-20261208",
-   "title": "Yozoia 3-in-1 Foldable Wagon Cart, 120L",
-   "price": 23.99,
-   "was": 49.99,
-   "cond": "",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://electronics.woot.com/offers/yozoia-3-in-1-wagons-carts-foldable-0",
-   "start": "2026-12-08T06:30:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-reindeer-yard-3ct-20261208",
-   "title": "Lighted Christmas Reindeer Family Yard Decor, 3-Piece",
-   "price": 79.99,
-   "was": 159.99,
-   "cond": "",
-   "cats": [
-    "Holiday"
-   ],
-   "url": "https://electronics.woot.com/offers/yonica-bc3302926114668-christmas-reindeer-family-yard-0",
-   "start": "2026-12-08T06:30:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Listed $99.99; as low as $79.99 with Woot's extra checkout discount. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-furniture-fire-sale-20261208",
    "title": "Woot Furniture Fire Sale (up to 64% off)",
    "price": 50,
@@ -502,23 +417,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Scents-of-the-Season-Sale-Up-to-60-off-extra-50-off-10-items-free-shipping-w-Prime/22472654.html",
    "notes": "Wax melts from $2 (incl. Yankee Candle), 64-count soy wax melts $10 (was $23); extra 50% off when you buy 10+ items. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-ugg-hunter-boots-20261208",
-   "title": "Woot UGG, Hunter & More Boots Sale (up to 74% off + extra 20% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/UGG-Hunter-More-Boots-Sale-at-Woot-Up-to-74-off-extra-20-off-free-shipping-w-Prime/22477298.html",
-   "start": "2026-12-08T08:49:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/UGG-Hunter-More-Boots-Sale-at-Woot-Up-to-74-off-extra-20-off-free-shipping-w-Prime/22477298.html",
-   "notes": "UGG, Hunter, Sorel, Timberland, Muck and Bearpaw; extra 20% off applied at checkout. Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-wild-card-clearance-20261207",
@@ -605,23 +503,6 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "\"As low as\" price; 20% off (30% for new customers) in the Birkenstock event. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-bamboo-bread-slicer-20261209",
-   "title": "Bamboo Bread Slicing Guide with Knife",
-   "price": 17.59,
-   "was": 39.99,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://electronics.woot.com/offers/bamboo-bread-slicing-guide-with-knife-21",
-   "start": "2026-12-09T06:31:00-05:00",
-   "end": "2026-12-11T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-philips-hue-sale-20261209",
@@ -1097,6 +978,236 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Toybox-Treasures-Clearance-Up-to-51-off-extra-70-off-7-free-shipping-w-Prime/22489252.html",
    "notes": "Add 7+ toys for an extra 70% off; Squishmallows, figures, dolls, puzzles, games. While supplies last. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-scratch-dent-apple-20261212",
+   "title": "Woot Scratch & Dent Apple iPads & MacBooks (iPads from $69.99, MacBooks from $259.99)",
+   "price": 69.99,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Computers",
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Scratch-Dent-Apple-iPads-Mac-Books-Deals-at-Woot-for-From-70-Mac-Books-from-260-free-shipping-w-Prime/22492880.html",
+   "start": "2026-12-12T03:31:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Scratch-Dent-Apple-iPads-Mac-Books-Deals-at-Woot-for-From-70-Mac-Books-from-260-free-shipping-w-Prime/22492880.html",
+   "notes": "Cosmetic flaws, fully working; 90-day Woot warranty. E.g. 2020 13.3\" MacBook Air 128GB $280. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-beauty-grooming-20261211",
+   "title": "Woot Beauty & Grooming Sale (from $3.99)",
+   "price": 3.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Beauty-Grooming-Sale-at-Woot-for-Deal-from-3-99-free-shipping-w-Prime/22489329.html",
+   "start": "2026-12-11T06:56:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Beauty-Grooming-Sale-at-Woot-for-Deal-from-3-99-free-shipping-w-Prime/22489329.html",
+   "notes": "Olaplex No.5 2-pack $41.99, Bio Ionic curling irons $74.99, refurb Remington tools from $13.99. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-dg-devotion-edp-20261211",
+   "title": "Dolce & Gabbana Devotion Eau de Parfum for Men, 3.3 oz",
+   "price": 45,
+   "was": 153,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Holiday-Fragrance-Finds-at-Woot-Up-to-71-off-free-shipping-w-Prime/22489346.html",
+   "start": "2026-12-11T07:04:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Holiday-Fragrance-Finds-at-Woot-Up-to-71-off-free-shipping-w-Prime/22489346.html",
+   "notes": "Part of Woot Holiday Fragrance Finds (up to 71% off, from $22). Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-samsung-odyssey-oled-g6-20261211",
+   "title": "Samsung Odyssey QHD-OLED G6 27\" Gaming Monitor (2026 model)",
+   "price": 329.99,
+   "was": 799.99,
+   "cond": "New",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/new-samsung-27-odyssey-qhd-oled-g6-gaming-monitor-2026-model-4",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-samsung-hw-q800h-20261211",
+   "title": "Samsung Q-Series HW-Q800H Soundbar with Wireless Subwoofer",
+   "price": 497.99,
+   "was": 1097.99,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/samsung-hw-q800h-za-q-series-soundbar-w-wireless",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "International model. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-galaxy-buds-core-20261211",
+   "title": "Samsung Galaxy Buds Core ANC Earbuds",
+   "price": 36.99,
+   "was": 69.99,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/samsung-samsung-8806097349969-samsung-8806097349969z",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "International model. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-iphone-air-magsafe-battery-20261211",
+   "title": "Apple iPhone Air MagSafe Battery",
+   "price": 49.99,
+   "was": 99,
+   "cond": "New",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://home.woot.com/offers/apple-iphone-air-magsafe-battery-2",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-sony-wf1000xm5-refurb-20261211",
+   "title": "Sony WF-1000XM5 Noise Cancelling Earbuds",
+   "price": 149.99,
+   "was": 298,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/sony-wf-1000xm5-wireless-bluetooth-anc-earbuds-grade-a-refurbished-1",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Grade A refurbished. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-jbl-tune-buds2-refurb-20261211",
+   "title": "JBL Tune Buds 2 Noise Cancelling Earbuds",
+   "price": 49.99,
+   "was": 109.95,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/jbl-tune-buds-2-noise-cancelling-earbuds-grade-a-refurbished",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Grade A refurbished. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-sony-linkbuds-open-refurb-20261211",
+   "title": "Sony LinkBuds Open Wireless Earbuds",
+   "price": 99.99,
+   "was": 198,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://electronics.woot.com/offers/sony-linkbuds-open-truly-wireless-earbud-grade-a-refurbished",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Grade A refurbished. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-shark-av2501s-robot-20261211",
+   "title": "Shark AV2501S HEPA Self-Emptying Robot Vacuum",
+   "price": 265.99,
+   "was": 549.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/shark-hepa-self-emptying-robot-vacuum-11",
+   "start": "2026-12-11T12:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-11-2026",
+   "notes": "Reconditioned. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-hp-elitebook6-refurb-20261209",
+   "title": "HP EliteBook 6 G1q 14\" Laptop (Snapdragon X Plus, 32GB RAM, 512GB SSD)",
+   "price": 650,
+   "was": 1450,
+   "cond": "Refurbished",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://slickdeals.net/f/20507901-hp-elitebook-6-g1q-14-wuxga-snapdragon-x-plus-32gb-ram-512gb-ssd-qualcomm-adreno-x1-45-windows-11-pro-650",
+   "start": "2026-12-09T22:55:00-05:00",
+   "soldout": false,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20507901-hp-elitebook-6-g1q-14-wuxga-snapdragon-x-plus-32gb-ram-512gb-ssd-qualcomm-adreno-x1-45-windows-11-pro-650",
+   "notes": "Refurbished \"Excellent\" condition; warranty not stated."
+  },
+  {
+   "id": "woot-ember-mug2-20261212",
+   "title": "Ember Mug 2 Temperature Control Smart Mug, 10 oz",
+   "price": 68.99,
+   "was": 129.95,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/ember-temperature-control-smart-mug-2-10-oz-1",
+   "start": "2026-12-12T06:30:00-05:00",
+   "end": "2026-12-17T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-squatz-pullup-station-20261212",
+   "title": "Squatz Pull-Up & Dip Station",
+   "price": 129.99,
+   "was": 229.9,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/squatz-pull-up-dip-station-5",
+   "start": "2026-12-12T06:30:00-05:00",
+   "end": "2026-12-16T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime (otherwise $6)."
   }
  ]
 }
