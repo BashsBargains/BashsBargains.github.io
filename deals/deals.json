@@ -1,6 +1,163 @@
 {
- "updated": 1797071884209,
+ "updated": 1797158231491,
  "deals": [
+  {
+   "id": "web-yiderbo-277pc-first-aid-kit-20261212",
+   "item": "YIDERBO 277-Piece First-Aid Kit",
+   "store": "Amazon",
+   "price": 8.99,
+   "was": 19.99,
+   "notes": "Use promo code D7AJRH3Y at checkout to drop it from $17.99. Compact kit for car or home.",
+   "at": 1797131700000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/first-aid-kit/",
+   "url": "https://www.amazon.com/dp/B0B8Z3VD43"
+  },
+  {
+   "id": "web-sourdough-proofing-basket-set-20261212",
+   "item": "Sourdough Bread Proofing Basket Starter Set",
+   "store": "Amazon",
+   "price": 17.49,
+   "was": 38.99,
+   "notes": "Apply promo code P7T2PU74 at checkout (half off the $34.99 list). Good gift for home bakers.",
+   "at": 1797128100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sourdough-proofing-basket/",
+   "url": "https://www.amazon.com/dp/B0GXRMYYSH"
+  },
+  {
+   "id": "web-ninja-dz090-dualzone-air-fryer-20261212",
+   "item": "Ninja Foodi 6qt 5-in-1 DualZone 2-Basket Air Fryer (DZ090GY)",
+   "store": "Target",
+   "price": 94.99,
+   "was": 179.99,
+   "notes": "47% off; Target Circle members can also clip a $5 off $30 select home items offer.",
+   "at": 1797127260000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20521923-ninja-6-qt-foodi-5-in-1-dz090gy-stainless-steel-2-basket-air-fryer-dualzone-technology-cyberspace-94-99",
+   "url": "https://www.target.com/p/-/A-94646347"
+  },
+  {
+   "id": "web-olly-body-wash-revive-20261212",
+   "item": "OLLY Body Wash 17oz (Revive)",
+   "store": "Amazon",
+   "price": 3.29,
+   "was": 9.99,
+   "notes": "Clip the 35% off digital coupon and check out with Subscribe & Save; $2.99 with 15% S&S. Coupon may vary by account.",
+   "at": 1797120000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/olly-body-wash/",
+   "url": "https://www.amazon.com/dp/B0F79PQHYY"
+  },
+  {
+   "id": "web-womens-merry-christmas-sweatshirt-20261212",
+   "item": "Women's Merry Christmas Sweatshirt",
+   "store": "Amazon",
+   "price": 13.49,
+   "was": 26.99,
+   "notes": "Enter promo code BE2CPOYT at checkout; starting price varies by color and size.",
+   "at": 1797114600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/merry-christmas-sweatshirt/",
+   "url": "https://www.amazon.com/dp/B0FJDX7LFR"
+  },
+  {
+   "id": "web-otdair-butterfly-solar-lantern-20261212",
+   "item": "OTDAIR Butterfly Solar Lantern",
+   "store": "Amazon",
+   "price": 9.99,
+   "was": 26.99,
+   "notes": "Prime price plus promo code E9STDRM3; non-Prime pays $13.49 with the code.",
+   "at": 1797108300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/solar-outdoor-lantern/",
+   "url": "https://www.amazon.com/dp/B0HBWXMXG8"
+  },
+  {
+   "id": "web-qsteheml-glow-dark-blanket-20261212",
+   "item": "QSTEHEML 50x60\" Glow-in-the-Dark Blanket",
+   "store": "Amazon",
+   "price": 7.99,
+   "was": 24.99,
+   "notes": "Use promo code KEF6W3MC or Z2C9CQF0 at checkout; 8 designs.",
+   "at": 1797107400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/glow-in-the-dark-blanket/",
+   "url": "https://www.amazon.com/dp/B0H6F5N7FN"
+  },
+  {
+   "id": "web-renvix-queen-mattress-protector-20261212",
+   "item": "Renvix Queen Waterproof Deep Pocket Mattress Protector",
+   "store": "Amazon",
+   "price": 17.99,
+   "was": 35.99,
+   "notes": "Promo code N0N4UVNB works on all sizes (code good through 12/20).",
+   "at": 1797096600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/waterproof-mattress-protector/",
+   "url": "https://www.amazon.com/dp/B0CJB4XKQQ",
+   "expires": 1797840000000
+  },
+  {
+   "id": "web-ravensburger-lorcana-sapphire-puzzle-20261212",
+   "item": "Ravensburger Disney Lorcana Glimmers of the Realm: Sapphire 1000pc Puzzle",
+   "store": "Amazon",
+   "price": 8.66,
+   "was": 29.99,
+   "notes": "About 71% off list; no code needed.",
+   "at": 1797096000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20520543-ravensburger-disney-lorcana-glimmers-of-the-realm-sapphire-1000-piece-jigsaw-puzzle-8-66",
+   "url": "https://www.amazon.com/dp/B0F1XGTX4Q"
+  },
+  {
+   "id": "web-brightoqy-kids-borescope-camera-20261212",
+   "item": "Brightoqy Kids Borescope / Digital Microscope Camera",
+   "store": "Amazon",
+   "price": 9.99,
+   "was": 25.99,
+   "notes": "Promo code UEGOOXOX at checkout, ends 12/14. Fun stocking-stuffer gadget.",
+   "at": 1797093540000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kids-microscope-set/",
+   "url": "https://www.amazon.com/dp/B0HHN5YQVW",
+   "expires": 1797321600000
+  },
+  {
+   "id": "web-back-relief-heating-pad-20261212",
+   "item": "Back Relief Heating Pad Wrap (12x24\")",
+   "store": "Amazon",
+   "price": 17.99,
+   "was": 39.99,
+   "notes": "Promo code MRE4C7DX at checkout; it briefly stopped working but readers say it's working again.",
+   "at": 1797088800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/heating-pad-wrap/",
+   "url": "https://www.amazon.com/dp/B0H32Q3BZ4"
+  },
+  {
+   "id": "web-mccormick-ranch-finishing-salt-20261212",
+   "item": "McCormick Ranch Finishing Salt",
+   "store": "Amazon",
+   "price": 1.91,
+   "was": 6.49,
+   "notes": "Clip the 35% off coupon and use Subscribe & Save (5% S&S shown; lower with 15%). Other flavors similar.",
+   "at": 1797086280000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/mccormick-finishing-salt/",
+   "url": "https://www.amazon.com/dp/B0GHGV7P5X"
+  },
+  {
+   "id": "web-stanley-10oz-wine-tumbler-lowes-20261212",
+   "item": "Stanley 10oz Insulated Stainless Wine Tumbler",
+   "store": "Lowe's",
+   "price": 9.99,
+   "was": 22,
+   "notes": "3 colors; free store pickup or free shipping on $35+.",
+   "at": 1797082380000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20523723-10-oz-stanley-stainless-steel-insulated-wine-tumbler-3-colors-9-99-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
   {
    "id": "web-wild-fable-lowrise-shorts-20261212",
    "item": "Women's Low-Rise Pull-On Shorts - Wild Fable",
@@ -12,6 +169,18 @@
    "src": "Target clearance",
    "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
    "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
+  },
+  {
+   "id": "web-insignia-70in-f50-fire-tv-20261212",
+   "item": "Insignia 70\" Class F50 Series 4K UHD Smart Fire TV (2025)",
+   "store": "Amazon",
+   "price": 299.99,
+   "was": 499.99,
+   "notes": "40% off list with free shipping; no code needed.",
+   "at": 1797065460000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20522943-299-99-70-insignia-class-f50-series-led-4k-uhd-smart-fire-tv-2025-model-at-amazon",
+   "url": "https://www.amazon.com/dp/B0F1C232S8"
   },
   {
    "id": "web-thermomaven-meat-thermometer-20261212",
@@ -35,19 +204,6 @@
    "at": 1797045000000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/hollister-jeans/"
-  },
-  {
-   "id": "web-plthymt-glass-spice-jars-24pk-20261212",
-   "item": "PLTHYMT Glass Spice Jars 24-Pack with Labels",
-   "store": "Amazon",
-   "price": 15.99,
-   "was": 64.99,
-   "notes": "Use code HPP2FOPO at checkout; code is good through Dec 12.",
-   "at": 1797039600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/glass-spice-jars/",
-   "url": "https://www.amazon.com/dp/B0HDPY6PGD",
-   "expires": 1797148800000
   },
   {
    "id": "web-airpods-4-walmart-20261212",
@@ -117,89 +273,6 @@
    "at": 1796991000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20520330-plano-stowaway-3700-deep-tackle-box-6-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-gund-gudetama-ice-cream-plush-20261211",
-   "item": "GUND Sanrio Gudetama Ice Cream Cup 9\" Plush",
-   "store": "Amazon",
-   "price": 2.12,
-   "was": 5.1,
-   "notes": "Add-on-friendly stocking stuffer; free shipping with Prime or $35+.",
-   "at": 1796975100000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20519553-gund-sanrio-gudetama-ice-cream-cup-9-stuffed-plush-2-12-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-wootoycar-monster-truck-train-20261211",
-   "item": "WootoyCar 32-Piece Wooden Monster Truck Train Set",
-   "store": "Amazon",
-   "price": 16.99,
-   "was": 33.99,
-   "notes": "Use promo code 06MEX8P3 at checkout; ships free.",
-   "at": 1796950200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/wooden-train-set/",
-   "url": "https://www.amazon.com/dp/B0H1N42DWX"
-  },
-  {
-   "id": "web-back-heating-pad-wrap-20261210",
-   "item": "Wearable Back Relief Heating Pad Wrap (12x24\")",
-   "store": "Amazon",
-   "price": 16.99,
-   "was": 39.99,
-   "notes": "Enter promo code MRE4C7DX at checkout. Code runs through Dec 14.",
-   "at": 1796940600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/heating-pad-wrap/",
-   "url": "https://www.amazon.com/dp/B0H32Q3BZ4",
-   "expires": 1797321600000
-  },
-  {
-   "id": "web-heydude-austin-lift-mules-20261210",
-   "item": "HEYDUDE Women's Austin Lift Platform Mules",
-   "store": "Amazon",
-   "price": 35,
-   "was": 79.99,
-   "notes": "Price drop on select colors/sizes; ships free. Limited-time price.",
-   "at": 1796940300000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-heydude/",
-   "url": "https://www.amazon.com/dp/B0CPB359PK"
-  },
-  {
-   "id": "web-ghirardelli-gift-tower-2pk-20261210",
-   "item": "Ghirardelli Chocolate Gift Tower 2-Pack",
-   "store": "Amazon",
-   "price": 37.78,
-   "was": 79.9,
-   "notes": "Two towers for the price; ships free. Estimated delivery Dec 20-28, so may miss Christmas.",
-   "at": 1796931600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/ghirardelli-chocolates/",
-   "url": "https://www.amazon.com/dp/B0GHCJ2SN4"
-  },
-  {
-   "id": "web-horizon-zero-dawn-remastered-ps5-20261210",
-   "item": "Horizon Zero Dawn Remastered (PS5)",
-   "store": "Best Buy",
-   "price": 9.99,
-   "was": 50,
-   "notes": "80% off. Free shipping for My Best Buy members or free store pickup.",
-   "at": 1796911500000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20513859"
-  },
-  {
-   "id": "web-rubbermaid-easy-store-30pc-target-20261210",
-   "item": "Rubbermaid 30pc Easy Store Food Storage Container Set (Moss Green)",
-   "store": "Target",
-   "price": 9.99,
-   "was": 19,
-   "notes": "Online clearance on Target.com; color-specific price.",
-   "at": 1796899136231,
-   "src": "Target.com clearance",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
   }
  ]
 }
