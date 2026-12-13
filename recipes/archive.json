@@ -2,6 +2,518 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-garlic-ginger-chicken-broccoli-bowls-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlic-ginger ground chicken & broccoli rice bowls",
+   "serves": 4,
+   "total": 9,
+   "cal": 700,
+   "protein": 54,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Wholesome Pantry 92% lean ground chicken",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "1 small knob fresh ginger"
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "brown sugar",
+    "rice vinegar",
+    "sesame oil",
+    "garlic",
+    "cornstarch",
+    "red pepper flakes",
+    "vegetable oil",
+    "white rice"
+   ],
+   "steps": [
+    "Start 1\u00bd cups rice. Whisk the sauce: \u00bc cup soy sauce, 2 Tbsp brown sugar, 1 Tbsp rice vinegar, 2 tsp sesame oil, 1 tsp cornstarch, \u00bd tsp red pepper flakes and \u00bc cup water.",
+    "Cut 1\u00bd lb broccoli crowns into small florets. Heat 1 Tbsp oil in a large skillet over medium-high, add the broccoli and 3 Tbsp water, cover and steam-fry 4 minutes until bright green and crisp-tender; move to a plate.",
+    "Add 2 lb ground chicken to the hot skillet and cook 7\u20138 minutes, breaking it up, until browned with crispy edges and 165\u00b0F. Stir in 4 minced garlic cloves and 1 Tbsp grated ginger for 1 minute.",
+    "Pour in the sauce and simmer 1\u20132 minutes until glossy, then fold the broccoli back in. Spoon over rice and top with sliced green onions."
+   ]
+  },
+  {
+   "id": "meal-smoky-chicken-thigh-tacos-avocado-crema-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky chicken thigh tacos with avocado crema & quick-pickled onions",
+   "serves": 4,
+   "total": 14,
+   "cal": 790,
+   "protein": 55,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Wholesome Pantry boneless skinless chicken thighs",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Hass avocados",
+     "store": "ShopRite",
+     "price": 0.75
+    },
+    {
+     "item": "Good & Gather sour cream, 16 oz",
+     "store": "Target",
+     "price": 1.99
+    },
+    {
+     "item": "8 flour tortillas (8-inch)"
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "1 small bunch cilantro"
+    }
+   ],
+   "pantry": [
+    "chili powder",
+    "ground cumin",
+    "smoked paprika",
+    "garlic powder",
+    "salt",
+    "vegetable oil",
+    "red onion or yellow onion",
+    "white vinegar",
+    "sugar"
+   ],
+   "steps": [
+    "Quick-pickle: thinly slice \u00bd onion and cover with \u2153 cup white vinegar, \u2153 cup hot water, 1 tsp sugar and \u00bd tsp salt; let sit while you cook.",
+    "Toss 2 lb chicken thighs with 2 Tbsp oil, juice of 1 lime, 2 tsp chili powder, 1 tsp cumin, 1 tsp smoked paprika, 1 tsp garlic powder and 1 tsp salt. Let sit 15 minutes (or up to overnight).",
+    "Cook the thighs in a hot cast-iron skillet or grill pan over medium-high, 5\u20136 minutes per side, until charred and 165\u00b0F. Rest 5 minutes, then slice thin.",
+    "Mash 1 avocado with \u00bd cup sour cream, juice of \u00bd lime and a pinch of salt for the crema. Warm the tortillas and fill with chicken, crema, sliced second avocado, pickled onions and cilantro."
+   ]
+  },
+  {
+   "id": "meal-sunday-pot-roast-carrots-potatoes-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlic-thyme Sunday pot roast with carrots, potatoes & pan gravy",
+   "serves": 6,
+   "total": 21,
+   "cal": 700,
+   "protein": 47,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Boneless chuck roast",
+     "store": "ShopRite",
+     "price": 6.99,
+     "unit": "/lb"
+    }
+   ],
+   "pantry": [
+    "salt",
+    "black pepper",
+    "vegetable oil",
+    "garlic",
+    "tomato paste",
+    "beef broth or bouillon",
+    "Worcestershire sauce",
+    "balsamic vinegar",
+    "dried thyme",
+    "bay leaves",
+    "cornstarch"
+   ],
+   "steps": [
+    "Heat oven to 325\u00b0F. Pat a 3 lb chuck roast dry and season all over with 2 tsp salt and 1 tsp pepper. Sear in 2 Tbsp oil in a Dutch oven over medium-high, 4\u20135 minutes per side, until deeply browned; remove.",
+    "Add 1 sliced onion (from the free bag) and cook 4 minutes, then stir in 4 minced garlic cloves and 2 Tbsp tomato paste for 1 minute. Add 2 cups beef broth, 2 Tbsp Worcestershire, 1 Tbsp balsamic vinegar, 1 tsp thyme and 2 bay leaves, scraping up the browned bits.",
+    "Return the roast, cover and braise 2 hours. Add 2 lb halved yellow potatoes and 1 lb baby carrots around the meat (the free veggies), cover and cook 1 hour more until the beef is fork-tender.",
+    "Move the meat and vegetables to a platter. Simmer the liquid on the stove and stir in 2 Tbsp cornstarch mixed with 2 Tbsp cold water; cook 1\u20132 minutes until thick. Shred the beef and spoon the gravy over everything."
+   ]
+  },
+  {
+   "id": "meal-honey-mustard-salmon-sweet-potatoes-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Honey-mustard glazed salmon with smoky roasted sweet potatoes",
+   "serves": 4,
+   "total": 13,
+   "cal": 650,
+   "protein": 37,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Fresh premium Atlantic salmon fillet",
+     "store": "ShopRite",
+     "price": 7.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Bowl & Basket sweet potatoes, 3 lb bag",
+     "store": "ShopRite",
+     "price": 1.5
+    },
+    {
+     "item": "1 lemon"
+    }
+   ],
+   "pantry": [
+    "Dijon mustard",
+    "honey",
+    "soy sauce",
+    "garlic",
+    "smoked paprika",
+    "ground cumin",
+    "olive oil",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Cube 2 lb sweet potatoes and toss on a sheet pan with 2 Tbsp olive oil, 1 tsp smoked paprika, \u00bd tsp cumin, 1 tsp salt and \u00bd tsp pepper. Roast 20 minutes.",
+    "Whisk the glaze: 2 Tbsp Dijon, 2 Tbsp honey, 1 Tbsp soy sauce, 2 minced garlic cloves and 1 tsp lemon zest.",
+    "Push the potatoes aside and lay 1\u00bd lb salmon (cut into 4 pieces) skin-side down on the pan. Brush with most of the glaze.",
+    "Roast 12\u201315 minutes until the salmon flakes and reaches 145\u00b0F. Brush with the remaining glaze and finish with a squeeze of lemon."
+   ]
+  },
+  {
+   "id": "meal-ham-potato-cheddar-hash-eggs-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky ham, potato & cheddar skillet hash with baked eggs",
+   "serves": 4,
+   "total": 10,
+   "cal": 680,
+   "protein": 47,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Cook's spiral-sliced ham or whole picnic roast",
+     "store": "ShopRite",
+     "price": 0.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Russet potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "England's Best large eggs, dozen",
+     "store": "ShopRite",
+     "price": 3.49
+    },
+    {
+     "item": "Tillamook cheese, 8 oz",
+     "store": "Target",
+     "price": 3.5
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "butter",
+    "vegetable oil",
+    "onion",
+    "garlic powder",
+    "smoked paprika",
+    "dried thyme",
+    "salt",
+    "black pepper",
+    "hot sauce"
+   ],
+   "steps": [
+    "Dice 2 lb russet potatoes into \u00bd-inch cubes and microwave in a covered bowl with 2 Tbsp water for 5 minutes to par-cook; drain.",
+    "Heat 2 Tbsp oil and 1 Tbsp butter in a large skillet over medium-high. Add the potatoes in one layer and cook 8\u201310 minutes, turning only every few minutes, until crisp. Add 1 diced onion and 1 lb diced cooked ham; cook 5 minutes more.",
+    "Season with 1 tsp smoked paprika, \u00bd tsp garlic powder, \u00bd tsp thyme, salt, pepper and a few dashes of hot sauce. Sprinkle with 1 cup shredded cheddar.",
+    "Make 8 wells, crack an egg into each, cover and cook on medium-low 5\u20137 minutes until the whites are set (or bake at 400\u00b0F for 8\u201310 minutes). Top with green onions and more hot sauce."
+   ]
+  },
+  {
+   "id": "meal-sweet-potato-black-bean-chili-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky sweet potato & black bean chili with avocado and sour cream (meatless)",
+   "serves": 6,
+   "total": 10,
+   "cal": 530,
+   "protein": 18,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket sweet potatoes, 3 lb bag",
+     "store": "ShopRite",
+     "price": 1.5
+    },
+    {
+     "item": "Hass avocados",
+     "store": "ShopRite",
+     "price": 0.75
+    },
+    {
+     "item": "Good & Gather sour cream, 16 oz",
+     "store": "Target",
+     "price": 1.99
+    },
+    {
+     "item": "3 cans black beans"
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "1 small bunch cilantro"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "onion",
+    "garlic",
+    "chili powder",
+    "ground cumin",
+    "smoked paprika",
+    "dried oregano",
+    "ground cinnamon",
+    "canned crushed tomatoes (28 oz)",
+    "vegetable broth or bouillon",
+    "brown sugar",
+    "salt"
+   ],
+   "steps": [
+    "Heat 2 Tbsp olive oil in a large pot over medium. Cook 1 diced onion 5 minutes, then add 4 minced garlic cloves, 2 Tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika, 1 tsp oregano and \u00bc tsp cinnamon; stir 1 minute until fragrant.",
+    "Add 1\u00bd lb peeled, \u00bd-inch-cubed sweet potatoes, 3 cans drained black beans, a 28 oz can crushed tomatoes, 2 cups broth, 1 Tbsp brown sugar and 1 tsp salt.",
+    "Bring to a boil, then simmer partly covered 25\u201330 minutes until the sweet potatoes are tender and the chili is thick. Mash a few spoonfuls of beans against the pot to thicken it more.",
+    "Stir in the juice of 1 lime and taste for salt. Serve topped with diced avocado, a spoonful of sour cream and cilantro."
+   ]
+  },
+  {
+   "id": "meal-lemon-caper-chicken-piccata-pappardelle-dec13",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Lemony chicken piccata over buttery pappardelle with roasted broccoli",
+   "serves": 4,
+   "total": 11,
+   "cal": 730,
+   "protein": 56,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Tyson fresh chicken breasts",
+     "store": "Aldi",
+     "price": 1.69,
+     "unit": "/lb"
+    },
+    {
+     "item": "Specially Selected pappardelle or tagliatelle nests, 17.6 oz",
+     "store": "Aldi",
+     "price": 2.99
+    },
+    {
+     "item": "Shredded Parmesan, 5 oz",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "1 small jar capers"
+    }
+   ],
+   "pantry": [
+    "all-purpose flour",
+    "garlic powder",
+    "salt",
+    "black pepper",
+    "olive oil",
+    "butter",
+    "garlic",
+    "chicken broth or bouillon",
+    "red pepper flakes"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Toss 1 lb broccoli florets with 1 Tbsp olive oil, salt and a pinch of red pepper flakes; roast 15\u201318 minutes. Cook half a package of pappardelle (about 9 oz) and reserve \u00bd cup pasta water.",
+    "Slice 1\u00bd lb chicken breasts in half horizontally. Dredge in \u2153 cup flour mixed with 1 tsp garlic powder, 1 tsp salt and \u00bd tsp pepper.",
+    "Heat 2 Tbsp olive oil and 1 Tbsp butter in a large skillet over medium-high. Cook the chicken 3\u20134 minutes per side until golden and 165\u00b0F; set aside.",
+    "Add 3 minced garlic cloves for 30 seconds, then 1 cup broth, juice of 1 lemon and 2 Tbsp capers; simmer 3 minutes. Swirl in 3 Tbsp butter. Toss the pasta with half the sauce, \u00bd cup Parmesan and a splash of pasta water; top with the chicken, remaining sauce and broccoli."
+   ]
+  },
+  {
+   "id": "meal-cajun-chicken-thigh-sweet-potato-sheet-pan-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cajun chicken thigh sheet-pan supper with sweet potatoes, green beans & hot honey butter",
+   "serves": 4,
+   "total": 9,
+   "cal": 610,
+   "protein": 50,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Butcher's Specialty boneless skinless chicken thighs",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Sweet potatoes",
+     "store": "Lidl",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "French green beans, 1 lb",
+     "store": "Lidl",
+     "price": 2.69
+    }
+   ],
+   "pantry": [
+    "smoked paprika",
+    "garlic powder",
+    "onion powder",
+    "dried oregano",
+    "dried thyme",
+    "cayenne or red pepper flakes",
+    "brown sugar",
+    "salt",
+    "vegetable oil",
+    "butter",
+    "honey",
+    "hot sauce"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Mix the Cajun rub: 2 tsp smoked paprika, 1 tsp each garlic powder, onion powder, oregano and brown sugar, \u00bd tsp thyme, \u00bd tsp cayenne and 1\u00bd tsp salt.",
+    "Toss 1\u00bd lb cubed sweet potatoes with 1 Tbsp oil and a third of the rub; roast 10 minutes. Rub 2 lb chicken thighs with 1 Tbsp oil and the rest of the rub.",
+    "Add the chicken to the pan and roast 15 minutes. Toss 1 lb trimmed green beans with 1 Tbsp oil and a pinch of salt, add to the pan and roast 10 minutes more, until the chicken is 165\u00b0F.",
+    "Melt 2 Tbsp butter with 1 Tbsp honey and 1 tsp hot sauce; drizzle over the chicken and sweet potatoes before serving."
+   ]
+  },
+  {
+   "id": "meal-brown-sugar-mustard-glazed-ham-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Brown sugar\u2013Dijon glazed ham with garlicky green beans & warm rolls",
+   "serves": 6,
+   "total": 11,
+   "cal": 440,
+   "protein": 34,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Dulano bone-in ham portion",
+     "store": "Lidl",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "French green beans, 1 lb",
+     "store": "Lidl",
+     "price": 2.69
+    },
+    {
+     "item": "Fresh dinner rolls",
+     "store": "Lidl",
+     "price": 0.5
+    },
+    {
+     "item": "Milbona butter, 1 lb (4 sticks)",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "1 lemon"
+    }
+   ],
+   "pantry": [
+    "brown sugar",
+    "Dijon mustard",
+    "apple cider vinegar",
+    "ground cinnamon",
+    "garlic powder",
+    "garlic",
+    "black pepper",
+    "salt"
+   ],
+   "steps": [
+    "Heat oven to 325\u00b0F. Set a 4 lb fully cooked bone-in ham portion cut-side down in a baking dish with \u00bd cup water, score the top in a diamond pattern, cover with foil and bake about 1 hour.",
+    "Whisk the glaze: \u00bd cup brown sugar, 2 Tbsp Dijon, 1 Tbsp cider vinegar, \u00bc tsp cinnamon, \u00bd tsp garlic powder and \u00bc tsp pepper.",
+    "Uncover, brush with half the glaze, raise oven to 400\u00b0F and bake 15\u201320 minutes, brushing again halfway, until sticky and the center reaches 140\u00b0F (it's precooked, so you're just heating it). Rest 10 minutes and slice.",
+    "Meanwhile, saut\u00e9 1 lb green beans in 2 Tbsp butter over medium-high for 5\u20136 minutes, add 3 minced garlic cloves for 1 minute, then finish with salt and a squeeze of lemon. Warm 6 rolls in the oven for the last 5 minutes and serve with butter."
+   ]
+  },
+  {
+   "id": "meal-honey-hot-garlic-baked-wings-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Crispy baked honey-hot garlic wings with herb sour cream dip & hash brown patties",
+   "serves": 4,
+   "total": 12,
+   "cal": 760,
+   "protein": 37,
+   "week": "2026-12-13",
+   "ingredients": [
+    {
+     "item": "Butcher's Specialty chicken wings, family pack",
+     "store": "Lidl",
+     "price": 1.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Milbona butter, 1 lb (4 sticks)",
+     "store": "Lidl",
+     "price": 1.99
+    },
+    {
+     "item": "Milbona sour cream, 16 oz",
+     "store": "Lidl",
+     "price": 1.0
+    },
+    {
+     "item": "Hash brown patties, 45.1 oz",
+     "store": "Lidl",
+     "price": 3.49
+    },
+    {
+     "item": "1 bunch celery"
+    }
+   ],
+   "pantry": [
+    "baking powder",
+    "salt",
+    "garlic powder",
+    "smoked paprika",
+    "hot sauce",
+    "honey",
+    "garlic",
+    "dried dill or parsley",
+    "lemon juice",
+    "black pepper"
+   ],
+   "steps": [
+    "Heat oven to 425\u00b0F. Pat 2\u00bd lb chicken wings very dry and toss with 1 Tbsp baking powder (not soda), 1 tsp salt, 1 tsp garlic powder and 1 tsp smoked paprika. Arrange on a rack set over a foil-lined sheet pan.",
+    "Bake 45\u201350 minutes, flipping halfway, until crisp and at least 165\u00b0F (they're even better around 175\u00b0F). Bake 4 hash brown patties on another pan for the last 20 minutes.",
+    "Meanwhile, melt 4 Tbsp butter with 3 minced garlic cloves for 1 minute, then whisk in \u2153 cup hot sauce and 2 Tbsp honey.",
+    "Stir \u00bd cup sour cream with \u00bd tsp garlic powder, 1 tsp dill, 1 tsp lemon juice, salt and pepper for the dip. Toss the hot wings in the sauce and serve with the dip, celery sticks and hash browns."
+   ]
+  },
+  {
    "id": "meal-sesame-ginger-thigh-stir-fry-dec9",
    "kind": "meal",
    "type": "Dinner",
