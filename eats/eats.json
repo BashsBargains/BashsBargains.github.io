@@ -1,5 +1,5 @@
 {
- "updated": 1796900415835,
+ "updated": 1797246179191,
  "deals": [
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
@@ -19,28 +19,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-10"
-  },
-  {
-   "id": "dunkin-free-donut-fridays-dec-2026",
-   "chain": "Dunkin'",
-   "cat": "Breakfast",
-   "offer": "Free classic donut with any drink on Fridays Dec 4 and Dec 11",
-   "how": "Dunkin' Rewards members get a free classic donut with any drink on Fri Dec 4 and Fri Dec 11. Order ahead in the app, scan your Rewards ID or pay with your enrolled Dunkin' card. One per member per Friday; fancies and specialty donuts don't count, and the drink can't be part of the $6 Meal Deal.",
-   "where": [
-    "In store",
-    "Pickup",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Scan your Dunkin' Rewards ID or order in the app.",
-   "repeat": "Fridays Dec 4 and 11",
-   "start": "2026-12-04",
-   "ends": "2026-12-11",
-   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
-   "linkText": "See Dunkin's deal",
-   "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "dunkin-free-donut-dec-21-2026",
@@ -60,14 +39,14 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "popeyes-monday-free-wings",
    "chain": "Popeyes",
    "cat": "Chicken",
    "offer": "Free 6-piece wings with a $10+ order on Mondays",
-   "how": "Every Monday through Jan 4, 2027. Order online or in the Popeyes app, spend $10 or more and get 6 wings free (Classic, Honey BBQ, Ghost Pepper or Sweet 'N Spicy). One per order.",
+   "how": "Every Monday through Jan 4, 2027. Popeyes Rewards members (free to join) who order online or in the Popeyes app and spend $10 or more get 6 bone-in wings free (Classic, Honey BBQ, Ghost Pepper or Sweet 'N Spicy). Participating locations.",
    "where": [
     "Pickup",
     "Delivery",
@@ -80,9 +59,9 @@
    "link": "https://www.popeyes.com/",
    "linkText": "Go to Popeyes",
    "official": false,
-   "src": "Brand Eating",
-   "srcUrl": "https://www.brandeating.com/2026/",
-   "checked": "2026-12-10"
+   "src": "Sporked",
+   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
+   "checked": "2026-12-14"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -99,7 +78,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -117,7 +96,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "outback-kids-eat-free",
@@ -173,26 +152,6 @@
    "checked": "2026-12-10"
   },
   {
-   "id": "shake-shack-chicken-sundays",
-   "chain": "Shake Shack",
-   "cat": "Chicken",
-   "offer": "Free Chicken Shack or lettuce wrap with a $10+ order on Sundays",
-   "how": "Every Sunday through Dec 27, 10am–10pm. Use the code at an in-Shack kiosk, in the Shake Shack app or on shakeshack.com. You need at least $10 of other food or drinks; one free item per order and paid add-ons cost extra. Not valid at drive-thrus, airports or stadiums, or on third-party delivery apps.",
-   "where": [
-    "In store",
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "CHICKENSUNDAY",
-   "repeat": "Every Sunday",
-   "ends": "2026-12-27",
-   "link": "https://shakeshack.com/national-regional-offers",
-   "linkText": "See Shake Shack's offers",
-   "official": true,
-   "checked": "2026-12-07"
-  },
-  {
    "id": "shake-shack-shack-sundays-2026",
    "chain": "Shake Shack",
    "cat": "Burgers",
@@ -210,9 +169,9 @@
    "link": "https://shakeshack.com/national-regional-offers",
    "linkText": "See Shake Shack's offers",
    "official": false,
-   "src": "Living On The Cheap",
-   "srcUrl": "https://livingonthecheap.com/shake-shack-sundays-free-burger-chicken-sandwich-promo-code/",
-   "checked": "2026-12-10"
+   "src": "Sporked",
+   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
+   "checked": "2026-12-14"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -231,7 +190,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -249,7 +208,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -267,7 +226,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
@@ -287,7 +246,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -305,7 +264,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-10",
+   "checked": "2026-12-14",
    "ends": "2026-12-31"
   },
   {
@@ -672,7 +631,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -690,7 +649,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "outback-aussie-3-course-2026",
@@ -706,7 +665,7 @@
    "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
    "linkText": "See Outback's 3-Course Meal",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-14"
   },
   {
    "id": "papa-johns-899-large-carryout",
@@ -722,38 +681,69 @@
    "ask": "No code. Pick the 1-Topping Carryout Special on Papa John's website or app, or ask for it in store.",
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
-   "official": true,
-   "checked": "2026-12-10"
+   "official": false,
+   "checked": "2026-12-14",
+   "src": "Eat Drink Deals",
+   "srcUrl": "https://eatdrinkdeals.com/papa-johns-specials-deals"
   },
   {
-   "id": "shake-shack-ourtreat-dec-2026",
-   "chain": "Shake Shack",
+   "id": "wendys-frosty-key-tag-2027",
+   "chain": "Wendy's",
    "cat": "Burgers",
-   "offer": "Free Shack sandwich with a $10+ order all December (sandwich changes weekly)",
-   "how": "Through Dec 31. Enter the code in all caps on a kiosk order in the Shack, or for pickup or delivery in the Shake Shack app or website, with at least $10 of other food or drinks. The free sandwich changes each week (a ShackBurger Dec 1–7, a Chicken Shack Dec 8–14, later weeks to be announced). One per order. Not at drive-thrus, airports or stadiums, or on third-party delivery apps.",
+   "offer": "$3 Frosty Key Tag: a free Jr. Frosty every day with a purchase in 2027",
+   "how": "Buy a $3 Frosty Key Tag at Wendy's and get a free Classic Jr. Frosty with any purchase, once a day, through Dec 31, 2027. Most of the $3 goes to the Dave Thomas Foundation for Adoption. Sold through Jan 31, 2027, at participating locations.",
    "where": [
-    "In store",
-    "Pickup",
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Ask for a Frosty Key Tag at the counter or drive-thru.",
+   "ends": "2027-12-31",
+   "link": "https://www.wendys.com/",
+   "linkText": "See Wendy's deals",
+   "official": true,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "wendys-biggie-bag-delivery-2-off-2026",
+   "chain": "Wendy's",
+   "cat": "Burgers",
+   "offer": "$2 off any Biggie Bag delivered through the Wendy's app",
+   "how": "Through Jan 3, 2027. Order a Biggie Bag for delivery in the Wendy's app (you need a Wendy's account) and get $2 off. Delivery prices are higher than in store, and delivery orders don't earn Wendy's Rewards points.",
+   "where": [
     "Delivery",
     "App"
    ],
-   "code": "OURTREAT",
-   "start": "2026-12-01",
-   "ends": "2026-12-31",
-   "link": "https://shakeshack.com/national-regional-offers",
-   "linkText": "See Shake Shack's offers",
+   "code": "",
+   "ask": "No code. The $2 off shows on Biggie Bag delivery orders in the Wendy's app.",
+   "start": "2026-11-29",
+   "ends": "2027-01-03",
+   "link": "https://www.wendys.com/",
+   "linkText": "See Wendy's deals",
+   "official": true,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "dominos-799-carryout-special",
+   "chain": "Domino's",
+   "cat": "Pizza",
+   "offer": "$7.99 carryout special: large 1-topping pizza or 8-piece wings",
+   "how": "Order online or in the Domino's app for carryout and get a large 1-topping pizza, an 8-piece order of wings or boneless chicken, or a Dip & Twist combo for $7.99 each. Not for delivery or phone orders. Some stores charge $8.99.",
+   "where": [
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Pick the Carryout Special on Domino's website or app.",
+   "link": "https://www.dominos.com/deals",
+   "linkText": "See Domino's deals",
    "official": false,
-   "src": "South Florida on the Cheap",
-   "srcUrl": "https://miamionthecheap.com/shake-shack-offers-free-shack-sandwich-every-week-in-december/",
-   "checked": "2026-12-10"
+   "src": "Eat Drink Deals",
+   "srcUrl": "https://www.eatdrinkdeals.com/dominos-pizza-coupons-specials-2/",
+   "checked": "2026-12-14"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Cocoa Day",
-   "date": "2026-12-13"
-  },
   {
    "name": "National Cupcake Day",
    "date": "2026-12-15"
@@ -765,6 +755,10 @@
   {
    "name": "National Fruitcake Day",
    "date": "2026-12-27"
+  },
+  {
+   "name": "National Bacon Day",
+   "date": "2026-12-30"
   }
  ]
 }
