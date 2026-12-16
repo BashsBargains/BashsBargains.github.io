@@ -1,5 +1,5 @@
 {
- "updated": 1797333953393,
+ "updated": 1797420678388,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -54,10 +54,10 @@
    "id": "amazon",
    "name": "Amazon",
    "status": "live",
-   "early": "Prime: order most items by Dec 22 (one-day items by Dec 23, same-day Dec 24 in some areas). Without Prime: aim for Wed, Dec 16. Amazon doesn't post one official cutoff, so check the arrival date on each item",
+   "early": "Prime: order most items by Dec 22. Without Prime: today, Wed, Dec 16. Amazon doesn't post one official cutoff and it varies by ZIP, so check the arrival date on each item",
    "main": "Amazon Last-Minute Gifts sale (up to 45% off) is live with all-time lows on Echo, Alexa tablets, AirPods and Pixel phones; same-day delivery offered on Dec 24 in many areas",
    "ad": "",
-   "src": "The Krazy Coupon Lady (Dec 9, 2026)",
+   "src": "The Krazy Coupon Lady (Dec 15, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-shipping-deadlines"
   },
   {
@@ -67,7 +67,7 @@
    "early": "Suggested order-by date is Dec 21, but Walmart doesn't guarantee delivery by Dec 25, so check the delivery date at checkout",
    "main": "Top 100 Holiday Gifts up to 79% off and Holiday Tech Rollbacks running now; Holiday Ham Meal Basket Dec 1–24; stores close at 6pm on Christmas Eve",
    "ad": "",
-   "src": "The Krazy Coupon Lady (Dec 9, 2026)",
+   "src": "The Krazy Coupon Lady (Dec 15, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-shipping-deadlines"
   },
   {
@@ -75,7 +75,7 @@
    "name": "Target",
    "status": "live",
    "early": "Aim for Dec 21 for items with free 2-day shipping (varies by ZIP). On Dec 24: Order Pickup or Drive Up by 6pm, same-day delivery by 3pm. Stores close by 8pm Dec 24 and are closed Dec 25",
-   "main": "Up to 50% off tech, kitchen and floorcare through Dec 24; 30% off kids' and baby sweaters, outerwear and PJs through Dec 19; up to 50% off select toys Dec 17–24; BOGO 50% off beauty gift sets Dec 20–24; Deal of the Day through Dec 24 (Dec 15: 40% off socks; Dec 16: 40% off Star Wars toys)",
+   "main": "Up to 50% off tech, kitchen and floorcare through Dec 24; 30% off kids' and baby sweaters, outerwear and PJs through Dec 19; up to 50% off select toys Dec 17–24; BOGO 50% off beauty gift sets Dec 20–24. Deal of the Day: 40% off Star Wars toys Dec 16, Casaluna bedding and towels Dec 17, men's clothing Dec 18",
    "ad": "",
    "src": "Target (Dec 2026)",
    "srcUrl": "https://corporate.target.com/press/fact-sheet/2026/12/last-minute-holiday-shopping"
@@ -84,7 +84,7 @@
    "id": "best-buy",
    "name": "Best Buy",
    "status": "live",
-   "early": "Order by 10:30am CT Dec 23 for free next-day delivery on select gifts; same-day delivery on select gifts by noon Dec 24; store or curbside pickup orders by 5pm Dec 24 (stores open until 7pm)",
+   "early": "Dec 17 for free shipping on all products; order by 10:30am CT Dec 23 for free next-day delivery on select gifts; same-day delivery on select gifts by noon Dec 24; store or curbside pickup orders by 5pm Dec 24 (stores open until 7pm)",
    "main": "Gift-Ready Deals through Thu, Dec 17 (up to 50% off TVs, headphones and more); a new one-day deal every day through Dec 24; Last-Minute Savings Event Dec 18–24",
    "ad": "Year-End Sale Dec 25–31",
    "src": "Best Buy (Dec 2026)",
@@ -95,30 +95,30 @@
    "name": "Home Depot",
    "status": "live",
    "early": "Dec 21 for select items; check the estimated delivery date in your cart",
-   "main": "Holiday decor from $9 and artificial trees from $25, plus up to 50% off smart devices and up to 40% off furniture and home decor",
+   "main": "Holiday decor from $9 and artificial trees from $25, plus up to 50% off smart devices; up to 35% off furniture and mattresses through Dec 30; select free tools with purchase through Jan 31",
    "ad": "",
-   "src": "Tom's Guide (Dec 10, 2026)",
-   "srcUrl": "https://www.tomsguide.com/sales-events/17-best-home-depot-holiday-deals-save-up-to-50-percent-on-christmas-trees-holiday-decor-furniture-and-more"
+   "src": "Reviewed (Dec 15, 2026)",
+   "srcUrl": "https://www.reviewed.com/sponsored-content/features/last-minute-christmas-gifts-home-depot-2026"
   },
   {
    "id": "lowes",
    "name": "Lowe's",
    "status": "live",
-   "early": "Dec 20 for select items; MyLowe's Rewards members get free same-day delivery on eligible $25+ orders placed by 2pm",
-   "main": "December Deal Drops Dec 3–24; stores closed Christmas Day",
+   "early": "Dec 17 by noon ET for items that take up to 7 days to ship; Dec 20 for select items. MyLowe's Rewards members get free same-day delivery on eligible $25+ orders placed by 2pm",
+   "main": "December Deal Drops Dec 3–24 and up to 50% off holiday decor; stores closed Christmas Day",
    "ad": "",
-   "src": "Lowe's press release (Nov 2026)",
-   "srcUrl": "https://corporate.lowes.com/newsroom/press-releases/lowes-unveils-holiday-2026-lineup-new-gifts-and-decor-mylowes-rewards-perks-and-weeks-of-black-friday-savings"
+   "src": "The Krazy Coupon Lady (Dec 15, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-shipping-deadlines"
   },
   {
    "id": "costco",
    "name": "Costco",
    "status": "live",
    "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
-   "main": "Holiday coupon book Nov 16 – Dec 20 (like $130 off the Ninja Luxe Cafe Pro and $60 off the Ninja Slushi Max)",
+   "main": "Holiday Savings Event through Dec 24 in warehouses (Dec 25 online); holiday coupon book through Dec 20 (like $140 off Bose QuietComfort SC headphones and $60 off the Ninja Slushi Max)",
    "ad": "New coupon book Dec 21 – Jan 18",
-   "src": "Wallet Hacks (Dec 14, 2026)",
-   "srcUrl": "https://wallethacks.com/costco-coupon-book-scans/"
+   "src": "Cool Mom Picks (Dec 11, 2026)",
+   "srcUrl": "https://coolmompicks.com/costco-deals"
   },
   {
    "id": "sams-club",
@@ -144,14 +144,813 @@
    "id": "bjs",
    "name": "BJ's",
    "status": "live",
-   "early": "Wed, Dec 16 is the last day to ship top gifting deals on toys, electronics and jewelry",
+   "early": "Today, Wed, Dec 16, is the last day to ship top gifting deals on toys, electronics and jewelry",
    "main": "Gifting deals through Dec 24, with free same-day delivery on $200+ orders; 10% back in rewards on toys through Dec 24; $20 off when you buy a holiday ham and fresh sides (terms apply)",
    "ad": "",
    "src": "BJ's",
    "srcUrl": "https://www.bjs.com/deals/"
+  },
+  {
+   "id": "sephora",
+   "name": "Sephora",
+   "status": "live",
+   "early": "Order by 6am ET Dec 22 for free standard shipping; 2-day by 9am ET Dec 22; 1-day by 9am ET Dec 23",
+   "main": "Extra 20% off fragrance, including gift sets, with code ALLSCENTS through Dec 24 (Beauty Insider members, one use)",
+   "ad": "",
+   "src": "DealNews (Dec 15, 2026)",
+   "srcUrl": "https://dealnews.com/Sephora-Fragrance-Deals-extra-20-off-free-shipping/22505532.html"
   }
  ],
  "deals": [
+  {
+   "id": "hol-amazon-md-scavenger-hunt",
+   "item": "Melissa & Doug Let's Explore Scavenger Hunt Play Set",
+   "store": "Amazon",
+   "price": 7.91,
+   "was": 21.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797339600000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20535429-melissa-doug-let-s-explore-indoor-outdoor-scavenger-hunt-play-set-w-80-double-sided-cards-7-9-1-free-s-h-w-prime-or-on-35-7-91"
+  },
+  {
+   "id": "hol-amazon-md-flip-to-win",
+   "item": "Melissa & Doug Flip-to-Win Travel Memory Game",
+   "store": "Amazon",
+   "price": 5.99,
+   "was": 20.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797325200000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20534871-melissa-doug-flip-to-win-portable-wooden-travel-memory-game-5-99-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-md-magnetic-puzzles",
+   "item": "Melissa & Doug Magnetic Wooden Puzzle Games, Fishing & Bug Catching (2-pack)",
+   "store": "Amazon",
+   "price": 15.29,
+   "was": 27.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797385800000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20539587-melissa-doug-2-pack-magnetic-wooden-puzzle-game-set-fishing-bug-catching-15-29-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-monster-jam-bldr",
+   "item": "BLDR Monster Jam Grave Digger Smash & Launch Building Set (166 pcs)",
+   "store": "Amazon",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797353400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20536770-bldr-monster-jam-grave-digger-smash-launch-166-piece-building-set-9-99-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-guess-who-bluey",
+   "item": "Guess Who? Bluey Edition Board Game",
+   "store": "Amazon",
+   "price": 11.49,
+   "was": 24.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797062400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20514762-hasbro-gaming-guess-who-bluey-edition-board-game-11-49-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-life-barbie",
+   "item": "The Game of Life: Barbie Edition",
+   "store": "Amazon",
+   "price": 16.69,
+   "was": 29.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797148800000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20522202-hasbro-the-game-of-life-barbie-edition-board-game-amazon-exclusive-16-69-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-five-crowns",
+   "item": "Five Crowns Card Game",
+   "store": "Amazon",
+   "price": 7.87,
+   "was": 14.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797148800000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20522157-playmonster-five-crowns-rummy-style-card-game-7-87-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-sonic-basketball",
+   "item": "Sonic the Hedgehog Double-Shot Basketball Arcade Game",
+   "store": "Amazon",
+   "price": 129.99,
+   "was": 249.99,
+   "notes": "Free shipping; LED scoreboard and 4 balls included",
+   "at": 1797062400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20519496-voyager-sonic-the-hedgehog-electronic-double-shot-indoor-basketball-arcade-game-w-led-scoreboard-4-balls-129-99-free-shipping"
+  },
+  {
+   "id": "hol-amazon-john-deere-sandbox",
+   "item": "John Deere Sandbox Playset",
+   "store": "Amazon",
+   "price": 42.99,
+   "was": 90,
+   "notes": "Free shipping",
+   "at": 1797273600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/john-deere-sandbox/"
+  },
+  {
+   "id": "hol-amazon-kids-telescope",
+   "item": "Kids' Telescope (up to 40x magnification)",
+   "store": "Amazon",
+   "price": 22.99,
+   "was": 50,
+   "notes": "Price may change",
+   "at": 1797190200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-telescope/"
+  },
+  {
+   "id": "hol-amazon-flexible-race-track",
+   "item": "Flexible Race Track Starter Set",
+   "store": "Amazon",
+   "price": 12.64,
+   "was": 28,
+   "notes": "Price may change",
+   "at": 1797020400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-flexible-race-track/"
+  },
+  {
+   "id": "hol-amazon-bluey-cruise-ship",
+   "item": "Bluey Cruise Ship Playset",
+   "store": "Amazon",
+   "price": 24.99,
+   "was": 65,
+   "notes": "Price may change",
+   "at": 1796927100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/bluey-cruise-ship-playset/"
+  },
+  {
+   "id": "hol-target-hatchimals-hello-kitty",
+   "item": "Hatchimals Hello Kitty Bloomables",
+   "store": "Target",
+   "price": 35.99,
+   "was": 60,
+   "notes": "Free shipping",
+   "at": 1797202800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hatchimals-hello-kitty/"
+  },
+  {
+   "id": "hol-amazon-cascading-tree-lights",
+   "item": "btfarm 6.6' Cascading Christmas Tree Lights (400 LEDs, remote)",
+   "store": "Amazon",
+   "price": 7.49,
+   "was": 19.99,
+   "notes": "Clip the on-page coupon if you see one; free shipping with Prime or on $35+",
+   "at": 1797281400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20532120-6-6-btfarm-400-led-indoor-outdoor-cascading-christmas-tree-lights-w-remote-8-modes-timer-warm-white-7-49-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-meteor-shower-lights",
+   "item": "Dazzle Bright Outdoor Meteor Shower Lights (864 LEDs, 24 tubes)",
+   "store": "Amazon",
+   "price": 11.99,
+   "was": 29.99,
+   "notes": "Price may change",
+   "at": 1797343800000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20535960-dazzle-bright-864-led-christmas-meteor-shower-lights-outdoor-24-tubes-11-99"
+  },
+  {
+   "id": "hol-amazon-star-pathway-lights",
+   "item": "HALHSAP Solar & USB Star Pathway Lights (10-pack)",
+   "store": "Amazon",
+   "price": 12.73,
+   "was": 36.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797263400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20530422-10-pack-halhsap-solar-usb-multicolor-led-christmas-star-pathway-lights-12-73-1-27-each-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-walmart-costway-5ft-tree",
+   "item": "Costway 5' Artificial Christmas Tree with Stand (white)",
+   "store": "Walmart",
+   "price": 14.99,
+   "was": 59,
+   "notes": "Free shipping with Walmart+ or on $35+",
+   "at": 1797267000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20530728-costway-5-artificial-pvc-christmas-tree-w-stand-white-14-99-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-bhg-tartan-runner",
+   "item": "Better Homes & Gardens Corin Tartan Plaid Reversible Table Runner",
+   "store": "Walmart",
+   "price": 8.89,
+   "was": 17.58,
+   "notes": "Free shipping with Walmart+ or on $35+",
+   "at": 1797345000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20536125-better-homes-gardens-corin-tartan-plaid-reversible-table-runner-8-89-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-lowes-vintage-pine-tree",
+   "item": "Holiday Living 7.5' Vintage Pine Pre-Lit Tree",
+   "store": "Lowe's",
+   "price": 189,
+   "was": 299,
+   "notes": "Free shipping for MyLowe's Rewards members on most items over $25; some decor is in-store only",
+   "at": 1797364020000,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Lowes-Holiday-Decor-Sale-Up-to-50-off-free-shipping-w-25/22505551.html"
+  },
+  {
+   "id": "hol-woot-sunline-tree",
+   "item": "Sunline 7.5' Pre-Lit Christmas Tree",
+   "store": "Woot",
+   "price": 125,
+   "was": 300,
+   "notes": "Free shipping with Prime",
+   "at": 1797364020000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Christmas-Decor-Deals-Up-to-83-off-free-shipping-w-Prime/22485694.html",
+   "expires": 1798088340000
+  },
+  {
+   "id": "hol-home-depot-holiday-bucket",
+   "item": "2-Gallon Holiday Bucket",
+   "store": "Home Depot",
+   "price": 0.88,
+   "was": 3,
+   "notes": "Free delivery or store pickup; fun for packing gifts",
+   "at": 1797364020000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/The-Home-Depot-2-Gal-Holiday-Bucket-88-cents-free-delivery-or-store-pickup/22505203.html"
+  },
+  {
+   "id": "hol-walmart-kitchenaid-knife-set",
+   "item": "KitchenAid 13-Piece Japanese Steel Knife Set with Cutting Board & Shears",
+   "store": "Walmart",
+   "price": 25,
+   "was": 97.93,
+   "notes": "2 colors; free shipping with Walmart+ or on $35+",
+   "at": 1797263400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20530221-kitchenaid-13-piece-japanese-steel-knife-set-w-cutting-board-shears-2-colors-25-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-monopoly-harry-potter",
+   "item": "Monopoly: Harry Potter Edition",
+   "store": "Walmart",
+   "price": 17.64,
+   "was": 49.99,
+   "notes": "Free shipping with Walmart+ or on $35+",
+   "at": 1797357000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20537142-monopoly-harry-potter-edition-board-game-17-64-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-realplay-poker-set",
+   "item": "Realplay 310-Piece Poker Set with Aluminum Case",
+   "store": "Walmart",
+   "price": 10.98,
+   "was": 29.99,
+   "notes": "Free shipping with Walmart+ or on $35+",
+   "at": 1797278400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20531874-310-piece-realplay-poker-set-w-aluminum-carry-case-10-98-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-barbie-dreamhouse",
+   "item": "Barbie DreamHouse Dollhouse",
+   "store": "Walmart",
+   "price": 134,
+   "was": 216,
+   "notes": "Holiday Toy Rollback; free shipping",
+   "at": 1797339600000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Toy-Rollbacks-Up-to-60-off-free-shipping-w-35/22485600.html"
+  },
+  {
+   "id": "hol-walmart-huffy-minnie-ride-on",
+   "item": "Huffy 6V Disney Minnie Mouse Convertible Ride-On Car",
+   "store": "Walmart",
+   "price": 98,
+   "was": 229,
+   "notes": "Holiday Toy Rollback; free shipping",
+   "at": 1797339600000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Toy-Rollbacks-Up-to-60-off-free-shipping-w-35/22485600.html"
+  },
+  {
+   "id": "hol-walmart-duplo-bluey-house",
+   "item": "LEGO DUPLO Bluey House",
+   "store": "Walmart",
+   "price": 40,
+   "was": 70,
+   "notes": "LEGO Rollback",
+   "at": 1797080400000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
+  },
+  {
+   "id": "hol-walmart-hisense-65-roku",
+   "item": "Hisense 65\" 4K Roku TV",
+   "store": "Walmart",
+   "price": 228,
+   "was": 398,
+   "notes": "Holiday Tech Rollback",
+   "at": 1797080400000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
+  },
+  {
+   "id": "hol-walmart-onn-49-monitor",
+   "item": "onn 49\" Dual FHD Curved Gaming Monitor",
+   "store": "Walmart",
+   "price": 349,
+   "was": 599,
+   "notes": "Free shipping on $35+",
+   "at": 1797411600000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
+  },
+  {
+   "id": "hol-walmart-powerxl-grind-go",
+   "item": "PowerXL Grind & Go Plus Coffee Maker",
+   "store": "Walmart",
+   "price": 35,
+   "was": 106,
+   "notes": "Price may change",
+   "at": 1797411600000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
+  },
+  {
+   "id": "hol-amazon-ring-doorbell-2k",
+   "item": "Ring Battery Doorbell 2K (newest model)",
+   "store": "Amazon",
+   "price": 40,
+   "was": 99.99,
+   "notes": "Also seen at Target and Best Buy",
+   "at": 1797012720000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/the-best-deals-this-weekend-from-amazon-walmart-the-home-depot-and-more-major-markdowns-on-everything-on-your-christmas-list-181223494.html"
+  },
+  {
+   "id": "hol-amazon-ninja-flip-oven",
+   "item": "Ninja Flip Toaster Oven & Air Fryer",
+   "store": "Amazon",
+   "price": 150,
+   "was": 249.99,
+   "notes": "Price may change",
+   "at": 1797012720000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/the-best-deals-this-weekend-from-amazon-walmart-the-home-depot-and-more-major-markdowns-on-everything-on-your-christmas-list-181223494.html"
+  },
+  {
+   "id": "hol-walmart-voltask-snow-shovel",
+   "item": "Voltask Cordless Snow Shovel",
+   "store": "Walmart",
+   "price": 100,
+   "was": 229.99,
+   "notes": "Free shipping on $35+",
+   "at": 1797012720000,
+   "src": "Yahoo Shopping",
+   "srcUrl": "https://shopping.yahoo.com/deals/article/the-best-deals-this-weekend-from-amazon-walmart-the-home-depot-and-more-major-markdowns-on-everything-on-your-christmas-list-181223494.html"
+  },
+  {
+   "id": "hol-target-cuisinart-air-fryer-oven",
+   "item": "Cuisinart Stainless Steel Air Fryer Toaster Oven",
+   "store": "Target",
+   "price": 99.99,
+   "was": 229.99,
+   "notes": "Price may change",
+   "at": 1797358920000,
+   "src": "TODAY",
+   "srcUrl": "https://www.today.com/shop/last-minute-target-gifts-2026-rcna610849"
+  },
+  {
+   "id": "hol-target-staub-baking-2pc",
+   "item": "Staub Ceramic Rectangular Baking Dishes (set of 2)",
+   "store": "Target",
+   "price": 59.99,
+   "was": 142,
+   "notes": "Set of 3 is $99.99 (was $277.75)",
+   "at": 1797358920000,
+   "src": "TODAY",
+   "srcUrl": "https://www.today.com/shop/last-minute-target-gifts-2026-rcna610849"
+  },
+  {
+   "id": "hol-target-stanley-quencher-40",
+   "item": "Stanley Quencher H2.0 Tumbler (40 oz)",
+   "store": "Target",
+   "price": 22.5,
+   "was": 45,
+   "notes": "30-oz size is $20 (was $36)",
+   "at": 1797356160000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/target-stanley-tumblers/"
+  },
+  {
+   "id": "hol-macys-down-alt-comforter",
+   "item": "Down Alternative Comforter",
+   "store": "Macy's",
+   "price": 19.93,
+   "was": 80,
+   "notes": "Order by 5pm ET Dec 21 for free standard shipping on $25+",
+   "at": 1797356820000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/macys-comforters/"
+  },
+  {
+   "id": "hol-kohls-bearpaw-sherpa",
+   "item": "Bearpaw Sherpa Throw Blanket",
+   "store": "Kohl's",
+   "price": 14.99,
+   "was": 40,
+   "notes": "Price may change",
+   "at": 1797352800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/bearpaw-throw-blanket/"
+  },
+  {
+   "id": "hol-home-depot-makita-starter",
+   "item": "Makita 18V LXT Starter Pack (5.0Ah)",
+   "store": "Home Depot",
+   "price": 199,
+   "was": 369,
+   "notes": "Select free-tool offers run through Jan 31",
+   "at": 1797346800000,
+   "src": "Reviewed",
+   "srcUrl": "https://www.reviewed.com/sponsored-content/features/last-minute-christmas-gifts-home-depot-2026"
+  },
+  {
+   "id": "hol-home-depot-ridgid-inflator",
+   "item": "RIDGID 18V Cordless Portable Inflator Kit",
+   "store": "Home Depot",
+   "price": 79,
+   "was": 139,
+   "notes": "Price may change",
+   "at": 1797346800000,
+   "src": "Reviewed",
+   "srcUrl": "https://www.reviewed.com/sponsored-content/features/last-minute-christmas-gifts-home-depot-2026"
+  },
+  {
+   "id": "hol-amazon-bose-qc-2",
+   "item": "Bose QuietComfort Headphones (2nd Gen)",
+   "store": "Amazon",
+   "price": 199,
+   "was": 359,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-jbl-charge-6",
+   "item": "JBL Charge 6 Bluetooth Speaker",
+   "store": "Amazon",
+   "price": 139.95,
+   "was": 199.95,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-marshall-emberton-3",
+   "item": "Marshall Emberton III Bluetooth Speaker",
+   "store": "Amazon",
+   "price": 119.99,
+   "was": 179.99,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-sony-ult-field-3",
+   "item": "Sony ULT Field 3 Speaker",
+   "store": "Amazon",
+   "price": 128,
+   "was": 209.99,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-bose-soundlink-micro",
+   "item": "Bose SoundLink Micro Speaker",
+   "store": "Amazon",
+   "price": 79,
+   "was": 129,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-jlab-jbuds-lux",
+   "item": "JLab JBuds Lux ANC Headphones",
+   "store": "Amazon",
+   "price": 44.99,
+   "was": 84.99,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-technics-az100",
+   "item": "Technics EAH-AZ100 Earbuds",
+   "store": "Amazon",
+   "price": 147.99,
+   "was": 299.99,
+   "notes": "Price may change",
+   "at": 1797345960000,
+   "src": "KhanList, citing Mashable",
+   "srcUrl": "https://khanlist.com/story/amazon-has-dropped-banging-audio-deals-before-christmas-36d5c24b"
+  },
+  {
+   "id": "hol-amazon-sony-xm4c",
+   "item": "Sony WH-1000XM4C Noise-Canceling Headphones",
+   "store": "Amazon",
+   "price": 178,
+   "was": 300,
+   "notes": "Also at Best Buy",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-sony-ch730n",
+   "item": "Sony WH-CH730N Headphones",
+   "store": "Amazon",
+   "price": 98,
+   "was": 180,
+   "notes": "Price may change",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-pixel-watch-5-lte",
+   "item": "Google Pixel Watch 5 (41mm, LTE)",
+   "store": "Amazon",
+   "price": 330,
+   "was": 500,
+   "notes": "Price may change",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-nothing-headphone-1",
+   "item": "Nothing Headphone (1)",
+   "store": "Amazon",
+   "price": 169,
+   "was": 299,
+   "notes": "Price may change",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-nothing-headphone-a",
+   "item": "Nothing Headphone (a)",
+   "store": "Amazon",
+   "price": 109,
+   "was": 199,
+   "notes": "Price may change",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-cmf-headphone-pro",
+   "item": "CMF Headphone Pro",
+   "store": "Amazon",
+   "price": 49,
+   "was": 79,
+   "notes": "Price may change",
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
+  },
+  {
+   "id": "hol-amazon-kindle-paperwhite-16",
+   "item": "Kindle Paperwhite (16GB, Jade or Black)",
+   "store": "Amazon",
+   "price": 130,
+   "was": 200,
+   "notes": "Prime free shipping",
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
+  },
+  {
+   "id": "hol-amazon-fire-tv-stick-4k-2026",
+   "item": "Fire TV Stick 4K (2026)",
+   "store": "Amazon",
+   "price": 25,
+   "was": 60,
+   "notes": "Prime free shipping",
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
+  },
+  {
+   "id": "hol-amazon-echo-show-21",
+   "item": "Amazon Echo Show 21",
+   "store": "Amazon",
+   "price": 350,
+   "was": 500,
+   "notes": "Prime free shipping",
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
+  },
+  {
+   "id": "hol-amazon-echo-dot-kids",
+   "item": "Amazon Echo Dot Kids",
+   "store": "Amazon",
+   "price": 40,
+   "was": 90,
+   "notes": "Prime free shipping",
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
+  },
+  {
+   "id": "hol-amazon-echo-show-5",
+   "item": "Amazon Echo Show 5",
+   "store": "Amazon",
+   "price": 65,
+   "was": 100,
+   "notes": "Prime free shipping",
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
+  },
+  {
+   "id": "hol-amazon-anker-prime-250w",
+   "item": "Anker Prime 250W 6-Port Charging Station",
+   "store": "Amazon",
+   "price": 99.99,
+   "was": 149.99,
+   "notes": "Free shipping",
+   "at": 1797319200000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20534718"
+  },
+  {
+   "id": "hol-amazon-meta-adventurer",
+   "item": "Meta Adventurer Smart AI Glasses + $50 Gift Card",
+   "store": "Amazon",
+   "price": 199,
+   "was": 349,
+   "notes": "Gift card included with purchase",
+   "at": 1797166800000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20522133"
+  },
+  {
+   "id": "hol-amazon-anker-prime-dock",
+   "item": "Anker Prime 14-in-1 Docking Station",
+   "store": "Amazon",
+   "price": 175,
+   "was": 270,
+   "notes": "Sold by Anker on Amazon",
+   "at": 1797260400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/anker-holiday-sale-now-live-for-last-minute-gifts-deals-from-just-10/"
+  },
+  {
+   "id": "hol-best-buy-energizer-3in1",
+   "item": "Energizer 3-in-1 Magnetic Charging Stand (Qi2)",
+   "store": "Best Buy",
+   "price": 17.99,
+   "was": 49.99,
+   "notes": "Price may change",
+   "at": 1797337200000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20535345"
+  },
+  {
+   "id": "hol-best-buy-energizer-slim",
+   "item": "Energizer 10,000mAh Slim Magnetic Power Bank",
+   "store": "Best Buy",
+   "price": 16.99,
+   "was": 34.99,
+   "notes": "Price may change",
+   "at": 1797337200000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20535336"
+  },
+  {
+   "id": "hol-woot-steelseries-nova-5p",
+   "item": "SteelSeries Arctis Nova 5P Wireless Gaming Headset",
+   "store": "Woot",
+   "price": 80,
+   "was": 149.99,
+   "notes": "Free shipping with Prime",
+   "at": 1797339300000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20535555"
+  },
+  {
+   "id": "hol-costco-bose-qc-sc",
+   "item": "Bose QuietComfort SC Headphones (2nd Gen)",
+   "store": "Costco",
+   "price": 179.99,
+   "was": 319.99,
+   "notes": "Members only; warehouse price, online may differ",
+   "at": 1797008400000,
+   "src": "Cool Mom Picks",
+   "srcUrl": "https://coolmompicks.com/costco-deals",
+   "expires": 1797829140000
+  },
+  {
+   "id": "hol-costco-bose-soundlink-home",
+   "item": "Bose SoundLink Home Speaker",
+   "store": "Costco",
+   "price": 99.99,
+   "was": 179.99,
+   "notes": "Members only; warehouse price, online may differ",
+   "at": 1797008400000,
+   "src": "Cool Mom Picks",
+   "srcUrl": "https://coolmompicks.com/costco-deals",
+   "expires": 1797829140000
+  },
+  {
+   "id": "hol-amazon-hades-2",
+   "item": "Hades II: Nintendo Switch 2 Edition",
+   "store": "Amazon",
+   "price": 30,
+   "was": 50,
+   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
+   "at": 1797247920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
+   "expires": 1797742740000
+  },
+  {
+   "id": "hol-amazon-ac-switch-2",
+   "item": "Animal Crossing: New Horizons, Switch 2 Edition",
+   "store": "Amazon",
+   "price": 45,
+   "was": 65,
+   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
+   "at": 1797247920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
+   "expires": 1797742740000
+  },
+  {
+   "id": "hol-amazon-mario-odyssey",
+   "item": "Super Mario Odyssey (Switch)",
+   "store": "Amazon",
+   "price": 40,
+   "was": 60,
+   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
+   "at": 1797247920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
+   "expires": 1797742740000
+  },
+  {
+   "id": "hol-amazon-mario-wonder",
+   "item": "Super Mario Bros. Wonder (Switch)",
+   "store": "Amazon",
+   "price": 40,
+   "was": 60,
+   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
+   "at": 1797247920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
+   "expires": 1797742740000
+  },
+  {
+   "id": "hol-amazon-kirby-forgotten-land",
+   "item": "Kirby and the Forgotten Land (Switch)",
+   "store": "Amazon",
+   "price": 40,
+   "was": 60,
+   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
+   "at": 1797247920000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
+   "expires": 1797742740000
+  },
   {
    "id": "hol-amazon-fleece-tights",
    "item": "Women's Fleece-Lined Tights",
@@ -1222,20 +2021,20 @@
    "price": 38,
    "was": 70,
    "notes": "Retailer per source; price may change",
-   "at": 1797087600000,
-   "src": "9to5Toys (weekly roundup)",
-   "srcUrl": "https://9to5toys.com/2026/12/12/this-weeks-best-deals-16/"
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
   },
   {
    "id": "hol-amazon-echo-spot",
    "item": "Amazon Echo Spot",
    "store": "Amazon",
    "price": 45,
-   "was": 0,
+   "was": 110,
    "notes": "60% off",
-   "at": 1797087600000,
-   "src": "9to5Toys (weekly roundup)",
-   "srcUrl": "https://9to5toys.com/2026/12/12/this-weeks-best-deals-16/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-target-lego-christmas-stocking",
@@ -1434,9 +2233,9 @@
    "price": 849,
    "was": 1299,
    "notes": "Amazon Holiday Sale; $450 off",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
   },
   {
    "id": "hol-amazon-pixel-11-pro",
@@ -1445,9 +2244,9 @@
    "price": 749,
    "was": 1099,
    "notes": "Amazon Holiday Sale; starting price, varies by color",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797357600000,
+   "src": "9to5Google",
+   "srcUrl": "https://9to5google.com/2026/12/15/deals-pixel-watch-5-sony-1000xm4c-amazon-bee-ai/"
   },
   {
    "id": "hol-amazon-echo-show-8",
@@ -1456,9 +2255,9 @@
    "price": 100,
    "was": 200,
    "notes": "Half off in the Amazon Holiday Sale",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-fire-tv-stick-4k-select",
@@ -1467,9 +2266,9 @@
    "price": 22,
    "was": 50,
    "notes": "Amazon Holiday Sale; easy stocking stuffer",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-fire-tv-stick-hd",
@@ -1478,9 +2277,9 @@
    "price": 18,
    "was": 40,
    "notes": "Amazon Holiday Sale",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-alexa-tablet-11-128",
@@ -1511,9 +2310,9 @@
    "price": 230,
    "was": 350,
    "notes": "",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-echo-show-11",
@@ -1522,9 +2321,9 @@
    "price": 155,
    "was": 250,
    "notes": "",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-echo-show-5-kids",
@@ -1533,9 +2332,9 @@
    "price": 65,
    "was": 110,
    "notes": "",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-fire-tv-stick-4k-plus",
@@ -1544,9 +2343,9 @@
    "price": 40,
    "was": 70,
    "notes": "",
-   "at": 1796990280000,
-   "src": "9to5Toys (Dec 11)",
-   "srcUrl": "https://9to5toys.com/2026/12/11/amazons-2026-holiday-sale-live-airpods-google-pixel-android-echo/"
+   "at": 1797341400000,
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-lego-rb20-f1",
@@ -1588,9 +2387,9 @@
    "price": 44.99,
    "was": 74.99,
    "notes": "Ships free",
-   "at": 1796899320000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20508843-747-pc-lego-marvel-the-fantastic-four-h-e-r-b-i-e-building-toy-44-99-free-shipping"
+   "at": 1797354300000,
+   "src": "Consequence",
+   "srcUrl": "https://consequence.net/2026/12/best-holiday-deals-2026-editors-picks/"
   },
   {
    "id": "hol-amazon-picassotiles-hoverball",
@@ -1720,9 +2519,9 @@
    "price": 49.99,
    "was": 120,
    "notes": "Matches the all-time low; ships free",
-   "at": 1796828400000,
+   "at": 1797341400000,
    "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/09/amazon-echo-dot-max-smart-speaker-deal/"
+   "srcUrl": "https://9to5toys.com/2026/12/15/amazon-holiday-deals-echo-ai-fire-tablet/"
   },
   {
    "id": "hol-amazon-lego-christmas-table-decoration",
@@ -1745,72 +2544,6 @@
    "at": 1796816520000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20503464-757-pc-lego-pok-mon-munchlax-building-set-42-free-s-h"
-  },
-  {
-   "id": "hol-amazon-funko-pop-rafa",
-   "item": "Funko POP! Borderlands 4 Rafa Exo-Soldier",
-   "store": "Amazon",
-   "price": 3.49,
-   "was": 14.99,
-   "notes": "Easy stocking stuffer for gamers",
-   "at": 1796812920000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20503257-funko-pop-games-borderlands-4-rafa-exo-soldier-3-49"
-  },
-  {
-   "id": "hol-amazon-bowser-jr-playset",
-   "item": "Super Mario Galaxy Movie Bowser Jr. Planet Playset with Clown Car",
-   "store": "Amazon",
-   "price": 11.99,
-   "was": 39.99,
-   "notes": "70% off; ships free with Prime or on $35+",
-   "at": 1796805720000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20503086-super-mario-galaxy-movie-bowser-jr-10-planet-playset-w-clown-car-11-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-amazon-geosafari-fossil-kit",
-   "item": "Educational Insights GeoSafari Fossil Excavation Kit",
-   "store": "Amazon",
-   "price": 8.49,
-   "was": 26.99,
-   "notes": "STEM gift for kids at about 69% off",
-   "at": 1796805720000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20502984-educational-insights-geosafari-fossil-excavation-kit-8-49"
-  },
-  {
-   "id": "hol-walmart-nerf-jolly-dash",
-   "item": "Nerf Elite 2.0 Jolly Dash Blaster with 2 Darts",
-   "store": "Walmart",
-   "price": 2.5,
-   "was": 5.59,
-   "notes": "Stocking stuffer; free shipping with Walmart+ or on $35+",
-   "at": 1796769720000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20500518-nerf-elite-2-0-jolly-dash-dart-blaster-w-2-darts-2-50-free-shipping-w-walmart-or-on-35"
-  },
-  {
-   "id": "hol-amazon-kids-video-walkie-talkies",
-   "item": "Gofunly Kids Video Walkie Talkies (2-pack)",
-   "store": "Amazon",
-   "price": 11.99,
-   "was": 29.99,
-   "notes": "Ships free with Prime or on $35+",
-   "at": 1796755320000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20499252-2-pack-gofunly-kids-video-walkie-talkies-w-2-screen-voice-changer-led-flashlight-pink-blue-11-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-costco-little-tikes-story-dream-machine",
-   "item": "Little Tikes Story Dream Machine DreamWorks Bundle",
-   "store": "Costco",
-   "price": 19.97,
-   "was": 49.99,
-   "notes": "In-store only; price may vary by warehouse",
-   "at": 1796740920000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20497497-costco-little-tikes-story-dream-machine-dreamworks-bundle-19-97-in-store-only-ymmv"
   },
   {
    "id": "hol-lowes-craftsman-v20-kit-free-tool",
