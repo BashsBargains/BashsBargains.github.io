@@ -1,6 +1,31 @@
 {
- "updated": 1797417418983,
+ "updated": 1797417490121,
  "deals": [
+  {
+   "id": "web-acer-nitro-v16-rtx5060-20261216",
+   "item": "Acer Nitro V 16\" 165Hz Gaming Laptop (Core 7 240H, RTX 5060, 16GB, 512GB)",
+   "store": "Best Buy",
+   "price": 1174.99,
+   "was": 1799.99,
+   "notes": "Best Buy Deal of the Day; saves $625. Ends tonight.",
+   "at": 1797417490121,
+   "src": "Best Buy Deal of the Day",
+   "srcUrl": "https://www.bestbuy.com/dotdemail",
+   "url": "https://www.bestbuy.com/product/acer-nitro-v-16-wuxga-165hz-gaming-laptop-intel-core-7-240h-2024-nvidia-geforce-rtx-5060-16gb-memory-512gb-storage-obsidian-black/JJ8V8QFPT8/sku/6675842",
+   "expires": 1797487210121
+  },
+  {
+   "id": "web-wild-fable-pullon-shorts-20261216",
+   "item": "Women's Low-Rise Pull-On Shorts - Wild Fable",
+   "store": "Target",
+   "price": 6,
+   "was": 12,
+   "notes": "Half off in Target's online clearance.",
+   "at": 1797417490121,
+   "src": "Target clearance",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
+  },
   {
    "id": "web-mossy-oak-d2-pocket-knife-20261216",
    "item": "Mossy Oak 3\" D2 Steel Folding Pocket Knife (Orange)",
