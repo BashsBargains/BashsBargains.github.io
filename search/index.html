@@ -120,6 +120,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(2.1rem,9.5vw,3.1re
   <div class="cards" id="list"></div>
   <p class="foot">Searches this week's clearance, grocery ads, coupon matchups, in-store finds, restaurant deals and every recipe all at once. Price match notes come from the <a href="/price-match/">Price Match Cheat Sheet</a>; always confirm with the store. <a href="/about/">About Bash's Bargains</a>.</p>
 </div>
+<script src="/aff.js"></script>
 <script>
 (function(){
 var $=function(id){return document.getElementById(id)};
@@ -151,7 +152,7 @@ function render(){
     top.appendChild(l);top.appendChild(p);c.appendChild(top);
     if(d.notes)c.appendChild(el("p","meta",d.notes));
     var pm=pmNote(d);if(pm){var n=el("p","pm");n.appendChild(document.createTextNode(pm+" "));var a=el("a",null,"How it works");a.href="/price-match/";n.appendChild(a);c.appendChild(n)}
-    if(d.href){var g=el("a","go",d.go);g.href=d.href;if(/^https?:/.test(d.href)){g.target="_blank";g.rel="noopener"}c.appendChild(g)}
+    if(d.href){var g=el("a","go",d.go);g.href=d.href;if(/^https?:/.test(d.href)){g.target="_blank";g.rel=bbIsAff(d.href)?"sponsored noopener":"noopener"}c.appendChild(g)}
     list.appendChild(c)});
 }
 Promise.all([j("/deals/deals.json"),j("/grocery/grocery.json"),j("/coupons/coupons.json"),j("/local/finds.json"),j("/price-match/stores.json"),j("/eats/eats.json"),j("/recipes/archive.json")]).then(function(r){
@@ -162,7 +163,7 @@ Promise.all([j("/deals/deals.json"),j("/grocery/grocery.json"),j("/coupons/coupo
     ALL.push({kind:"eats",item:d.offer,store:d.chain,priceText:d.code?"Code "+d.code:"Deal",was:0,notes:(d.cat||"")+" "+d.how,sort:500,meta:d.start&&d.start>t?"Starts "+d.start.slice(5).replace("-","/"):(d.ends?"Thru "+d.ends.slice(5).replace("-","/"):(d.repeat||"")),href:"/eats/?q="+encodeURIComponent(d.chain),go:"See on Eats →"})});
   ((r[0]&&r[0].deals)||[]).forEach(function(d){if(d.expires&&d.expires<=now)return;var base=SEARCH[String(d.store).toLowerCase()];
     ALL.push({kind:"online",item:d.item,store:d.store,priceText:money(d.price),was:d.was>d.price?d.was:0,notes:d.notes,sort:d.price,meta:"Online",
-      href:d.url||(base?base+encodeURIComponent(d.item):"/deals/"),go:d.url?"View at "+d.store+" →":(base?"Find it at "+d.store+" →":"See on Clearance →")})});
+      href:bbAff(d.url||(base?base+encodeURIComponent(d.item):"/deals/")),go:d.url?"View at "+d.store+" →":(base?"Find it at "+d.store+" →":"See on Clearance →")})});
   ((r[1]&&r[1].stores)||[]).forEach(function(s){if(s.kind!=="deals"||(s.adEnd&&s.adEnd<t))return;var soon=s.adStart&&s.adStart>t;
     (s.deals||[]).forEach(function(d){ALL.push({kind:"grocery",item:d.item,store:s.name,priceText:d.price>0?money(d.price)+(d.unit||""):(d.off?money(d.off)+" off":"Sale"),was:d.was>d.price?d.was:0,notes:[d.coupon?"✂ "+d.coupon:"",d.notes||""].filter(Boolean).join(" · "),sort:d.price>0?d.price:999,meta:soon?"Ad starts "+s.adStart.slice(5).replace("-","/"):"In store",href:"/grocery/",go:"See grocery deals →"})})});
   ((r[2]&&r[2].matchups)||[]).forEach(function(m){if(m.ends&&m.ends<t)return;
