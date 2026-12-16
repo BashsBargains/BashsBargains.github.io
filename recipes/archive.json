@@ -2,6 +2,660 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-filipino-chicken-adobo-green-beans-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Filipino-style chicken adobo with garlicky green beans",
+   "serves": 4,
+   "total": 6,
+   "cal": 740,
+   "protein": 56,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Perdue fresh chicken drumsticks, family pack",
+     "store": "Aldi",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "French green beans, 1 lb",
+     "store": "Lidl",
+     "price": 2.69
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "apple cider or white vinegar",
+    "garlic",
+    "bay leaves",
+    "black pepper",
+    "brown sugar",
+    "vegetable oil",
+    "white rice"
+   ],
+   "steps": [
+    "Pat 3 lb chicken drumsticks dry. Heat 1 Tbsp oil in a Dutch oven over medium-high and brown them on two sides, about 8 minutes. Pour off the extra fat.",
+    "Add 8 smashed garlic cloves and stir 30 seconds. Add \u00bd cup soy sauce, \u00bd cup vinegar, 1 cup water, 2 Tbsp brown sugar, 3 bay leaves and 1 tsp coarse black pepper. Cover and simmer 25 minutes, turning once. Meanwhile, cook 1\u00bd cups rice.",
+    "Uncover, raise the heat to medium-high and boil 10\u201312 minutes, spooning the sauce over the chicken, until it turns glossy and the drumsticks reach at least 165\u00b0F. Discard the bay leaves.",
+    "Steam 1 lb green beans 4 minutes, then toss with 2 sliced garlic cloves sizzled in a spoonful of fat from the pot. Serve the chicken and beans over rice with plenty of sauce."
+   ]
+  },
+  {
+   "id": "meal-french-onion-smothered-chicken-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "French onion smothered chicken with garlic toast",
+   "serves": 4,
+   "total": 10,
+   "cal": 680,
+   "protein": 67,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Fresh chicken breasts, family pack",
+     "store": "Aldi",
+     "price": 1.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb, or russet potatoes, 5 lb",
+     "store": "Food Lion",
+     "price": 1.99
+    },
+    {
+     "item": "Food Lion chunk or shredded cheese, 6\u20138 oz",
+     "store": "Food Lion",
+     "price": 1.29
+    },
+    {
+     "item": "Stock, broth or gravy, 12\u201332 oz",
+     "store": "Lidl",
+     "price": 1.0
+    },
+    {
+     "item": "Specially Selected French baguette, 14.6 oz",
+     "store": "Aldi",
+     "price": 1.85
+    }
+   ],
+   "pantry": [
+    "butter",
+    "olive oil",
+    "dried thyme",
+    "garlic",
+    "garlic powder",
+    "Worcestershire sauce",
+    "balsamic vinegar",
+    "flour",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Melt 2 Tbsp butter with 1 Tbsp olive oil in an oven-safe skillet over medium. Add 3 large sliced onions and \u00bd tsp salt; cook 25 minutes, stirring often and splashing in water when the pan looks dry, until deep golden. Move to a bowl.",
+    "Slice 1\u00be lb chicken breasts in half horizontally to make thin cutlets. Season with 1 tsp salt, 1 tsp garlic powder, \u00bd tsp pepper and \u00bd tsp thyme. Brown in the same skillet over medium-high, 3 minutes per side, then set aside.",
+    "Return the onions to the pan with 2 minced garlic cloves and 1 Tbsp flour; stir 1 minute. Add 1 cup beef or chicken broth, 2 tsp Worcestershire and 1 tsp balsamic, and simmer 3 minutes until lightly thick.",
+    "Nestle the chicken in the onions, top with 6 oz shredded cheese and bake at 400\u00b0F for 8\u201310 minutes, until bubbly and the chicken reaches 165\u00b0F.",
+    "Toast half the baguette, sliced and brushed with 1 Tbsp melted butter and a pinch of garlic powder, alongside for the last 5 minutes. Use it to scoop up the onion gravy."
+   ]
+  },
+  {
+   "id": "meal-sizzling-shrimp-fajitas-chipotle-crema-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sizzling shrimp fajitas with smoky lime crema",
+   "serves": 4,
+   "total": 17,
+   "cal": 560,
+   "protein": 30,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Food Lion frozen raw shrimp, 16\u201320 ct, 1 lb",
+     "store": "Food Lion",
+     "price": 8.99
+    },
+    {
+     "item": "Green peppers or cucumbers",
+     "store": "Food Lion",
+     "price": 0.69
+    },
+    {
+     "item": "Red onions, 3 lb bag",
+     "store": "Food Lion",
+     "price": 1.39
+    },
+    {
+     "item": "Friendly Farms sour cream, 16 oz",
+     "store": "Aldi",
+     "price": 1.75
+    },
+    {
+     "item": "8 flour tortillas (6-inch)"
+    },
+    {
+     "item": "2 limes"
+    }
+   ],
+   "pantry": [
+    "chili powder",
+    "ground cumin",
+    "smoked paprika",
+    "garlic powder",
+    "dried oregano",
+    "hot sauce",
+    "vegetable oil",
+    "salt"
+   ],
+   "steps": [
+    "Thaw, peel and pat dry 1 lb shrimp. Toss with 1 Tbsp oil, juice of \u00bd lime, 2 tsp chili powder, 1 tsp cumin, 1 tsp smoked paprika, \u00bd tsp garlic powder, \u00bd tsp oregano and \u00be tsp salt.",
+    "Stir together \u00bd cup sour cream, juice of \u00bd lime, 1\u20132 tsp hot sauce, \u00bd tsp smoked paprika and a pinch of salt for the crema.",
+    "Heat 1 Tbsp oil in a cast-iron skillet over high. Cook 3 sliced green peppers and 1 sliced red onion with \u00bd tsp salt for 6\u20137 minutes, until charred at the edges. Move to a platter.",
+    "Add 1 Tbsp oil and the shrimp in one layer; cook about 2 minutes per side until pink, opaque and 145\u00b0F. Squeeze over the second lime, then pile into warm tortillas with the peppers and crema."
+   ]
+  },
+  {
+   "id": "meal-cajun-sausage-cabbage-potato-skillet-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cajun smoked sausage, cabbage & potato skillet",
+   "serves": 5,
+   "total": 14,
+   "cal": 640,
+   "protein": 21,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Johnsonville fully cooked dinner sausage, 12\u201314 oz",
+     "store": "Food Lion",
+     "price": 3.99
+    },
+    {
+     "item": "Green cabbage",
+     "store": "Food Lion",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Yellow onions, 3 lb, or russet potatoes, 5 lb",
+     "store": "Food Lion",
+     "price": 1.99
+    }
+   ],
+   "pantry": [
+    "butter",
+    "vegetable oil",
+    "smoked paprika",
+    "garlic powder",
+    "dried thyme",
+    "cayenne",
+    "garlic",
+    "apple cider vinegar",
+    "grainy or Dijon mustard",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Mix 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp thyme, 1 tsp salt, \u00bd tsp pepper and \u00bc tsp cayenne. Slice 2 packages smoked sausage into coins and brown in 1 Tbsp oil in a large deep skillet over medium-high, 5 minutes. Set aside, leaving the drippings.",
+    "Add 1\u00bd lb russet potatoes in \u00bd-inch cubes and half the spice mix. Cook 10 minutes, turning now and then, until crusty.",
+    "Add 1 Tbsp butter, 1 sliced onion, 3 minced garlic cloves, 2 lb chopped cabbage, the rest of the spices and \u00bc cup water. Cover and cook 8 minutes, then uncover and cook 5 more until the cabbage browns in spots and the potatoes are tender.",
+    "Stir in the sausage, 1 Tbsp mustard and 1 Tbsp cider vinegar and heat until the sausage is steaming hot (160\u00b0F). Taste and add more vinegar or cayenne for punch."
+   ]
+  },
+  {
+   "id": "meal-jerk-pork-chops-pineapple-salsa-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Jerk-spiced pork chops with pineapple salsa & roasted sweet potatoes",
+   "serves": 4,
+   "total": 14,
+   "cal": 660,
+   "protein": 41,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Assorted bone-in pork chops",
+     "store": "Food Lion",
+     "price": 3.29,
+     "unit": "/lb"
+    },
+    {
+     "item": "Whole golden pineapple",
+     "store": "Food Lion",
+     "price": 1.99
+    },
+    {
+     "item": "Sweet potatoes",
+     "store": "Food Lion",
+     "price": 0.59,
+     "unit": "/lb"
+    },
+    {
+     "item": "Red onions, 3 lb bag",
+     "store": "Food Lion",
+     "price": 1.39
+    },
+    {
+     "item": "2 limes"
+    },
+    {
+     "item": "1 small bunch cilantro"
+    }
+   ],
+   "pantry": [
+    "allspice",
+    "dried thyme",
+    "cinnamon",
+    "cayenne",
+    "garlic powder",
+    "brown sugar",
+    "soy sauce",
+    "vegetable oil",
+    "red pepper flakes",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Stir together 1 Tbsp brown sugar, 1 Tbsp soy sauce, 1 Tbsp oil, juice of 1 lime, 1\u00bd tsp allspice, 1 tsp thyme, 1 tsp garlic powder, \u00bd tsp cinnamon, \u00bd tsp cayenne, 1 tsp salt and \u00bd tsp pepper. Rub over 4 bone-in pork chops (about 2\u00bd lb) and let sit 20 minutes, or overnight in the fridge.",
+    "Toss 2 lb sweet potatoes in \u00be-inch cubes with 1 Tbsp oil and \u00be tsp salt. Roast at 425\u00b0F for 25\u201330 minutes, turning once, until browned.",
+    "Dice half the pineapple and mix with \u00bc cup minced red onion, \u00bc cup chopped cilantro, juice of 1 lime, a pinch of red pepper flakes and a pinch of salt.",
+    "Sear the chops in 1 Tbsp oil over medium, 4\u20136 minutes per side, until dark and caramelized and 145\u00b0F inside. Rest 3 minutes, then top with the salsa and serve with the sweet potatoes."
+   ]
+  },
+  {
+   "id": "meal-loaded-broccoli-cheddar-potato-soup-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Loaded broccoli-cheddar potato soup (meatless)",
+   "serves": 5,
+   "total": 8,
+   "cal": 510,
+   "protein": 22,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Russet potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Food Lion chunk or shredded cheese, 6\u20138 oz",
+     "store": "Food Lion",
+     "price": 1.29
+    },
+    {
+     "item": "Stock, broth or gravy, 12\u201332 oz",
+     "store": "Lidl",
+     "price": 1.0
+    }
+   ],
+   "pantry": [
+    "butter",
+    "yellow onion",
+    "garlic",
+    "flour",
+    "milk",
+    "Dijon mustard",
+    "smoked paprika",
+    "hot sauce",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Melt 3 Tbsp butter in a soup pot over medium. Cook 1 diced onion with \u00bd tsp salt for 6 minutes, then add 3 minced garlic cloves and 1 tsp smoked paprika for 1 minute. Stir in \u00bc cup flour and cook 1 minute.",
+    "Whisk in 4 cups vegetable broth, then add 2 lb peeled russet potatoes in \u00bd-inch cubes. Simmer 12 minutes until nearly tender.",
+    "Add 1\u00bc lb broccoli, chopped small, and 2 cups milk. Simmer gently 6\u20138 minutes until the broccoli is tender, then mash some of the potatoes against the pot to thicken.",
+    "Off the heat, stir in 8 oz shredded cheddar a handful at a time, 2 tsp Dijon, 1 tsp hot sauce, 1 tsp salt and \u00bd tsp pepper. Top bowls with a little more cheddar from the second pack and a dusting of paprika."
+   ]
+  },
+  {
+   "id": "meal-greek-sheet-pan-thighs-zucchini-olives-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Greek sheet-pan chicken thighs with zucchini, olives & feta",
+   "serves": 4,
+   "total": 17,
+   "cal": 730,
+   "protein": 56,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Butcher's Specialty boneless skinless chicken thighs",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Zucchini or yellow squash",
+     "store": "Food Lion",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Green peppers or cucumbers",
+     "store": "Food Lion",
+     "price": 0.69
+    },
+    {
+     "item": "Red onions, 3 lb bag",
+     "store": "Food Lion",
+     "price": 1.39
+    },
+    {
+     "item": "Pitted Kalamata olives, 5.6 oz",
+     "store": "Lidl",
+     "price": 1.79
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "4 oz feta"
+    },
+    {
+     "item": "4 pitas"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "red wine vinegar",
+    "dried oregano",
+    "garlic",
+    "garlic powder",
+    "Dijon mustard",
+    "red pepper flakes",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Whisk \u00bc cup olive oil, juice and zest of 1 lemon, 1 Tbsp red wine vinegar, 1 Tbsp oregano, 4 minced garlic cloves, 2 tsp Dijon, 1\u00bd tsp salt, \u00bd tsp pepper and \u00bc tsp red pepper flakes. Save 2 Tbsp for serving.",
+    "Toss 2 lb chicken thighs with half the remaining marinade and let sit 20 minutes while the oven heats to 450\u00b0F.",
+    "Toss 1\u00bd lb zucchini in thick half-moons, 2 chopped green peppers and 1 red onion in wedges with the rest of the marinade. Spread over two sheet pans with the thighs and roast 22\u201325 minutes, until charred at the edges and the chicken reaches 165\u00b0F.",
+    "Scatter on \u00bd cup Kalamata olives and the crumbled feta, drizzle with the saved marinade and serve with warm pitas."
+   ]
+  },
+  {
+   "id": "meal-petite-beef-tender-balsamic-brussels-mash-dec16",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlic-butter petite beef tender with balsamic Brussels sprouts & sour cream mash",
+   "serves": 5,
+   "total": 25,
+   "cal": 740,
+   "protein": 49,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Morton's of Omaha petite beef tender, garlic or steakhouse",
+     "store": "Aldi",
+     "price": 6.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Brussels sprouts, 1 lb",
+     "store": "Aldi",
+     "price": 1.99
+    },
+    {
+     "item": "Russet potatoes, 10 lb bag",
+     "store": "Aldi",
+     "price": 3.49
+    },
+    {
+     "item": "Countryside Creamery butter quarters, 1 lb",
+     "store": "Aldi",
+     "price": 1.99
+    },
+    {
+     "item": "Friendly Farms sour cream, 16 oz",
+     "store": "Aldi",
+     "price": 1.75
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "dried thyme or rosemary",
+    "balsamic vinegar",
+    "honey",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Boil 2\u00bd lb peeled, cubed russet potatoes in salted water for 15 minutes until tender. Drain and mash with 3 Tbsp butter, \u00bd cup sour cream, \u00be tsp salt and a splash of cooking water.",
+    "Halve 2 lb Brussels sprouts and toss with 2 Tbsp olive oil, \u00be tsp salt and \u00bd tsp pepper. Roast cut side down at 425\u00b0F for 20\u201322 minutes, then toss with 1 Tbsp balsamic and 1 Tbsp honey.",
+    "Pat dry 2 lb petite beef tenders (they come seasoned, so just add pepper). Sear in 1 Tbsp oil in an oven-safe skillet over medium-high, 2 minutes per side.",
+    "Add 2 Tbsp butter, 3 smashed garlic cloves and \u00bd tsp thyme, spoon the butter over the meat, then roast in the 425\u00b0F oven 8\u201312 minutes to 145\u00b0F. Rest at least 3 minutes, slice across the grain and pour the pan butter over the top."
+   ]
+  },
+  {
+   "id": "meal-shrimp-scampi-linguine-broccoli-dec20",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlicky shrimp scampi pasta with roasted broccoli",
+   "serves": 5,
+   "total": 21,
+   "cal": 680,
+   "protein": 42,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket large cleaned shrimp, 2 lb bag",
+     "store": "ShopRite",
+     "price": 11.98
+    },
+    {
+     "item": "Colavita imported pasta",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Hotel Bar, Keller's or Breakstone's butter quarters",
+     "store": "ShopRite",
+     "price": 2.49
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "2 lemons"
+    },
+    {
+     "item": "1 small bunch parsley"
+    },
+    {
+     "item": "1 small tub grated Parmesan"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "red pepper flakes",
+    "chicken broth or dry white wine",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Thaw 1\u00bd lb shrimp and pat very dry; season with \u00be tsp salt, \u00bd tsp pepper and the zest of 1 lemon. Toss 1 lb broccoli florets with 1 Tbsp olive oil and \u00bd tsp salt and roast at 425\u00b0F for 15\u201318 minutes until crisp at the edges.",
+    "Boil 1 lb pasta in salted water until just shy of tender. Save 1 cup of the pasta water before draining.",
+    "In a large skillet, melt 2 Tbsp butter with 1 Tbsp olive oil over medium-high. Sear the shrimp in batches, about 1\u00bd minutes per side, until pink, opaque and 145\u00b0F. Set aside.",
+    "Lower the heat to medium and add 2 Tbsp butter, 6 sliced garlic cloves and \u00bd tsp red pepper flakes for 1 minute. Add \u00bd cup broth or wine and the juice of 2 lemons, and simmer 3 minutes.",
+    "Toss in the pasta, 2 Tbsp butter and \u00bd cup pasta water until glossy. Fold in the shrimp, broccoli, \u00bd cup Parmesan and \u00bc cup chopped parsley."
+   ]
+  },
+  {
+   "id": "meal-italian-sausage-stuffed-shells-dec20",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Italian sausage stuffed shells in garlicky tomato sauce",
+   "serves": 6,
+   "total": 13,
+   "cal": 690,
+   "protein": 36,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Barilla jumbo shells, manicotti or wavy lasagna",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Bowl & Basket Italian sausage, family pack",
+     "store": "ShopRite",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Galbani ricotta",
+     "store": "ShopRite",
+     "price": 3.99
+    },
+    {
+     "item": "Galbani mozzarella",
+     "store": "ShopRite",
+     "price": 2.99
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "Italian seasoning",
+    "fennel seed",
+    "red pepper flakes",
+    "sugar",
+    "egg",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Boil 1 box jumbo shells in salted water 2 minutes less than the box says; drain and spread on an oiled tray. Heat the oven to 375\u00b0F.",
+    "Simmer 1 Tbsp olive oil, 4 sliced garlic cloves and \u00bc tsp red pepper flakes for 1 minute. Add a 28 oz can of tomatoes, crushed, with 1 tsp Italian seasoning, \u00bd tsp sugar and \u00be tsp salt, and cook 15 minutes.",
+    "Remove 1 lb Italian sausage from its casings and brown with \u00bd tsp fennel seed, breaking it up, until 160\u00b0F, about 8 minutes. Drain and cool slightly.",
+    "Mix the sausage with 15 oz ricotta, 1 cup shredded mozzarella, 1 egg, 1 tsp Italian seasoning, \u00bd tsp salt and \u00bc tsp pepper. Spoon into the shells.",
+    "Spread half the sauce in a 9x13 dish, add the shells, then top with the rest of the sauce and 1 cup mozzarella. Cover and bake 25 minutes, uncover and bake 10 more until bubbling and 165\u00b0F in the center."
+   ]
+  },
+  {
+   "id": "meal-weeknight-butter-chicken-dec20",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Weeknight butter chicken over rice",
+   "serves": 5,
+   "total": 12,
+   "cal": 680,
+   "protein": 48,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket boneless chicken breast",
+     "store": "ShopRite",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Tuttorosso canned tomatoes",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Hotel Bar, Keller's or Breakstone's butter quarters",
+     "store": "ShopRite",
+     "price": 2.49
+    },
+    {
+     "item": "1 small knob fresh ginger"
+    },
+    {
+     "item": "\u00bd pint heavy cream"
+    }
+   ],
+   "pantry": [
+    "yellow onion",
+    "garlic",
+    "garam masala or curry powder",
+    "ground cumin",
+    "smoked paprika",
+    "cayenne",
+    "sugar",
+    "lemon juice or vinegar",
+    "salt",
+    "white rice"
+   ],
+   "steps": [
+    "Cut 2 lb chicken breast into 1-inch pieces and toss with 1 Tbsp lemon juice, 1 Tbsp garam masala, 1 tsp cumin, 1 tsp smoked paprika and 1\u00bd tsp salt. Let sit 15 minutes while you start 1\u00bd cups rice.",
+    "Melt 2 Tbsp butter in a large deep skillet over medium-high. Brown the chicken in two batches, about 3 minutes each, and set aside.",
+    "Add 1 Tbsp butter and 1 finely diced onion and cook 6 minutes. Stir in 5 minced garlic cloves, 1 Tbsp grated ginger, 2 tsp garam masala and \u00bc tsp cayenne for 1 minute, then add a 28 oz can of tomatoes, 1 tsp sugar and \u00bd tsp salt. Simmer 12 minutes, crushing the tomatoes, then blend if you like it smooth.",
+    "Stir in \u00be cup cream, 2 Tbsp butter and the chicken with its juices. Simmer gently 5\u20136 minutes until the chicken reaches 165\u00b0F and the sauce is silky. Serve over rice."
+   ]
+  },
+  {
+   "id": "meal-garlic-herb-pork-loin-cranberry-mustard-dec20",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlic-herb pork loin with cranberry-mustard sauce & crispy potatoes",
+   "serves": 6,
+   "total": 12,
+   "cal": 700,
+   "protein": 55,
+   "week": "2026-12-16",
+   "ingredients": [
+    {
+     "item": "Whole boneless pork loin",
+     "store": "ShopRite",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Fresh cranberries, 12 oz bag",
+     "store": "ShopRite",
+     "price": 1.49
+    },
+    {
+     "item": "Bowl & Basket russet potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "dried rosemary",
+    "dried thyme",
+    "Dijon mustard",
+    "brown sugar",
+    "apple cider vinegar",
+    "garlic powder",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Cut a 3 lb piece from the pork loin and freeze the rest. Mix 1 Tbsp olive oil, 1 Tbsp Dijon, 4 minced garlic cloves, 2 tsp rosemary, 1 tsp thyme, 2 tsp salt and 1 tsp pepper and rub it all over. Heat the oven to 400\u00b0F.",
+    "Toss 3 lb russet potatoes in 1-inch chunks with 2 Tbsp oil, 1 tsp garlic powder and 1 tsp salt on a sheet pan. Roast the potatoes and the pork (fat side up, in its own pan) for 45\u201360 minutes, turning the potatoes once, until the pork reaches 145\u00b0F. Rest the pork 10 minutes.",
+    "Meanwhile, simmer 12 oz cranberries, \u00bd cup brown sugar, \u00bd cup water and 1 Tbsp cider vinegar 10 minutes until thick. Stir in 1 Tbsp Dijon and a pinch of salt.",
+    "Toss 1\u00bd lb broccoli florets with 1 Tbsp oil and \u00bd tsp salt and roast for the last 15 minutes. Slice the pork and spoon the warm cranberry-mustard sauce over the top."
+   ]
+  },
+  {
    "id": "meal-garlic-ginger-chicken-broccoli-bowls-dec13",
    "kind": "meal",
    "type": "Dinner",
