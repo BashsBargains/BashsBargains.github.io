@@ -1,6 +1,149 @@
 {
- "updated": 1797417490121,
+ "updated": 1797460441466,
  "deals": [
+  {
+   "id": "web-toniebox-2-disney-bundle-20261216",
+   "item": "Toniebox 2 Disney Bundle (Game Controller + Pooh, Mickey & Minnie Tonies)",
+   "store": "Sam's Club",
+   "price": 99,
+   "was": 169,
+   "notes": "Online at SamsClub.com with free club pickup; sale runs through Dec 21.",
+   "at": 1797460200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/toniebox/",
+   "url": "https://www.samsclub.com/ip/Toniebox-2-Bundle-with-Game-Controller-3-Disney-Tonie-Characters-Pooh-Mickey-and-Minnie/20724523236",
+   "expires": 1797915600000
+  },
+  {
+   "id": "web-hollister-jeans-clearance-20261216",
+   "item": "Hollister Men's & Women's Jeans (sale styles)",
+   "store": "Hollister",
+   "price": 14.99,
+   "was": 49.95,
+   "notes": "Women's bootcut jeans from $14.99, men's baggy styles from $16.99; sizes selling fast.",
+   "at": 1797456600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hollister-jeans/"
+  },
+  {
+   "id": "web-squishmallows-toddler-slippers-20261216",
+   "item": "Squishmallows Toddler Slippers",
+   "store": "Walmart",
+   "price": 5,
+   "was": 16.98,
+   "notes": "Select styles on Walmart.com; popular sizes are selling out.",
+   "at": 1797454500000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/squishmallow-slippers/"
+  },
+  {
+   "id": "web-monopoly-harry-potter-20261216",
+   "item": "Monopoly: Harry Potter Edition Board Game",
+   "store": "Walmart",
+   "price": 17.64,
+   "was": 49.99,
+   "notes": "About 65% off on Walmart.com, a fun family game night gift.",
+   "at": 1797449220000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/monopoly-harry-potter-board-game-just-17-64-on-walmart-com-reg-50/"
+  },
+  {
+   "id": "web-highlights-puzzle-challenge-20261216",
+   "item": "Highlights Ultimate Puzzle Challenge Book",
+   "store": "Amazon",
+   "price": 6.23,
+   "was": 12.99,
+   "notes": "Buy 2 and get 50% off one, about $4.60 each. Nice screen-free stocking stuffer.",
+   "at": 1797448800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/highlights-ultimate-puzzle-challenge/",
+   "url": "https://www.amazon.com/dp/1684372615"
+  },
+  {
+   "id": "web-shark-speedstyle-dryer-20261216",
+   "item": "Shark SpeedStyle High-Velocity Hair Dryer (HD301)",
+   "store": "Amazon",
+   "price": 99,
+   "was": 199.99,
+   "notes": "Half off, ships free. A solid last-minute gift.",
+   "at": 1797448500000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/shark-speedstyle-hair-dryer/",
+   "url": "https://www.amazon.com/dp/B0DGQR6KRT"
+  },
+  {
+   "id": "web-first-aid-beauty-cleanser-20261216",
+   "item": "First Aid Beauty Pure Skin Face Cleanser",
+   "store": "Amazon",
+   "price": 9,
+   "was": 29,
+   "notes": "Clip the 35% off coupon and choose Subscribe & Save (5%) to get $9; $7.50 at the 15% S&S tier.",
+   "at": 1797447240000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/first-aid-beauty-face-cleanser/",
+   "url": "https://www.amazon.com/dp/B0H9BYVTHZ"
+  },
+  {
+   "id": "web-homedics-cool-mist-humidifier-20261216",
+   "item": "HoMedics Ultrasonic Top-Fill 1-Gal Cool Mist Humidifier",
+   "store": "QVC",
+   "price": 32.48,
+   "was": 59,
+   "notes": "Final price uses code HOLIDAY20 ($20 off $40+, new QVC customers only). Good for dry winter air. Through Dec 20.",
+   "at": 1797446700000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/homedics-humidifier/",
+   "url": "https://www.qvc.com/p/homedics-ultrasonic-top-fill-1-gal-cool-mist-humidifier/V94110",
+   "expires": 1797829200000
+  },
+  {
+   "id": "web-goldfish-cheddar-carton-20261216",
+   "item": "Goldfish Cheddar Crackers 27.3-oz Carton",
+   "store": "Amazon",
+   "price": 3.73,
+   "was": 9.48,
+   "notes": "Clip the 40% off Subscribe & Save coupon and check out with Subscribe & Save. Coupon may not show for every account.",
+   "at": 1797441600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/goldfish-crackers/",
+   "url": "https://www.amazon.com/dp/B0BZB51C1R"
+  },
+  {
+   "id": "web-listerine-freshburst-1l-20261216",
+   "item": "Listerine Freshburst Antiseptic Mouthwash 33.8 oz",
+   "store": "Amazon",
+   "price": 3.84,
+   "was": 9.37,
+   "notes": "Clip the 40% off coupon and use Subscribe & Save (5%); about $3.14 at 15% S&S.",
+   "at": 1797441120000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/listerine-mouthwash/",
+   "url": "https://www.amazon.com/dp/B005IHSKYS"
+  },
+  {
+   "id": "web-melissa-doug-vending-machine-20261216",
+   "item": "Melissa & Doug Sort, Stock & Select Wooden Vending Machine Playset",
+   "store": "Amazon",
+   "price": 26.39,
+   "was": 87.99,
+   "notes": "About 70% off a popular pretend-play toy, a great holiday gift for little ones.",
+   "at": 1797434640000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/melissa-and-doug-sort-stock-select/",
+   "url": "https://www.amazon.com/dp/B0CLM4KL2Q"
+  },
+  {
+   "id": "web-medicube-pdrn-leave-in-20261216",
+   "item": "medicube PDRN Leave-in Conditioner Spray",
+   "store": "Amazon",
+   "price": 11.47,
+   "was": 22.9,
+   "notes": "Clip the 10% off promo and choose Subscribe & Save (15%). Over 30K sold last month.",
+   "at": 1797433020000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/medicube-pdrn-leave-in-conditioner-spray/",
+   "url": "https://www.amazon.com/dp/B0H8FC5TZ6"
+  },
   {
    "id": "web-acer-nitro-v16-rtx5060-20261216",
    "item": "Acer Nitro V 16\" 165Hz Gaming Laptop (Core 7 240H, RTX 5060, 16GB, 512GB)",
@@ -25,28 +168,6 @@
    "src": "Target clearance",
    "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
    "url": "https://www.target.com/p/women-s-low-rise-pull-on-shorts-wild-fable/-/A-94978091"
-  },
-  {
-   "id": "web-mossy-oak-d2-pocket-knife-20261216",
-   "item": "Mossy Oak 3\" D2 Steel Folding Pocket Knife (Orange)",
-   "store": "Walmart",
-   "price": 9.39,
-   "was": 17,
-   "notes": "About 45% off; free shipping on $35+.",
-   "at": 1797414720000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20538066-9-39-fs-walmart-by-great-star-mossy-oak-folding-pocket-knife-3-d2-steel-blade-crossbar-lock-lightweight-edc-knife-with-pocket-clip"
-  },
-  {
-   "id": "web-days-gone-ps4-bestbuy-20261216",
-   "item": "Days Gone (PS4)",
-   "store": "Best Buy",
-   "price": 19.99,
-   "was": 40,
-   "notes": "Half off with free shipping; Amazon matching.",
-   "at": 1797408720000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20537205-days-gone-ps4-19-99-amazon-best-buy"
   },
   {
    "id": "web-lego-at-st-endor-75424-20261216",
@@ -91,18 +212,6 @@
    "at": 1797402000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20533671-star-wars-men-s-and-big-men-s-the-mandalorian-mando-landscape-graphic-button-up-shirt-5-30"
-  },
-  {
-   "id": "web-gta-v-ps5-bestbuy-20261216",
-   "item": "Grand Theft Auto V (PS5)",
-   "store": "Best Buy",
-   "price": 9.99,
-   "was": 20,
-   "notes": "Half price; listed as a one-day price for Dec 16. Free shipping.",
-   "at": 1797400800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20540655-grand-theft-auto-v-playstation-5-9-99-best-buy",
-   "expires": 1797483600000
   },
   {
    "id": "web-chernobyl-4k-bluray-20261216",
@@ -226,28 +335,6 @@
    "srcUrl": "https://slickdeals.net/f/20539536-34-97-bosch-pro-gll50-20-self-leveling-cross-line-laser-at-amazon"
   },
   {
-   "id": "web-energy-speaker-system-adorama-20261216",
-   "item": "Energy Connoisseur 5.1 Speaker Package (2x CF-30, CC-5, 2x CB-5, ESW-C8 sub)",
-   "store": "Adorama",
-   "price": 279,
-   "was": 1280,
-   "notes": "Full home theater speaker set about 78% off; free shipping.",
-   "at": 1797382020000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20539056-energy-speakers-2x-cf-30-floors-cc-5-center-2x-cb-5-bookshelf-esw-c8-sub-279-free-s-h"
-  },
-  {
-   "id": "web-toddler-halloween-graphic-tees-20261216",
-   "item": "Toddler Halloween Graphic Tees (Spider-Man, Bluey, Mickey & more)",
-   "store": "Walmart",
-   "price": 2.07,
-   "was": 6.98,
-   "notes": "Post-season clearance from about $2.",
-   "at": 1797381960000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20533854-toddler-halloween-crewneck-graphic-t-shirt-disney-marvel-bluey-hello-kitty-more-2-07"
-  },
-  {
    "id": "web-niloine-cropped-shacket-20261215",
    "item": "NILOINE Women's Cropped Shacket",
    "store": "Amazon",
@@ -305,17 +392,6 @@
    "at": 1797351660000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20536860-minthouz-12-in-1-usb-c-docking-station-w-triple-4k-display-100w-pd-gigabit-ethernet-27-29-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-thermalright-mjolnir-360-cooler-20261215",
-   "item": "Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler w/ 3.5\" LCD",
-   "store": "Amazon",
-   "price": 42.99,
-   "was": 86,
-   "notes": "Half off, reported as lowest price yet. Ships free.",
-   "at": 1797349680000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20536617-thermalright-mjolnir-vision-360-argb-white-cpu-water-cooler-42-99-lowest-price-ever-3-5-lcd"
   },
   {
    "id": "web-hp-quidditch-champions-deluxe-xsx-20261215",
@@ -410,159 +486,6 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/amazon-slipper-boots/",
    "url": "https://www.amazon.com/dp/B08C725R8D"
-  },
-  {
-   "id": "web-voxor-plush-bath-pillow-20261214",
-   "item": "VOXOR Plush Bath Pillow",
-   "store": "Amazon",
-   "price": 16.74,
-   "was": 27.98,
-   "notes": "Promo code TGF5AI4Q at checkout.",
-   "at": 1797284400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/bath-tub-pillow/",
-   "url": "https://www.amazon.com/dp/B0FWWBX4MD"
-  },
-  {
-   "id": "web-celebrity-pink-ankle-booties-20261214",
-   "item": "Celebrity Pink Women's Ankle Booties (Black)",
-   "store": "Walmart",
-   "price": 7.2,
-   "was": 40,
-   "notes": "Walmart.com price; sizes vary.",
-   "at": 1797283800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/celebrity-pink-booties/"
-  },
-  {
-   "id": "web-yoolife-initial-crossbody-20261214",
-   "item": "YOOLIFE Initial Crossbody Bag",
-   "store": "Amazon",
-   "price": 5.99,
-   "was": 19.99,
-   "notes": "Promo code MC9CVVNK makes any style $5.99; through Dec 23.",
-   "at": 1797283200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-crossbody-bag/",
-   "url": "https://www.amazon.com/dp/B0CSY8NF87",
-   "expires": 1798088400000
-  },
-  {
-   "id": "web-kindle-colorsoft-16gb-20261214",
-   "item": "Amazon Kindle Colorsoft 16GB",
-   "store": "Amazon",
-   "price": 169.99,
-   "was": 289.99,
-   "notes": "No code needed; ships free.",
-   "at": 1797279600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-kindle-colorsoft/",
-   "url": "https://www.amazon.com/dp/B0CGVSKR1G"
-  },
-  {
-   "id": "web-battlefield-6-xsx-bjs-20261214",
-   "item": "Battlefield 6 (Xbox Series X)",
-   "store": "BJ's",
-   "price": 9.98,
-   "was": 35,
-   "notes": "BJ's members only; ships free.",
-   "at": 1797279000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20530323-battlefield-6-xbox-series-x-physical-9-98-free-shipping-at-bj-s-members"
-  },
-  {
-   "id": "web-polrai-magnetic-cup-holder-2pk-20261214",
-   "item": "POLRAI Magnetic Cup Holder 2-Pack",
-   "store": "Amazon",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "Promo code OVHIR1G2 at checkout.",
-   "at": 1797278700000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/magnetic-cup-holder/",
-   "url": "https://www.amazon.com/dp/B0DSVVGZY7"
-  },
-  {
-   "id": "web-sevenat-kids-instant-camera-20261214",
-   "item": "Sevenat Kids Instant Print 1080P Camera (Pink)",
-   "store": "Amazon",
-   "price": 14.99,
-   "was": 39.99,
-   "notes": "Promo code OHGBTB07, pink only; code ends Dec 22.",
-   "at": 1797276600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/kids-instant-print-camera/",
-   "url": "https://www.amazon.com/dp/B0HJFZWSN2",
-   "expires": 1798002000000
-  },
-  {
-   "id": "web-astercook-24pc-silverware-20261214",
-   "item": "Astercook 24-Piece Black Silverware Set",
-   "store": "Amazon",
-   "price": 12.98,
-   "was": 25.97,
-   "notes": "Promo code 4GMZ5XGT; through Dec 20.",
-   "at": 1797276000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/astercook-silverware/",
-   "url": "https://www.amazon.com/dp/B0DRPD81K1",
-   "expires": 1797829200000
-  },
-  {
-   "id": "web-coast-qb2r-utility-light-20261214",
-   "item": "Coast QB2R 2000-Lumen Rechargeable Utility Light (Model 31659)",
-   "store": "Home Depot",
-   "price": 14.88,
-   "was": 40,
-   "notes": "Online price with free shipping or store pickup where stocked.",
-   "at": 1797260400000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20528952-14-88-fs-hd-coast-qb2r-2000-lumen-bilingual-voice-control-rechargeable-freestanding-compact-utility-light-w-magnet"
-  },
-  {
-   "id": "web-free-assembly-mens-ranch-jacket-20261214",
-   "item": "Free Assembly Men's Cotton Ranch Jacket",
-   "store": "Walmart",
-   "price": 15,
-   "was": 35,
-   "notes": "Walmart.com; limited sizes in some colors.",
-   "at": 1797258840000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20528841-free-assembly-men-s-cotton-ranch-jacket-with-long-sleeves-15"
-  },
-  {
-   "id": "web-rdr2-ps4-xbox-walmart-20261214",
-   "item": "Red Dead Redemption 2 (PS4 or Xbox One)",
-   "store": "Walmart",
-   "price": 14.97,
-   "was": 36,
-   "notes": "Walmart.com price for either console version.",
-   "at": 1797254760000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20528592-red-dead-redemption-2-ps4-xbox-one-14-97"
-  },
-  {
-   "id": "web-blue-diamond-10qt-air-fryer-20261214",
-   "item": "Blue Diamond 10-Quart Ceramic Nonstick Air Fryer",
-   "store": "Walmart",
-   "price": 39.97,
-   "was": 130,
-   "notes": "Ships free on Walmart.com; may sell out quickly.",
-   "at": 1797252900000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/blue-diamond-air-fryer/"
-  },
-  {
-   "id": "web-rubbermaid-30pc-easy-store-20261214",
-   "item": "Rubbermaid 30pc Easy Store Food Storage Container Set (Moss Green)",
-   "store": "Target",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "On Target clearance online; half off while it lasts.",
-   "at": 1797244663116,
-   "src": "Target",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
   }
  ]
 }
