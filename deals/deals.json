@@ -1,6 +1,19 @@
 {
- "updated": 1797460441466,
+ "updated": 1797460540647,
  "deals": [
+  {
+   "id": "web-bose-qc-sc-headphones-costco-20261216",
+   "item": "Bose QuietComfort SC Noise Cancelling Headphones",
+   "store": "Costco",
+   "price": 179.99,
+   "was": 319.99,
+   "notes": "$140 off in Costco's holiday savings (membership required), through Dec 20. Black or Blue Dusk.",
+   "at": 1797460540647,
+   "src": "Costco Hot Buys",
+   "srcUrl": "https://www.costco.com/warehouse-hot-buys.html",
+   "url": "https://www.costco.com/p/-/4201038052",
+   "expires": 1797829200000
+  },
   {
    "id": "web-toniebox-2-disney-bundle-20261216",
    "item": "Toniebox 2 Disney Bundle (Game Controller + Pooh, Mickey & Minnie Tonies)",
