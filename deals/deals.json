@@ -1,6 +1,31 @@
 {
- "updated": 1797503889325,
+ "updated": 1797503957466,
  "deals": [
+  {
+   "id": "web-shokz-opendots-one-20261217",
+   "item": "Shokz OpenDots ONE Open-Ear Clip-On Wireless Earbuds",
+   "store": "Best Buy",
+   "price": 99.99,
+   "was": 199.99,
+   "notes": "Best Buy Deal of the Day, today only. Open-ear design lets you hear traffic and conversation.",
+   "at": 1797503957466,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/shokz-opendots-one-open-ear-clip-on-true-wireless-bluetooth-earbuds-midnight-blue/J3GWHQKJWR/sku/6687759",
+   "expires": 1797573600000
+  },
+  {
+   "id": "web-rubbermaid-30pc-easy-store-20261217",
+   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Target clearance; half off while it lasts. Handy for holiday leftovers.",
+   "at": 1797503957466,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-swanson-chicken-bone-broth-12pk-20261217",
    "item": "Swanson Chicken Bone Broth 32 oz, 12-Pack",
