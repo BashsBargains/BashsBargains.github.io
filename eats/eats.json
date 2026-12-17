@@ -1,12 +1,106 @@
 {
- "updated": 1797246179191,
+ "updated": 1797505047798,
  "deals": [
+  {
+   "id": "krispy-kreme-holiday-sweater-dec-18-2026",
+   "chain": "Krispy Kreme",
+   "cat": "Breakfast",
+   "offer": "Free doughnut when you wear a holiday sweater on Friday, Dec 18",
+   "how": "Friday, Dec 18 only. Wear a holiday sweater to a participating Krispy Kreme shop and get one free Original Glazed or Classic Assorted Ring doughnut. Call ahead to make sure your shop is taking part.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Just wear your holiday sweater.",
+   "start": "2026-12-18",
+   "ends": "2026-12-18",
+   "link": "https://www.krispykreme.com/offers",
+   "linkText": "Go to Krispy Kreme's offers",
+   "official": false,
+   "src": "Daily Voice",
+   "srcUrl": "https://dailyvoice.com/article/get-free-krispy-kreme-doughnuts-1-dozens-during-holidays-heres-how/",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "dunkin-free-tote-dec-18-2026",
+   "chain": "Dunkin'",
+   "cat": "Breakfast",
+   "offer": "Free holiday tote bag with 6 or more donuts on Friday, Dec 18",
+   "how": "Friday, Dec 18 only. Buy six or more donuts and get a free Dunkin' tote bag (there are three designs). While supplies last at participating locations, so go early.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Ask for the free tote when you buy 6 or more donuts.",
+   "start": "2026-12-18",
+   "ends": "2026-12-18",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
+   "linkText": "See Dunkin's deal",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "bww-bogo-boneless-thursday",
+   "chain": "Buffalo Wild Wings",
+   "cat": "Chicken",
+   "offer": "Buy one, get one free boneless wings on Thursdays",
+   "how": "Thursdays. Buy an order of boneless wings and get one of equal or lesser value free. Dine in, or order takeout or delivery on the Buffalo Wild Wings website or app. Not on third-party delivery apps. One per customer; can't be combined with other offers. Limited time, participating locations.",
+   "where": [
+    "In store",
+    "Pickup",
+    "Delivery",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the Thursday BOGO boneless wings.",
+   "repeat": "Every Thursday",
+   "link": "https://www.buffalowildwings.com/bogo-days/",
+   "linkText": "See Buffalo Wild Wings' BOGO days",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "papa-johns-papa-pairings-699",
+   "chain": "Papa John's",
+   "cat": "Pizza",
+   "offer": "Papa Pairings: pick 2 or more items from $6.99 each",
+   "how": "Choose two or more items from the Papa Pairings list, starting at $6.99 each. Limited time. Items, prices and participation vary by location, and delivery fees may apply. Can't be combined with other coupons.",
+   "where": [
+    "Pickup",
+    "Delivery",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Pick Papa Pairings on Papa John's website or app.",
+   "link": "https://www.papajohns.com/specials/",
+   "linkText": "See Papa John's specials",
+   "official": true,
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "mcdonalds-5-mcchicken-meal-deal",
+   "chain": "McDonald's",
+   "cat": "Burgers",
+   "offer": "$5 McChicken or $6 McDouble Meal Deal",
+   "how": "Get a McChicken ($5) or McDouble ($6) with 4-piece McNuggets, small fries and a small drink. Price and participation vary by location, and prices may be higher on McDelivery.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the $5 McChicken Meal Deal or $6 McDouble Meal Deal.",
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
+   "linkText": "See McDonald's deals",
+   "official": true,
+   "checked": "2026-12-17"
+  },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
    "chain": "McDonald's",
    "cat": "Breakfast",
    "offer": "$2 breakfast sandwich once a week in the app",
-   "how": "Through Dec 31. MyMcDonald's Rewards members can get an Egg McMuffin, Sausage, Egg & Cheese McGriddles, Bacon, Egg & Cheese Biscuit or another listed sandwich for $2, once a week, in the app. Not on delivery. Participating locations.",
+   "how": "Through Mar 31, 2027. MyMcDonald's Rewards members can get an Egg McMuffin, Sausage, Egg & Cheese McGriddles, Bacon, Egg & Cheese Biscuit or another listed sandwich for $2, once a week, in the app. Not on delivery. Participating locations.",
    "where": [
     "App",
     "In store",
@@ -15,11 +109,11 @@
    "code": "",
    "ask": "No code. Add the $2 Breakfast Sandwich deal in the McDonald's app's Deals section.",
    "repeat": "Once a week",
-   "ends": "2026-12-31",
+   "ends": "2027-03-31",
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "dunkin-free-donut-dec-21-2026",
@@ -39,7 +133,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -61,7 +155,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -78,7 +172,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -96,7 +190,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "outback-kids-eat-free",
@@ -115,7 +209,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -132,7 +226,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "id": "outback-tuesday-tails",
@@ -149,7 +243,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "id": "shake-shack-shack-sundays-2026",
@@ -171,7 +265,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -190,7 +284,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -208,7 +302,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -226,14 +320,14 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
    "chain": "McDonald's",
    "cat": "Burgers",
    "offer": "Free medium fries once a week with a $1 app purchase",
-   "how": "Through Dec 31. Opt in to MyMcDonald's Rewards and get free medium fries with any $1+ purchase in the app, once per week. Not on McDelivery. Participating locations.",
+   "how": "Through Mar 31, 2027. Opt in to MyMcDonald's Rewards and get free medium fries with any $1+ purchase in the app, once per week. Not on McDelivery. Participating locations.",
    "where": [
     "App",
     "In store",
@@ -241,19 +335,19 @@
    ],
    "code": "",
    "ask": "No code. Add the free fries deal in the McDonald's app's Deals section.",
-   "ends": "2026-12-31",
+   "ends": "2027-03-31",
    "repeat": "Once a week",
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
    "chain": "Dunkin'",
    "cat": "Breakfast",
    "offer": "$6 Meal Deal: bacon, egg & cheese, hash browns and a medium coffee",
-   "how": "Through the end of the year, get a Bacon, Egg and Cheese sandwich, hash browns and a medium hot or iced coffee for $6 at participating Dunkin' locations. No substitutions.",
+   "how": "Continuing into 2027: get a Bacon, Egg and Cheese sandwich, hash browns and a medium hot or iced coffee for $6 at participating Dunkin' locations. No substitutions.",
    "where": [
     "In store",
     "Pickup",
@@ -261,11 +355,10 @@
    ],
    "code": "",
    "ask": "No code. Just ask for the $6 Meal Deal.",
-   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-14",
-   "ends": "2026-12-31"
+   "checked": "2026-12-17"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -284,7 +377,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -304,27 +397,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
-   "srcDate": "Oct 2026"
-  },
-  {
-   "id": "margaritas-tacos-lansdale",
-   "chain": "Margaritas Mexican Restaurant",
-   "cat": "Mexican",
-   "offer": "All-you-can-eat tacos for $9.99",
-   "how": "Every Tuesday you can eat as many tacos as you want for $9.99. Dine-in only.",
-   "where": [
-    "In store"
-   ],
-   "repeat": "Every Tuesday",
-   "city": "Lansdale",
-   "addr": "1650 Sumneytown Pike",
-   "zip": "19446",
-   "link": "https://margs.com/locations/margaritas-mexican-food-restaurant-pa/lansdale/",
-   "linkText": "See Margaritas' specials",
-   "official": true,
-   "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -332,7 +405,7 @@
    "chain": "KC's Alley",
    "cat": "Burgers",
    "offer": "$10 burgers on Mondays",
-   "how": "Burgers are $10 all day on Mondays. Dine-in only.",
+   "how": "Burgers are $10 all day on Mondays. Dine-in only. Their calendar also lists $1 wings on Thursdays, 6–9pm, and kids eat free on Tuesdays. Ask them for the kids' deal rules.",
    "where": [
     "In store"
    ],
@@ -340,11 +413,11 @@
    "city": "Ambler",
    "addr": "10 West Butler Ave",
    "zip": "19002",
-   "link": "https://kc-alley.com/philadelphia-ambler-kc-s-alley-happy-hours-specials",
+   "link": "https://kc-alley.com/ambler-montgomery-county-kc-s-alley-happy-hours-specials",
    "linkText": "See KC's Alley's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -364,7 +437,7 @@
    "linkText": "See Drake Tavern's Burger Night",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -384,7 +457,7 @@
    "linkText": "See Drake Tavern's Taco Tuesday",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -404,7 +477,7 @@
    "linkText": "See Kabuto's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -424,7 +497,7 @@
    "linkText": "See Southern Cross Kitchen's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -444,7 +517,7 @@
    "linkText": "See NaBrasa's pricing",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -464,7 +537,7 @@
    "linkText": "See Al Pastor's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -480,11 +553,11 @@
    "city": "Exton",
    "addr": "286 Main Street",
    "zip": "19341",
-   "link": "https://www.appetitesonmain.com/daily-specials",
+   "link": "https://appetitesonmain.com/menu/daily-specials",
    "linkText": "See Appetites on Main's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -502,11 +575,11 @@
    "city": "Collegeville",
    "addr": "222 East Main Street",
    "zip": "19426",
-   "link": "https://www.pizzastopcollegeville.com/coupons",
+   "link": "https://orderthepizzastop.com/",
    "linkText": "See The Pizza Stop's coupons",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -526,7 +599,7 @@
    "linkText": "See Mike's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -546,7 +619,7 @@
    "linkText": "See Pinocchio's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -567,7 +640,7 @@
    "linkText": "See VIP Pizza's weekly specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -588,7 +661,7 @@
    "linkText": "See Bravo Pizza's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -610,7 +683,7 @@
    "linkText": "See Hog Island's lunch specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-03",
+   "checked": "2026-12-17",
    "srcDate": "Oct 2026"
   },
   {
@@ -631,7 +704,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -649,7 +722,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "outback-aussie-3-course-2026",
@@ -665,7 +738,7 @@
    "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
    "linkText": "See Outback's 3-Course Meal",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "papa-johns-899-large-carryout",
@@ -681,27 +754,25 @@
    "ask": "No code. Pick the 1-Topping Carryout Special on Papa John's website or app, or ask for it in store.",
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
-   "official": false,
-   "checked": "2026-12-14",
-   "src": "Eat Drink Deals",
-   "srcUrl": "https://eatdrinkdeals.com/papa-johns-specials-deals"
+   "official": true,
+   "checked": "2026-12-17"
   },
   {
    "id": "wendys-frosty-key-tag-2027",
    "chain": "Wendy's",
    "cat": "Burgers",
-   "offer": "$3 Frosty Key Tag: a free Jr. Frosty every day with a purchase in 2027",
-   "how": "Buy a $3 Frosty Key Tag at Wendy's and get a free Classic Jr. Frosty with any purchase, once a day, through Dec 31, 2027. Most of the $3 goes to the Dave Thomas Foundation for Adoption. Sold through Jan 31, 2027, at participating locations.",
+   "offer": "$3 Frosty Key Tag: a free Jr. Frosty with every purchase through 2027",
+   "how": "Buy a $3 Frosty Key Tag at Wendy's and get a free Classic Jr. Frosty (chocolate or vanilla) with any in-restaurant purchase, one per visit, through Dec 31, 2027. 90% of the price goes to the Dave Thomas Foundation for Adoption. Sold through Jan 31, 2027, while supplies last, at participating locations. Physical tags don't work in the app.",
    "where": [
     "In store"
    ],
    "code": "",
    "ask": "No code. Ask for a Frosty Key Tag at the counter or drive-thru.",
    "ends": "2027-12-31",
-   "link": "https://www.wendys.com/",
-   "linkText": "See Wendy's deals",
+   "link": "https://www.wendys.com/adoption/frosty-key-tags",
+   "linkText": "See Frosty Key Tags",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "wendys-biggie-bag-delivery-2-off-2026",
@@ -717,10 +788,10 @@
    "ask": "No code. The $2 off shows on Biggie Bag delivery orders in the Wendy's app.",
    "start": "2026-11-29",
    "ends": "2027-01-03",
-   "link": "https://www.wendys.com/",
-   "linkText": "See Wendy's deals",
+   "link": "https://www.wendys.com/delivery",
+   "linkText": "See Wendy's delivery",
    "official": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   {
    "id": "dominos-799-carryout-special",
@@ -739,15 +810,11 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/dominos-pizza-coupons-specials-2/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Cupcake Day",
-   "date": "2026-12-15"
-  },
   {
    "name": "National Eggnog Day",
    "date": "2026-12-24"
@@ -759,6 +826,10 @@
   {
    "name": "National Bacon Day",
    "date": "2026-12-30"
+  },
+  {
+   "name": "National Spaghetti Day",
+   "date": "2027-01-04"
   }
  ]
 }
