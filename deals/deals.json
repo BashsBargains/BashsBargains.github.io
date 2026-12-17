@@ -1,6 +1,137 @@
 {
- "updated": 1797460540647,
+ "updated": 1797503889325,
  "deals": [
+  {
+   "id": "web-swanson-chicken-bone-broth-12pk-20261217",
+   "item": "Swanson Chicken Bone Broth 32 oz, 12-Pack",
+   "store": "Amazon",
+   "price": 20.35,
+   "was": 48,
+   "notes": "Clip the 35% Subscribe & Save coupon; about $1.70 a carton. Coupon varies by account.",
+   "at": 1797486420000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20545329-12-pack-32-oz-swanson-chicken-bone-broth-20-35-1-70-each-w-s-s-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-oxiclean-odor-blasters-4lb-20261217",
+   "item": "OxiClean Triple Action Odor Blasters Stain Remover Powder 4 lb",
+   "store": "Amazon",
+   "price": 7.27,
+   "was": 16,
+   "notes": "Clip the 30% coupon (not every account sees it) and use Subscribe & Save.",
+   "at": 1797485820000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20545317-4-lb-oxiclean-triple-action-odor-blasters-stain-remover-powder-7-27-w-s-s-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-bobsweep-ultravision-robot-vac-20261217",
+   "item": "bObsweep UltraVision Pet Combo Robot Vacuum & Mop",
+   "store": "Sam's Club",
+   "price": 249,
+   "was": 799,
+   "notes": "Sam's Club instant savings, members only, through Dec 29.",
+   "at": 1797483000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-instant-savings/",
+   "url": "https://www.samsclub.com/ip/bObsweep-UltraVision-Pet-Combo-Robot-Vacuum-with-Auto-Lift-DualSpin-Mops-for-Pet-Hair-Performance/19219050083",
+   "expires": 1798606800000
+  },
+  {
+   "id": "web-ralph-lauren-micromink-blanket-20261217",
+   "item": "Lauren Ralph Lauren Micromink Plush Blanket (any size)",
+   "store": "Macy's",
+   "price": 21.99,
+   "was": 90,
+   "notes": "Any size at this price through Dec 20. Free shipping kicks in at $25, or pick up free in store.",
+   "at": 1797481800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ralph-lauren-blanket/",
+   "expires": 1797829200000
+  },
+  {
+   "id": "web-physicians-choice-fiber-gummies-20261217",
+   "item": "Physician's Choice Fiber Gummies 60-Count (Raspberry Lemon)",
+   "store": "Amazon",
+   "price": 8.17,
+   "was": 19.97,
+   "notes": "Clip the 40% off coupon and check out with Subscribe & Save (cancel anytime).",
+   "at": 1797480000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/physicians-choice-fiber-gummies/",
+   "url": "https://www.amazon.com/dp/B0FYZ9QQ9Z"
+  },
+  {
+   "id": "web-bluey-little-library-box-set-20261217",
+   "item": "Bluey: Little Library 4-Book Box Set",
+   "store": "Amazon",
+   "price": 7.05,
+   "was": 12.99,
+   "notes": "Easy stocking stuffer for little Bluey fans.",
+   "at": 1797477600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/bluey-books/",
+   "url": "https://www.amazon.com/dp/0593752252"
+  },
+  {
+   "id": "web-orgain-vanilla-protein-powder-20261217",
+   "item": "Orgain Organic Vanilla Protein Powder 1.02 lb",
+   "store": "Amazon",
+   "price": 11.99,
+   "was": 19.98,
+   "notes": "Clip the 35% Subscribe & Save coupon; price drops to about $10 with 15% S&S.",
+   "at": 1797476400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/orgain-protein-powder/",
+   "url": "https://www.amazon.com/dp/B01BGQ1HMQ"
+  },
+  {
+   "id": "web-32-degrees-shorthair-sherpa-hoodie-20261217",
+   "item": "32 Degrees Women's Shorthair Sherpa Pullover Hoodie",
+   "store": "32 Degrees",
+   "price": 6.99,
+   "was": 44,
+   "notes": "Use code 32SHSH (good through 12/21). Shipping is free at $40, otherwise $5.99.",
+   "at": 1797472200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/32-degrees-sherpa/",
+   "url": "https://www.32degrees.com/products/womens-shorthair-sherpa-pullover-hoodie",
+   "expires": 1797915600000
+  },
+  {
+   "id": "web-gold-bond-body-lotion-14oz-20261217",
+   "item": "Gold Bond 24-Hour Hydrating Body Lotion 14 oz (Cherry or Vanilla)",
+   "store": "Amazon",
+   "price": 4.75,
+   "was": 12,
+   "notes": "Price shown is with Subscribe & Save. Good for dry winter skin.",
+   "at": 1797470580000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20544411-gold-bond-softening-cashmere-cream-body-lotion-vanilla-dream-scent-24-hour-hydration-with-shea-butter-and-cocoa-butter-14-oz-4-72"
+  },
+  {
+   "id": "web-home-accents-santa-inflatable-20261216",
+   "item": "Home Accents Holiday 3.5 ft LED Santa Airblown Inflatable",
+   "store": "Home Depot",
+   "price": 9.98,
+   "was": 19.98,
+   "notes": "Delivered price; penguin, elf and tree versions are the same price.",
+   "at": 1797462000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/home-depot-christmas-inflatables/",
+   "url": "https://www.homedepot.com/p/Home-Accents-Holiday-3-5-ft-LED-Santa-Airblown-Inflatable-26GM89246/340506798"
+  },
+  {
+   "id": "web-grinch-4ft-inflatable-20261216",
+   "item": "Grinch 4 ft LED Airblown Inflatable",
+   "store": "Home Depot",
+   "price": 17.48,
+   "was": 34.98,
+   "notes": "Half off, delivered. Bluey, Minions and Spider-Man versions also $17.48.",
+   "at": 1797462000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/home-depot-christmas-inflatables/",
+   "url": "https://www.homedepot.com/p/Grinch-4-ft-LED-Grinch-Airblown-Inflatable-I4-26GM85229/340506545"
+  },
   {
    "id": "web-bose-qc-sc-headphones-costco-20261216",
    "item": "Bose QuietComfort SC Noise Cancelling Headphones",
@@ -134,6 +265,17 @@
    "url": "https://www.amazon.com/dp/B005IHSKYS"
   },
   {
+   "id": "web-ferrero-rocher-24ct-walgreens-20261216",
+   "item": "Ferrero Rocher 24-Count Hazelnut Gift Box",
+   "store": "Walgreens",
+   "price": 6.79,
+   "was": 17,
+   "notes": "Use code MERRY20 at checkout. Free store pickup on $10+ orders or free shipping at $35.",
+   "at": 1797436740000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20541411-2-39-and-up-walgreens-60-off-list-ferrero-rocher-gift-sets-chocolates-etc-with-new-20-off-code-no-minimum-to-use-pu-at-10"
+  },
+  {
    "id": "web-melissa-doug-vending-machine-20261216",
    "item": "Melissa & Doug Sort, Stock & Select Wooden Vending Machine Playset",
    "store": "Amazon",
@@ -156,19 +298,6 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/medicube-pdrn-leave-in-conditioner-spray/",
    "url": "https://www.amazon.com/dp/B0H8FC5TZ6"
-  },
-  {
-   "id": "web-acer-nitro-v16-rtx5060-20261216",
-   "item": "Acer Nitro V 16\" 165Hz Gaming Laptop (Core 7 240H, RTX 5060, 16GB, 512GB)",
-   "store": "Best Buy",
-   "price": 1174.99,
-   "was": 1799.99,
-   "notes": "Best Buy Deal of the Day; saves $625. Ends tonight.",
-   "at": 1797417490121,
-   "src": "Best Buy Deal of the Day",
-   "srcUrl": "https://www.bestbuy.com/dotdemail",
-   "url": "https://www.bestbuy.com/product/acer-nitro-v-16-wuxga-165hz-gaming-laptop-intel-core-7-240h-2024-nvidia-geforce-rtx-5060-16gb-memory-512gb-storage-obsidian-black/JJ8V8QFPT8/sku/6675842",
-   "expires": 1797487210121
   },
   {
    "id": "web-wild-fable-pullon-shorts-20261216",
@@ -348,6 +477,17 @@
    "srcUrl": "https://slickdeals.net/f/20539536-34-97-bosch-pro-gll50-20-self-leveling-cross-line-laser-at-amazon"
   },
   {
+   "id": "web-horizon-forbidden-west-ce-ps5-20261215",
+   "item": "Horizon Forbidden West Complete Edition (PS5)",
+   "store": "Best Buy",
+   "price": 29.99,
+   "was": 60,
+   "notes": "Half off; a solid last-minute gift for a PS5 owner.",
+   "at": 1797375720000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20537136-horizon-forbidden-west-complete-edition-ps5-29-99-best-buy-walmart"
+  },
+  {
    "id": "web-niloine-cropped-shacket-20261215",
    "item": "NILOINE Women's Cropped Shacket",
    "store": "Amazon",
@@ -394,111 +534,6 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/gerber-baby-food/",
    "url": "https://www.amazon.com/dp/B0C8SC8PTZ"
-  },
-  {
-   "id": "web-minthouz-12in1-usbc-dock-20261215",
-   "item": "Minthouz 12-in-1 USB-C Docking Station (Triple 4K, 100W PD)",
-   "store": "Amazon",
-   "price": 27.29,
-   "was": 60,
-   "notes": "Clip the on-page coupon, then use code V88EM0H0 at checkout for an extra 10%.",
-   "at": 1797351660000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20536860-minthouz-12-in-1-usb-c-docking-station-w-triple-4k-display-100w-pd-gigabit-ethernet-27-29-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-hp-quidditch-champions-deluxe-xsx-20261215",
-   "item": "Harry Potter: Quidditch Champions Deluxe Edition (Xbox Series X)",
-   "store": "Best Buy",
-   "price": 5.99,
-   "was": 25,
-   "notes": "Best Buy price, ships free.",
-   "at": 1797327480000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20534313-harry-potter-quidditch-champions-deluxe-edition-xbox-series-x-5-99-best-buy"
-  },
-  {
-   "id": "web-gayhay-fleece-lined-tights-20261215",
-   "item": "GAYHAY Women's Fleece-Lined Tights",
-   "store": "Amazon",
-   "price": 6.79,
-   "was": 19.99,
-   "notes": "Use promo code NCRIPLBL at checkout; code good through Dec 17.",
-   "at": 1797309300000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/fleece-lined-tights/",
-   "url": "https://www.amazon.com/dp/B0H6F958LY",
-   "expires": 1797570000000
-  },
-  {
-   "id": "web-nioh-collection-ps5-20261215",
-   "item": "The Nioh Collection (PS5)",
-   "store": "Best Buy",
-   "price": 19.99,
-   "was": 70,
-   "notes": "Best Buy price while supplies last.",
-   "at": 1797308400000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20532954-the-nioh-collection-playstation-5-physical-19-99"
-  },
-  {
-   "id": "web-cvs-photo-bamboo-ornament-20261215",
-   "item": "CVS Photo Custom Bamboo Ornament",
-   "store": "CVS",
-   "price": 3,
-   "was": 9.99,
-   "notes": "Personalized photo ornament; use code ORNAMENT3 with free store pickup.",
-   "at": 1797307800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/cvs-photo-ornaments/"
-  },
-  {
-   "id": "web-yoosteel-5pc-bracelet-set-20261215",
-   "item": "Yoosteel 5-Piece 14K Gold-Plated Bracelet Set",
-   "store": "Amazon",
-   "price": 5.99,
-   "was": 13.99,
-   "notes": "Promo code B0AN4YGQ at checkout; limited time.",
-   "at": 1797303600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-bracelet-stacks/",
-   "url": "https://www.amazon.com/dp/B0F7KGYPR1"
-  },
-  {
-   "id": "web-flawnt-fridge-deodorizer-20261215",
-   "item": "FLAWNT Refrigerator Deodorizer (Pink)",
-   "store": "Amazon",
-   "price": 13.49,
-   "was": 24.99,
-   "notes": "Promo code XQ57D5F5 at checkout; runs through Dec 31.",
-   "at": 1797297600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/refrigerator-deodorizer/",
-   "url": "https://www.amazon.com/dp/B0H7QY8YZX"
-  },
-  {
-   "id": "web-initial-canvas-tote-3pc-20261215",
-   "item": "Initial Canvas Tote Bag 3-Piece Set",
-   "store": "Amazon",
-   "price": 12.99,
-   "was": 35.99,
-   "notes": "Promo code B177P09K at checkout (jute version uses DRJNX545).",
-   "at": 1797292800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/initial-canvas-tote/",
-   "url": "https://www.amazon.com/dp/B0CL73Z3WC"
-  },
-  {
-   "id": "web-longbay-womens-slipper-boots-20261214",
-   "item": "LongBay Women's Slipper Boots",
-   "store": "Amazon",
-   "price": 10.99,
-   "was": 31.95,
-   "notes": "Promo code HMR9029 drops every color to $10.99 (other style B07WN9PRTG uses HMRW028).",
-   "at": 1797288000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-slipper-boots/",
-   "url": "https://www.amazon.com/dp/B08C725R8D"
   }
  ]
 }
