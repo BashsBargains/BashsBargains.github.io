@@ -1,6 +1,29 @@
 {
- "updated": 1797590332581,
+ "updated": 1797593992216,
  "deals": [
+  {
+   "id": "web-airpods-pro-3-walmart-20261218",
+   "item": "Apple AirPods Pro 3 Wireless Earbuds",
+   "store": "Walmart",
+   "price": 149,
+   "was": 249,
+   "notes": "$100 off with free shipping at Walmart — price checked again today and still holding.",
+   "at": 1797593700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20483445-apple-airpods-pro-3-149-00?attrsrc=JFYCarousel%3APosition%3A2%7CJFYCarousel%3AType%3Athread&src=jfy_carousel"
+  },
+  {
+   "id": "web-craftsman-16gal-shop-vac-lowes-20261218",
+   "item": "CRAFTSMAN 16-Gallon 6 HP Corded Shop Vacuum with Accessories",
+   "store": "Lowe's",
+   "price": 59.98,
+   "was": 119,
+   "notes": "Big wet/dry vac for the garage, free shipping at Lowe's — sale runs through Jan 21.",
+   "at": 1797593400000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20512890-59-98-fs-lowes-craftsman-plastic-16-gallon-6-hp-corded-shop-vacuum-with-accessories-included?src=frontpage",
+   "expires": 1800594000000
+  },
   {
    "id": "web-macys-arch-studio-comforter-20261218",
    "item": "Arch Studio Down Alternative Reversible Comforter (any size)",
@@ -23,6 +46,17 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/murdle-book/",
    "url": "https://www.amazon.com/dp/1250892333"
+  },
+  {
+   "id": "web-workpro-rotary-tool-walmart-20261218",
+   "item": "WORKPRO 12V Cordless Rotary Tool Kit",
+   "store": "Walmart",
+   "price": 29.99,
+   "was": 79,
+   "notes": "Cordless engraver/sander/polisher with a pile of accessories. Free shipping with Walmart+ or on $35+.",
+   "at": 1797559620000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20550438-workpro-12v-cordless-rotary-tool-kit-29-99-fs-with-walmart?src=frontpage"
   },
   {
    "id": "web-disney-stitch-ukulele-plush-20261217",
@@ -105,6 +139,28 @@
    "srcUrl": "https://hip2save.com/deals/life-size-elf-on-the-shelf/"
   },
   {
+   "id": "web-lysol-wipes-3pack-amazon-20261218",
+   "item": "Lysol Disinfecting Wipes, 3-Pack of 80-Count (Lemon & Lime Blossom)",
+   "store": "Amazon",
+   "price": 8.43,
+   "was": 13,
+   "notes": "Clip the 30% coupon on the page and check out with Subscribe & Save. Stock-up price, lol.",
+   "at": 1797528000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20547570-3-pack-80-count-lysol-lemon-lime-blossom-disinfecting-wipes-8-43-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
+  },
+  {
+   "id": "web-degree-men-dryspray-3pack-amazon-20261218",
+   "item": "Degree Men UltraClear Black + White Antiperspirant Dry Spray, 3-Pack (3.8 oz each)",
+   "store": "Amazon",
+   "price": 7.79,
+   "was": 17,
+   "notes": "Clip the 40% coupon + Subscribe & Save and it drops to $2.60 a can.",
+   "at": 1797526740000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20547516-3-pack-3-8-oz-degree-men-ultraclear-black-white-antiperspirant-dry-spray-7-79-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
+  },
+  {
    "id": "web-ruffles-40ct-20261217",
    "item": "Ruffles Original Potato Chips 1 oz, 40-Count",
    "store": "Amazon",
@@ -126,6 +182,28 @@
    "src": "Target",
    "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
    "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
+  {
+   "id": "web-v8-energy-24pack-amazon-20261218",
+   "item": "V8 Energy Drinks, 24-Pack of 8 oz Cans (Orange Pineapple or Peach Mango variety)",
+   "store": "Amazon",
+   "price": 11.35,
+   "was": 28,
+   "notes": "Clip the 35% coupon + Subscribe & Save — works out to 47¢ a can.",
+   "at": 1797503700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20546481-24-pack-8-oz-v8-energy-drinks-orange-pineapple-or-peach-mango-orange-pineapple-variety-pack-11-35-0-47-each-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
+  },
+  {
+   "id": "web-method-cleaner-4pack-amazon-20261218",
+   "item": "Method All-Purpose Cleaner Spray, 4-Pack of 28 oz (Pink Grapefruit)",
+   "store": "Amazon",
+   "price": 8.82,
+   "was": 30,
+   "notes": "Clip the 20% coupon + Subscribe & Save — $2.21 a bottle for the good-smelling stuff.",
+   "at": 1797499860000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20546280-4-pack-28-oz-method-all-purpose-cleaner-spray-pink-grapefruit-8-82-2-21-each-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
   },
   {
    "id": "web-reebok-3in1-ski-jacket-20261217",
@@ -185,6 +263,17 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/ralph-lauren-blanket/",
    "expires": 1797829200000
+  },
+  {
+   "id": "web-amazon-basics-socket-set-145pc-20261218",
+   "item": "Amazon Basics 145-Piece Mechanic's Socket Tool Set with Case",
+   "store": "Amazon",
+   "price": 41.91,
+   "was": 82,
+   "notes": "Sockets, hex keys and bits in a carrying case, free shipping. Garage staple at about half price.",
+   "at": 1797480360000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20545251-145-piece-amazon-basics-mechanic-s-socket-tool-set-w-case-amz1701-41-91-free-shipping?src=frontpage"
   },
   {
    "id": "web-physicians-choice-fiber-gummies-20261217",
