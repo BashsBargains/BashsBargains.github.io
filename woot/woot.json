@@ -1,6 +1,177 @@
 {
- "updated": 1797507171023,
+ "updated": 1797592892015,
  "offers": [
+  {
+   "id": "woot-personal-care-sale-20261218",
+   "title": "Woot Personal Care Sale (up to 80% off)",
+   "price": 2,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512370.html",
+   "start": "2026-12-17T08:33:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512370.html",
+   "notes": "Dove, Axe, Olay, razors, massagers and more from $2. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-sonicare-7700-20261218",
+   "title": "Philips Sonicare ExpertClean 7700 Electric Toothbrush",
+   "price": 100,
+   "was": 249,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512370.html",
+   "start": "2026-12-17T08:33:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512370.html",
+   "notes": "Part of the Personal Care Sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-audio-instruments-sale-20261218",
+   "title": "Woot Audio & Musical Instrument Sale (up to 75% off)",
+   "price": 4.49,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Audio-Musical-Instrument-Sale-Up-to-75-off-free-shipping-w-Prime/22492973.html",
+   "start": "2026-12-12T04:56:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Audio-Musical-Instrument-Sale-Up-to-75-off-free-shipping-w-Prime/22492973.html",
+   "notes": "Bowers & Wilkins Px8 headphones $349.99, Denon PerL Pro earbuds $99.99, Pearl eRoadshow drum kit $199.99; accessories from $4.49. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-yamaha-pacifica-bundle-20261218",
+   "title": "Yamaha Pacifica Standard Plus Electric Guitar Bundle",
+   "price": 499.99,
+   "was": 1000,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Audio-Musical-Instrument-Sale-Up-to-75-off-free-shipping-w-Prime/22492973.html",
+   "start": "2026-12-12T04:56:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Audio-Musical-Instrument-Sale-Up-to-75-off-free-shipping-w-Prime/22492973.html",
+   "notes": "Part of the Audio & Musical Instrument Sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-outdoor-apparel-20261218",
+   "title": "Mountain Hardwear, Mammut & More Outdoor Apparel (up to 80% off)",
+   "price": 15,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
+   "start": "2026-12-17T08:35:00-05:00",
+   "end": "2026-12-25T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
+   "notes": "Mammut tees $15, Mountain Hardwear pants from $50. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-columbia-arctic-crest-20261218",
+   "title": "Columbia Men's Arctic Crest Down Jacket",
+   "price": 53,
+   "was": 260,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
+   "start": "2026-12-17T08:35:00-05:00",
+   "end": "2026-12-25T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
+   "notes": "Part of the outdoor apparel sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-tamagotchi-connection-20261218",
+   "title": "Tamagotchi Connection Virtual Pet (Tropical Flower)",
+   "price": 22.49,
+   "was": 32.99,
+   "cond": "",
+   "cats": [
+    "Toys & Games"
+   ],
+   "url": "https://home.woot.com/offers/tamagotchi-connection-tropical-flower-7",
+   "start": "2026-12-18T06:30:00-05:00",
+   "end": "2026-12-24T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-rainbow-loom-kawaii-pop-20261218",
+   "title": "Rainbow Loom Kawaii Pop 6,000-Band Set with Auto Loom",
+   "price": 12.74,
+   "was": 21.99,
+   "cond": "",
+   "cats": [
+    "Toys & Games"
+   ],
+   "url": "https://home.woot.com/offers/rainbow-loom-kawaii-pop-6000-bands-w-auto-loom-for-kids-0",
+   "start": "2026-12-18T06:30:00-05:00",
+   "end": "2026-12-24T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-funko-mandalorian-20261218",
+   "title": "Funko POP! Star Wars The Mandalorian Figure",
+   "price": 8.99,
+   "was": 15,
+   "cond": "",
+   "cats": [
+    "Toys & Games"
+   ],
+   "url": "https://home.woot.com/offers/funko-pop-star-wars-the-mandalorian-3",
+   "start": "2026-12-18T06:30:00-05:00",
+   "end": "2026-12-24T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-nerf-zombie-corrupter-20261218",
+   "title": "Nerf Zombie Corrupter Dart Blaster with 22 Darts",
+   "price": 14.24,
+   "was": 24.99,
+   "cond": "",
+   "cats": [
+    "Toys & Games"
+   ],
+   "url": "https://home.woot.com/offers/nerf-zombie-corrupter-dart-blaster-22-darts-4",
+   "start": "2026-12-18T06:30:00-05:00",
+   "end": "2026-12-24T23:59:00-05:00",
+   "soldout": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
   {
    "id": "woot-holiday-gift-rescue-20261217",
    "title": "Woot Holiday Gift Rescue Sale (up to 83% off + extra 20%)",
@@ -211,7 +382,7 @@
   {
    "id": "woot-jumbo-strawberry-squishy-20261217",
    "title": "Jumbo Strawberry Stress Squishy",
-   "price": 19.99,
+   "price": 14.99,
    "was": 49.99,
    "cond": "",
    "cats": [
@@ -228,7 +399,7 @@
   {
    "id": "woot-lego-minifigures-puzzle-20261217",
    "title": "LEGO Minifigures 100-Piece Puzzle Set",
-   "price": 14.99,
+   "price": 11.24,
    "was": 23.99,
    "cond": "",
    "cats": [
@@ -245,7 +416,7 @@
   {
    "id": "woot-disney-munchlings-mini-20261217",
    "title": "Disney Munchlings Mini Munch Snack",
-   "price": 13.99,
+   "price": 10.49,
    "was": 20.57,
    "cond": "",
    "cats": [
@@ -262,7 +433,7 @@
   {
    "id": "woot-fp-wood-dressing-board-20261217",
    "title": "Fisher-Price Wood Dressing Board",
-   "price": 10.99,
+   "price": 8.24,
    "was": 32.39,
    "cond": "",
    "cats": [
@@ -279,7 +450,7 @@
   {
    "id": "woot-paw-patrol-playmat-20261217",
    "title": "PAW Patrol Pup Squad Adventure Bay Playmat",
-   "price": 11.99,
+   "price": 8.99,
    "was": 26.35,
    "cond": "",
    "cats": [
@@ -296,7 +467,7 @@
   {
    "id": "woot-squishy-cheese-3pk-20261217",
    "title": "Squishy Stress Cheese, 3-Pack",
-   "price": 17.99,
+   "price": 13.49,
    "was": 49.99,
    "cond": "",
    "cats": [
@@ -313,7 +484,7 @@
   {
    "id": "woot-holiday-squishy-cubes-3pk-20261217",
    "title": "Holiday Squishy Stress Cubes, 3-Pack",
-   "price": 21.99,
+   "price": 16.49,
    "was": 49.99,
    "cond": "",
    "cats": [
@@ -330,7 +501,7 @@
   {
    "id": "woot-holiday-squishy-dumpling-3pk-20261217",
    "title": "Holiday Squishy Stress Dumplings, 3-Pack",
-   "price": 21.99,
+   "price": 16.49,
    "was": 49.99,
    "cond": "",
    "cats": [
@@ -585,23 +756,6 @@
    "notes": "Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-ozlo-sleepbuds-20261215",
-   "title": "Ozlo Sleepbuds Noise-Masking Sleep Earbuds",
-   "price": 149.99,
-   "was": 249.99,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/new-ozlo-sleepbuds-side-sleeper-noise-masking-earbuds",
-   "start": "2026-12-15T10:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-dewalt-dcl043-20261215",
    "title": "DeWalt DCL043 20V MAX LED Work Light (tool only)",
    "price": 59.99,
@@ -824,40 +978,6 @@
    "notes": "Code HEAT10 may take an extra 10% off. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-furniture-fire-sale-20261208",
-   "title": "Woot Furniture Fire Sale (up to 64% off)",
-   "price": 50,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
-   "start": "2026-12-08T08:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
-   "notes": "Beds from $80, mattresses from $170, office chairs from $70, outdoor rugs from $50. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-novogratz-bushwick-bed-20261208",
-   "title": "Novogratz Bushwick Queen Metal Bed Frame",
-   "price": 80,
-   "was": 200,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
-   "start": "2026-12-08T08:00:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Furniture-Fire-Sale-at-Woot-Up-to-64-off-free-shipping-w-Prime/22477234.html",
-   "notes": "Part of the Furniture Fire Sale. Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-scents-season-20261207",
    "title": "Woot Scents of the Season Sale (up to 60% off + extra 50% off 10+ items)",
    "price": 2,
@@ -961,74 +1081,6 @@
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/Random-Tech-Sale-at-Woot-Up-to-75-off-free-shipping-w-Prime/22477169.html",
    "notes": "Power banks from $9.99; PUTRIMS 4K Google TV projector $211 (list $500). Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-pet-proof-trash-cabinet-20261210",
-   "title": "Movecom Pet-Proof Double Tilt-Out Trash Cabinet (20 gal)",
-   "price": 129.99,
-   "was": 330.76,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/movecom-pet-proof-double-tilt-out-trash-can-cabinet-20-gallon-1",
-   "start": "2026-12-10T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-basicwise-storage-chest-20261210",
-   "title": "Basicwise Wooden End-of-Bed Storage Chest",
-   "price": 79.99,
-   "was": 184.91,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/basicwise-wooden-end-of-bed-storage-chest-brown-9",
-   "start": "2026-12-10T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-nutrichef-cookware-14pc-20261210",
-   "title": "NutriChef 14-Piece Ceramic Cookware Set",
-   "price": 69.99,
-   "was": 139.99,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/nutrichef-14-piece-pots-and-pans-set-ceramic-cookware-set-0",
-   "start": "2026-12-10T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-stone-lain-dinnerware-20261210",
-   "title": "Stone Lain Albie 16-Piece Stoneware Dinnerware Set",
-   "price": 29.99,
-   "was": 64.99,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/stone-lain-albie-stoneware-16-piece-modern-dinnerware-set-6",
-   "start": "2026-12-10T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-market-tool-sale-20261210",
@@ -1154,57 +1206,6 @@
    "notes": "Cosmetic flaws, fully working; 90-day Woot warranty. E.g. 2020 13.3\" MacBook Air 128GB $280. Free shipping with Prime (otherwise $6)."
   },
   {
-   "id": "woot-beauty-grooming-20261211",
-   "title": "Woot Beauty & Grooming Sale (from $3.99)",
-   "price": 3.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Beauty"
-   ],
-   "url": "https://www.dealnews.com/Beauty-Grooming-Sale-at-Woot-for-Deal-from-3-99-free-shipping-w-Prime/22489329.html",
-   "start": "2026-12-11T06:56:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Beauty-Grooming-Sale-at-Woot-for-Deal-from-3-99-free-shipping-w-Prime/22489329.html",
-   "notes": "Olaplex No.5 2-pack $41.99, Bio Ionic curling irons $74.99, refurb Remington tools from $13.99. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-dg-devotion-edp-20261211",
-   "title": "Dolce & Gabbana Devotion Eau de Parfum for Men, 3.3 oz",
-   "price": 45,
-   "was": 153,
-   "cond": "",
-   "cats": [
-    "Beauty"
-   ],
-   "url": "https://www.dealnews.com/Holiday-Fragrance-Finds-at-Woot-Up-to-71-off-free-shipping-w-Prime/22489346.html",
-   "start": "2026-12-11T07:04:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Holiday-Fragrance-Finds-at-Woot-Up-to-71-off-free-shipping-w-Prime/22489346.html",
-   "notes": "Part of Woot Holiday Fragrance Finds (up to 71% off, from $22). Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-ember-mug2-20261212",
-   "title": "Ember Mug 2 Temperature Control Smart Mug, 10 oz",
-   "price": 68.99,
-   "was": 129.95,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/ember-temperature-control-smart-mug-2-10-oz-1",
-   "start": "2026-12-12T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-olight-dewalt-flashlights-20261213",
    "title": "Olight & DeWalt Flashlight Sale at Woot (up to 57% off)",
    "price": 0,
@@ -1222,54 +1223,6 @@
    "notes": "Code FLASH10: extra 15% off for new customers, 10% off for returning. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-galaxy-watch4-classic-lte-20261213",
-   "title": "Samsung Galaxy Watch4 Classic 46mm (LTE)",
-   "price": 134.99,
-   "was": 429.99,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://sellout.woot.com/offers/new-samsung-smartwatch4-classic-46mm-lte-11",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-samsung-m8-32in-monitor-20261213",
-   "title": "Samsung 32\" Smart Monitor M8 4K UHD",
-   "price": 349.99,
-   "was": 699.99,
-   "cond": "New",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://computers.woot.com/offers/new-samsung-32-smart-monitor-m8-4k-uhd-display-4",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-samsung-music-studio5-20261213",
-   "title": "Samsung Music Studio 5 Wireless Smart Speaker",
-   "price": 214.99,
-   "was": 499,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/samsung-hw-ls51h-zp-music-studio-5-wireless-speake",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-jbl-charge5-20261213",
    "title": "JBL Charge 5 Portable Waterproof Speaker (Blue)",
    "price": 109.95,
@@ -1283,103 +1236,6 @@
    "soldout": false,
    "src": "Koupon",
    "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-spin-master-card-games-20261213",
-   "title": "Spin Master Family Card Games Pack",
-   "price": 8.99,
-   "was": 26.99,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://sellout.woot.com/offers/spin-master-games-family-card-games-pack-6",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-gumball-magic-20261213",
-   "title": "Gumball Magic Light-Up Surprise Machine",
-   "price": 9.49,
-   "was": 31.7,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/gumball-magic-machine-13",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-fuzzy-friends-luna-20261213",
-   "title": "My Fuzzy Friends Magic Whispers Luna Interactive Plush",
-   "price": 25.53,
-   "was": 59.99,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/my-fuzzy-friends-magic-whispers-luna",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-tangle-fidget-20261213",
-   "title": "Tangle Fidget Toy (Multicolor)",
-   "price": 16.99,
-   "was": 36.25,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/tangle-fidget-toy-multicolour-2",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-fp-bedtime-kit-20261213",
-   "title": "Fisher-Price Big Little Feelings Bedtime Routine Kit",
-   "price": 25.99,
-   "was": 53.99,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://sellout.woot.com/offers/fisher-price-big-little-feelings-bedtime-routine-kit-3",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-hallmark-hot-wheels-ornament-20261213",
-   "title": "Hallmark Keepsake Hot Wheels Monster Truck Ornament (Rhinomite)",
-   "price": 11.99,
-   "was": 22.99,
-   "cond": "New",
-   "cats": [
-    "Holiday",
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/hallmark-hot-wheels-truck-ornament-2",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
    "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
@@ -1467,23 +1323,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Milwaukee-Tool-Deals-at-Woot-Up-to-81-off-extra-10-off-free-shipping-w-Prime/22497234.html",
    "notes": "Code TENDEAL for extra 10% off; M18 XC 5.0Ah 2-pack $114 (list $269). Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-glass-food-containers-8pk-20261214",
-   "title": "Homberking 8-Pack Glass Food Containers",
-   "price": 16.99,
-   "was": 28.99,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/homberking-8pk-purple-glass-food-containers-1",
-   "start": "2026-12-14T06:30:00-05:00",
-   "end": "2026-12-17T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-nfl-wireless-mouse-20261214",
@@ -1656,70 +1495,6 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/woot-toys/",
    "notes": "Extra 70% off when you buy 7 sale toys. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-ninja-smart-grill-5in1-20261213",
-   "title": "Ninja Foodi Smart 5-in-1 Indoor Grill & 4-Qt Air Fryer",
-   "price": 169.99,
-   "was": 249.99,
-   "cond": "New",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/ninja-foodi-smart-5-in-1-indoor-grill-4-qt-air-fryer-2",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-le-creuset-kettle-20261213",
-   "title": "Le Creuset Enamel-on-Steel Whistling Tea Kettle, 1.7 qt",
-   "price": 89.99,
-   "was": 129.95,
-   "cond": "New",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/le-creuset-enamel-on-steel-whistling-tea-kettle-2",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-barbie-ballet-pack-20261213",
-   "title": "My First Barbie Ballet Fashion Pack (for 13.5\" dolls)",
-   "price": 10.88,
-   "was": 18.99,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/barbie-my-first-barbie-clothes-ballet-27",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-star-wars-bounty-hunters-20261213",
-   "title": "Star Wars: Bounty Hunters Card Game (Zygomatic)",
-   "price": 12.49,
-   "was": 23.99,
-   "cond": "New",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://sellout.woot.com/offers/zygomatic-star-wars-bounty-hunters-5",
-   "start": "2026-12-13T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-toy-deals-december-13-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
   }
  ]
 }
