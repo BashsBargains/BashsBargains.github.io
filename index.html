@@ -389,8 +389,8 @@ h1{font-size:clamp(2.6rem,12vw,5.2rem)}
 
   <section class="more" aria-label="More deals">
     <p class="more-k">More deals</p>
-    <a class="seas" href="/holiday/">
-      <span class="seas-l"><span class="seas-k">Seasonal</span><b data-cm="Cyber Monday 2026" data-hd="Holiday Deals 2026">Black Friday 2026</b></span>
+    <a class="seas" id="seasTile" href="/holiday/">
+      <span class="seas-l"><span class="seas-k">Seasonal</span><b id="seasName" data-cm="Cyber Monday 2026" data-hd="Holiday Deals 2026">Holiday Deals 2026</b></span>
       <span class="seas-r"><strong id="bfDays">–</strong> <span id="bfLabel">days to go</span> <i aria-hidden="true">→</i></span>
     </a>
     <div class="more-row">
@@ -448,6 +448,13 @@ h1{font-size:clamp(2.6rem,12vw,5.2rem)}
   if(w.link){const a=document.createElement("a");a.href=w.link;a.className="cel-link";a.textContent=w.linkText||"See more →";document.getElementById("celSub").after(a);}
   document.getElementById("celebrate").hidden=false;
 })();
+</script>
+<script>
+/* Seasonal tile rotation: holiday -> new year -> winter clearance (runs on load, after the countdown script) */
+window.addEventListener("load",function(){const t=new Date();t.setHours(0,0,0,0);const tile=document.getElementById("seasTile"),nm=document.getElementById("seasName"),rt=t>=new Date(2026,11,27),wc=t>=new Date(2027,0,12);
+  if(wc){nm.textContent="Winter Clearance";tile.href="/deals/";document.getElementById("bfDays").textContent="";document.getElementById("bfLabel").textContent="up to 75% off";}
+  else if(rt){nm.textContent="New Year Deals";document.getElementById("bfDays").textContent="";document.getElementById("bfLabel").textContent="fresh year, fresh prices";}
+});
 </script>
 <script>
 (function(){const bf=new Date(2026,10,27),cm=new Date(2026,10,30),t=new Date();t.setHours(0,0,0,0);const n=Math.round((bf-t)/864e5),c=Math.round((cm-t)/864e5);
