@@ -1,5 +1,5 @@
 {
- "updated": 1797592892015,
+ "updated": 1797680254031,
  "offers": [
   {
    "id": "woot-personal-care-sale-20261218",
@@ -171,145 +171,6 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-holiday-gift-rescue-20261217",
-   "title": "Woot Holiday Gift Rescue Sale (up to 83% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Holiday",
-    "Other"
-   ],
-   "url": "https://www.woot.com/plus/the-holiday-gift-rescue",
-   "start": "2026-12-16T07:05:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Holiday-Gift-Rescue-Sale-Up-to-83-off-extra-30-off-free-shipping-w-Prime/22508445.html",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-tools-garden-gifts-20261217",
-   "title": "Woot Tools & Garden Last Minute Gifts Sale (up to 75% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Tools & Garden",
-    "Holiday"
-   ],
-   "url": "https://tools.woot.com/plus/tools-garden-last-minute-gifts",
-   "start": "2026-12-16T06:56:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Tools-Garden-Last-Minute-Gifts-Sale-at-Woot-Up-to-75-off-extra-30-off-free-shipping-w-Prime/22508428.html",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-gci-outdoor-chairs-20261217",
-   "title": "GCI Outdoor Chairs & More Sale at Woot (up to 71% off + extra 20%)",
-   "price": 25,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors"
-   ],
-   "url": "https://sport.woot.com/plus/gci-outdoor-chairs-more",
-   "start": "2026-12-16T07:01:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/GCI-Outdoor-Chairs-More-Deals-at-Woot-Up-to-71-off-extra-30-off-free-shipping-w-Prime/22508431.html",
-   "notes": "Chairs start at $25. Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-duracell-optimum-aa-28-20261217",
-   "title": "Duracell Optimum Power Boost AA Batteries, 28-Pack",
-   "price": 16,
-   "was": 42,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/plus/28-duracell-optimum-aa-batteries-with-power-boost-1",
-   "start": "2026-12-16T07:22:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Duracell-Optimum-Power-Boost-AA-Batteries-28-Pack-for-16-free-shipping-w-Prime/22508454.html",
-   "notes": "Price is for new Woot customers with code JINGLEBELLS. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-fire-tv-soundbar-20261217",
-   "title": "Amazon Fire TV 2.0 Channel Soundbar",
-   "price": 38,
-   "was": 55,
-   "cond": "Open Box",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/plus/amazon-fire-tv-1",
-   "start": "2026-12-16T06:14:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Open-Box-Amazon-Fire-TV-2-0-Channel-Soundbar-for-38-free-shipping-w-Prime/22508392.html",
-   "notes": "Price is for new Woot customers with code JINGLEBELLS. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-fire-tv-stick-hd-refurb-20261217",
-   "title": "Amazon Fire TV Stick HD (2026)",
-   "price": 10,
-   "was": 0,
-   "cond": "Refurbished",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/plus/amazon-fire-tv-1",
-   "start": "2026-12-16T06:09:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Refurb-Amazon-Fire-TV-Stick-HD-2026-for-10-free-shipping-w-Prime/22508391.html",
-   "notes": "Price is for new Woot customers with code JINGLEBELLS. Free shipping with Prime, otherwise $6. 90-day Amazon warranty."
-  },
-  {
-   "id": "woot-scotts-healthy-plus-20261217",
-   "title": "Scotts Turf Builder Healthy Plus Lawn Food, 27.4 lb",
-   "price": 28,
-   "was": 63,
-   "cond": "",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://www.dealnews.com/Scotts-Turf-Builder-Healthy-Plus-Lawn-Food-27-4-lb-Bag-for-28-free-shipping-w-Prime/22508430.html",
-   "start": "2026-12-16T06:59:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Scotts-Turf-Builder-Healthy-Plus-Lawn-Food-27-4-lb-Bag-for-28-free-shipping-w-Prime/22508430.html",
-   "notes": "Needs code JINGLEBELLS; new customers get the bigger discount (30% vs 20%), so returning shoppers may pay more. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-razer-gaming-sale-20261217",
-   "title": "Woot Razer & More PC Gaming Sale (up to 89% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Computers",
-    "Video Games"
-   ],
-   "url": "https://www.dealnews.com/Razer-More-Gaming-Deals-at-Woot-Up-to-89-off-extra-20-off-free-shipping-w-Prime/22504905.html",
-   "start": "2026-12-15T06:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Razer-More-Gaming-Deals-at-Woot-Up-to-89-off-extra-20-off-free-shipping-w-Prime/22504905.html",
-   "notes": "Code PCGAMING: extra 20% off, one use per customer. Razer, HyperX, ASUS ROG, SteelSeries and more. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-echo-alexa-sale-20261217",
@@ -514,93 +375,6 @@
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
    "notes": "KCL also shows a lower $16.49 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-jinglebells-daily-deals-20261216",
-   "title": "Woot Daily Deals Promo: extra 20% off select sales (30% for new customers)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other",
-    "Holiday"
-   ],
-   "url": "https://forums.woot.com/t/20-off-select-daily-deals-30-for-new-customers-december-16-december-18-2026/2736435",
-   "start": "2026-12-16T01:00:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "Woot",
-   "srcUrl": "https://forums.woot.com/t/20-off-select-daily-deals-30-for-new-customers-december-16-december-18-2026/2736435",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Works on the sales listed in the post only. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-best-home-kitchen-20261216",
-   "title": "Woot Best of Home & Kitchen Sale (up to 75% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/plus/best-of-home-kitchen-2",
-   "start": "2026-12-16T05:58:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-of-Home-Kitchen-Sale-Up-to-75-off-extra-30-off-free-shipping-w-Prime/22508375.html",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-stanley-hydro-flask-20261216",
-   "title": "Stanley & Hydro Flask Sale at Woot (up to 67% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen",
-    "Sports & Outdoors"
-   ],
-   "url": "https://sport.woot.com/plus/stanley-hydro-flask",
-   "start": "2026-12-16T05:54:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Stanley-Hydro-Flask-Deals-at-Woot-Up-to-67-off-extra-30-off-free-shipping-w-Prime/22508373.html",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-amazon-fire-tv-20261216",
-   "title": "Amazon Fire TV Device Sale at Woot (up to 60% off + extra 20%)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/plus/amazon-fire-tv-1",
-   "start": "2026-12-16T06:02:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Amazon-Fire-TV-Deals-at-Woot-Up-to-60-off-extra-30-off-free-shipping-w-Prime/22508390.html",
-   "notes": "Code JINGLEBELLS: extra 20% off (30% for new customers), max $40 off ($60 new). Check each listing for condition. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-powera-controller-2packs-20261216",
-   "title": "PowerA MOGA Gaming Controller 2-Packs (XP5-A Plus, XP5-I Plus)",
-   "price": 11.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Video Games"
-   ],
-   "url": "https://computers.woot.com/plus/powera-gaming-controller-2-packs",
-   "start": "2026-12-16T06:19:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Power-A-Gaming-Controller-2-Packs-Deals-at-Woot-for-from-10-free-shipping-w-Prime/22508401.html",
-   "notes": "$14.99 before code JINGLEBELLS (20% off; new customers get 30%). XP7-X Plus 2-pack is $24.99 before code. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-nikon-zf-20261215",
@@ -889,24 +663,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Grade-A-Refurb-Unlocked-Apple-iPhone-13-Pro-128-GB-Replaced-Parts-for-300-free-shipping-w-Prime/22462286.html",
    "notes": "Near the best price DealNews has seen. Has a replaced part (shows a notice in Settings), not AppleCare eligible, battery at least 85%. 90-day Woot warranty. Free shipping with Prime."
-  },
-  {
-   "id": "woot-indoor-lighting-fans-20261205",
-   "title": "Woot Indoor Lighting & Fans Sale (up to 87% off)",
-   "price": 5.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen",
-    "Tools & Garden"
-   ],
-   "url": "https://www.dealnews.com/Woot-Indoor-Lighting-Fans-Sale-Up-to-87-off-free-shipping-w-Prime/22466939.html",
-   "start": "2026-12-05T04:53:00-05:00",
-   "end": "2026-12-18T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Indoor-Lighting-Fans-Sale-Up-to-87-off-free-shipping-w-Prime/22466939.html",
-   "notes": "Sylvania LED BR30 floods from $5.99, refurbished Hunter ceiling fans from $47.99, Lutron Sunnata dimmers from $67.99. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-team-spirit-20261206",
@@ -1274,23 +1030,6 @@
    "notes": "Includes Omega Juicer extractor $180 (list $400). Free shipping with Prime (otherwise $6)."
   },
   {
-   "id": "woot-refurb-iphones-watches-20261213",
-   "title": "Woot Refurb iPhones & Apple Watches (scratch & dent, from $90)",
-   "price": 90,
-   "was": 0,
-   "cond": "Refurbished",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Refurb-iPhones-Apple-Watches-Deals-at-Woot-for-Apple-Watches-from-90-iPhones-from-93-free-shipping-w-Prime/22497232.html",
-   "start": "2026-12-13T05:19:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Refurb-iPhones-Apple-Watches-Deals-at-Woot-for-Apple-Watches-from-90-iPhones-from-93-free-shipping-w-Prime/22497232.html",
-   "notes": "Apple Watches from $90, iPhones from $93 (iPhone 16 $459.99). Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-dewalt-mas-20261214",
    "title": "Woot Merry DeWalt-mas Sale (up to 70% off + extra 10%)",
    "price": 0,
@@ -1495,6 +1234,160 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/woot-toys/",
    "notes": "Extra 70% off when you buy 7 sale toys. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-another-mega-sale-20261219",
+   "title": "Woot Another Mega Sale (up to 80% off)",
+   "price": 71.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Another-Mega-Sale-Up-to-80-off-free-shipping-w-Prime/22519100.html",
+   "start": "2026-12-19T04:19:00-05:00",
+   "end": "2026-12-29T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Another-Mega-Sale-Up-to-80-off-free-shipping-w-Prime/22519100.html",
+   "notes": "Michael Kors handbags from $71.99; Acer Aspire Go 15 laptop $389.99, ASUS V16 RTX 3050 laptop $899.99, Shark Navigator robot vacuum $144.99. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-treasure-hunt-20261219",
+   "title": "Woot Treasure Hunt Clearance Sale ($15 off for new customers)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://dealnews.com/Woot-Treasure-Hunt-Clearance-Sale-15-off-for-new-customers-free-shipping-w-Prime/22512406.html",
+   "start": "2026-12-17T09:09:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Woot-Treasure-Hunt-Clearance-Sale-15-off-for-new-customers-free-shipping-w-Prime/22512406.html",
+   "notes": "Code HOWDY takes $15 off for new customers (one use). Runs while supplies last. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-little-giant-ladders-20261219",
+   "title": "Little Giant Ladders Sale at Woot (up to 65% off + extra 10%)",
+   "price": 17.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Little-Giant-Ladders-Deals-at-Woot-Up-to-65-off-extra-10-off-free-shipping-w-Prime/22519119.html",
+   "start": "2026-12-19T04:35:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Little-Giant-Ladders-Deals-at-Woot-Up-to-65-off-extra-10-off-free-shipping-w-Prime/22519119.html",
+   "notes": "Code STEPUP for an extra 10% off. Flip N Lite 5-ft $123.99, Conquest 2.0 18-ft $446.99, refurb Megalite+ 18 $185.99. Free shipping with Prime."
+  },
+  {
+   "id": "woot-little-giant-hero-5ft-20261219",
+   "title": "Little Giant HERO 5-ft Ladder",
+   "price": 90,
+   "was": 286,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Little-Giant-Ladders-Deals-at-Woot-Up-to-65-off-extra-10-off-free-shipping-w-Prime/22519119.html",
+   "start": "2026-12-19T04:35:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Little-Giant-Ladders-Deals-at-Woot-Up-to-65-off-extra-10-off-free-shipping-w-Prime/22519119.html",
+   "notes": "$99.99 before code STEPUP (extra 10% off). Free shipping with Prime."
+  },
+  {
+   "id": "woot-scratch-dent-iphone-watch-20261219",
+   "title": "Scratch & Dent Apple iPhones & Watches (iPhones from $92.99, iPhone 16 $459.99)",
+   "price": 89.99,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Scratch-Dent-Apple-iPhone-Watches-at-Woot-for-Watches-from-90-iPhones-from-93-free-shipping-w-Prime/22519102.html",
+   "start": "2026-12-19T04:30:00-05:00",
+   "end": "2026-12-22T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Scratch-Dent-Apple-iPhone-Watches-at-Woot-for-Watches-from-90-iPhones-from-93-free-shipping-w-Prime/22519102.html",
+   "notes": "Apple Watches from $89.99. Visible scratches and dents; batteries tested to 80%+. 2-year Woot warranty. Free shipping with Prime."
+  },
+  {
+   "id": "woot-refurb-msi-laptops-20261219",
+   "title": "Refurbished MSI Gaming Laptops at Woot (from $879.99)",
+   "price": 879.99,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Refurb-MSI-Gaming-Laptop-Deals-at-Woot-for-From-880-free-shipping-w-Prime/22512206.html",
+   "start": "2026-12-17T06:28:00-05:00",
+   "end": "2026-12-20T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Refurb-MSI-Gaming-Laptop-Deals-at-Woot-for-From-880-free-shipping-w-Prime/22512206.html",
+   "notes": "Factory reconditioned. Cyborg 15.6\" RTX 5060 from $879.99; RTX 5070 Crosshair from $1,299. Free shipping with Prime."
+  },
+  {
+   "id": "woot-ua-essential-hoodie-20261219",
+   "title": "Under Armour Men's Essential Fleece Hoodie (size L only)",
+   "price": 19,
+   "was": 64,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Under-Armour-Mens-Essential-Fleece-Hoodie-L-only-for-19-free-shipping-w-Prime/22515595.html",
+   "start": "2026-12-18T05:05:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Under-Armour-Mens-Essential-Fleece-Hoodie-L-only-for-19-free-shipping-w-Prime/22515595.html",
+   "notes": "$19 needs code HOWDY (new Woot customers only). 90-day Woot warranty. Free shipping with Prime."
+  },
+  {
+   "id": "woot-networking-clearance-20261219",
+   "title": "Woot Networking Clearance Sale (up to 62% off)",
+   "price": 20,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Woot-Networking-Clearance-Sale-Up-top-62-off-free-shipping-w-Prime/22515613.html",
+   "start": "2026-12-19T06:37:34-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Networking-Clearance-Sale-Up-top-62-off-free-shipping-w-Prime/22515613.html",
+   "notes": "Linksys Multi-gig Micro Mesh WiFi 6 router $20 (was $50). Free shipping with Prime."
+  },
+  {
+   "id": "woot-outdoor-lighting-clearance-20261219",
+   "title": "Woot Outdoor Lighting Clearance (up to 85% off)",
+   "price": 5,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Holiday",
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Woot-Outdoor-Lighting-Clearance-Up-to-85-off-free-shipping-w-Prime/22515615.html",
+   "start": "2026-12-19T06:37:34-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Outdoor-Lighting-Clearance-Up-to-85-off-free-shipping-w-Prime/22515615.html",
+   "notes": "Hakol 245-ft LED star string lights $17 (was $100). Free shipping with Prime."
   }
  ]
 }
