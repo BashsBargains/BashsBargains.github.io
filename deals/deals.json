@@ -1,6 +1,149 @@
 {
- "updated": 1797676646201,
+ "updated": 1797680367467,
  "deals": [
+  {
+   "id": "web-starbucks-egift-50-20261219",
+   "item": "$50 Starbucks eGift Card (digital delivery)",
+   "store": "Amazon",
+   "price": 42.5,
+   "was": 50,
+   "notes": "Pay $42.50 for a $50 card, delivered by email. Easy way to stretch the coffee budget lol.",
+   "at": 1797680307467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20559081-50-starbucks-gift-card-digital-42-50-amazon?src=frontpage"
+  },
+  {
+   "id": "web-harman-kardon-onyx-studio-8-20261219",
+   "item": "Harman Kardon Onyx Studio 8 Portable Bluetooth Speaker (3 colors)",
+   "store": "Best Buy",
+   "price": 99.99,
+   "was": 500,
+   "notes": "80% off and still holding at $99.99 with free shipping — also at Walmart and eBay at the same price.",
+   "at": 1797680187467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20498490-harman-kardon-onyx-studio-8-portable-stereo-bluetooth-speaker-3-colors-100-free-s-h?attrsrc=Frontpage%3AType%3AMissed&src=frontpage"
+  },
+  {
+   "id": "web-airpods-max-2-amazon-20261219",
+   "item": "Apple AirPods Max 2 Wireless Over-Ear Headphones",
+   "store": "Amazon",
+   "price": 399,
+   "was": 549,
+   "notes": "$150 off with free shipping. The big over-ear ones, finally under $400.",
+   "at": 1797680067467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?src=frontpage"
+  },
+  {
+   "id": "web-airtag-4pack-gen2-bestbuy-20261219",
+   "item": "Apple AirTag 4-Pack (2nd Generation)",
+   "store": "Best Buy",
+   "price": 78.99,
+   "was": 99,
+   "notes": "Free shipping at Best Buy. Keys, bags, luggage — stop losing stuff lol.",
+   "at": 1797679947467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20492952-apple-airtag-4-pack-2nd-generation-79-99-best-buy?src=frontpage"
+  },
+  {
+   "id": "web-brooks-glycerin-flex-dicks-20261219",
+   "item": "Brooks Men's Glycerin Flex Running Shoes (various colors)",
+   "store": "Dick's Sporting Goods",
+   "price": 89.98,
+   "was": 170,
+   "notes": "$109.98 minus the $20 code you get for signing up for Dick's text/email alerts (new subscribers). Free shipping or store pickup; sizes vary.",
+   "at": 1797679827467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20549805-brooks-men-s-glycerin-flex-running-shoes-various-89-98-free-shipping?src=frontpage"
+  },
+  {
+   "id": "web-popeyes-12pc-wings-tenders-20261219",
+   "item": "Popeyes 12-Piece Wings (boneless or bone-in) or 12-Piece Tenders",
+   "store": "Popeyes",
+   "price": 12,
+   "notes": "Rewards members (free to join) — $12 for 12 pieces through Dec 21, app or site pickup. Dinner handled lol.",
+   "at": 1797679707467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20556072-select-popeyes-stores-12-pc-wings-boneless-or-bone-in-or-12-pc-tenders-12-free-pickup-valid-thru-12-21?src=frontpage",
+   "expires": 1797915540000
+  },
+  {
+   "id": "web-lego-minecraft-evoker-village-20261219",
+   "item": "LEGO Minecraft Evoker Village Attack Set, 607 Pieces (21596)",
+   "store": "Amazon",
+   "price": 71.96,
+   "was": 90,
+   "notes": "Free shipping; also $71.96 at Walmart and $71.99 at Target if Amazon sells through.",
+   "at": 1797679587467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20497176-607-pcs-lego-minecraft-evoker-village-attack-21596-71-99-free-s-h-at-target?src=frontpage"
+  },
+  {
+   "id": "web-samsonite-omni2-24-woot-20261219",
+   "item": "Samsonite 24\" Omni 2 Hardside Expandable Spinner Luggage (Teal)",
+   "store": "Woot",
+   "price": 64.99,
+   "was": 200,
+   "notes": "Free shipping for Prime members on Woot (otherwise $6). Other Samsonite pieces are marked down too.",
+   "at": 1797679467467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20520090-samsonite-24-omni-2-hardside-expandable-spinner-wheel-luggage-teal-65-more-free-s-h-w-prime?src=frontpage"
+  },
+  {
+   "id": "web-nike-kobe-slides-20261219",
+   "item": "Nike Men's Kobe Offcourt Slides (4 colors)",
+   "store": "Nike",
+   "price": 17.23,
+   "was": 44,
+   "notes": "Use code FINISH in cart to drop them to $17.23. Free shipping on $50+ for Nike members (free to join).",
+   "at": 1797679347467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20527518-nike-men-s-kobe-offcourt-slides-4-colors-17-23-free-shipping-on-50?src=frontpage"
+  },
+  {
+   "id": "web-spyder-80pc-bit-set-lowes-20261219",
+   "item": "Spyder 80-Piece 1/4\" Impact Driver Bit Set",
+   "store": "Lowe's",
+   "price": 19.98,
+   "was": 30,
+   "notes": "Free shipping for MyLowe's Rewards members (free to join) or free store pickup where in stock.",
+   "at": 1797679227467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20520024-spyder-80-piece-1-4-mach-blue-impact-driver-bit-set-19-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?src=frontpage"
+  },
+  {
+   "id": "web-cottonelle-32pk-amazon-20261219",
+   "item": "Cottonelle Ultra Soft Toilet Paper, 32 Family Mega Rolls",
+   "store": "Amazon",
+   "price": 22.61,
+   "was": 34.79,
+   "notes": "Clip the digital coupon and check out with Subscribe & Save. Stock-up price, no store run needed.",
+   "at": 1797679107467,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/cottonelle-toilet-paper/"
+  },
+  {
+   "id": "web-tide-29oz-walgreens-20261219",
+   "item": "Tide Liquid Laundry Detergent, 29 oz (various)",
+   "store": "Walgreens",
+   "price": 3.19,
+   "was": 7.99,
+   "notes": "Clip the $1 coupon on the item page and use code MERRY20 in cart. Free store pickup on $10+ orders — stack it with other Walgreens deals to hit $10.",
+   "at": 1797678987467,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?src=frontpage"
+  },
+  {
+   "id": "web-walmart-womens-sweaters-20261219",
+   "item": "Women's Sweaters from $5 (select styles)",
+   "store": "Walmart",
+   "price": 5,
+   "was": 19.98,
+   "notes": "Up to 75% off cozy sweaters on Walmart.com; price varies by color and size, and styles are moving fast.",
+   "at": 1797678867467,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-womens-sweaters/"
+  },
   {
    "id": "web-highlights-hardest-hidden-pictures-20261218",
    "item": "Highlights The Hardest Hidden Picture Book Ever",
