@@ -1,5 +1,5 @@
 {
- "updated": 1797160169383,
+ "updated": 1797764222738,
  "matchups": [
   {
    "id": "wmt-febreze-bathroom",
@@ -47,36 +47,6 @@
    "checked": "2026-12-13",
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
-  },
-  {
-   "id": "wmt-tide-to-go-pen",
-   "store": "Walmart",
-   "kind": "grocery",
-   "cat": "Laundry & cleaning",
-   "item": "Tide To Go jumbo stain pen",
-   "buy": 1,
-   "pay": 5.97,
-   "final": 0,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.97"
-    },
-    {
-     "t": "rebate",
-     "x": "100% back ($5.97) in Fetch"
-    }
-   ],
-   "limit": "Rebates while they last",
-   "checked": "2026-12-06",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
-   "also": [
-    {
-     "src": "The Krazy Coupon Lady",
-     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
-    }
-   ]
   },
   {
    "id": "wmt-febreze-small-spaces",
@@ -196,725 +166,6 @@
    "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
   },
   {
-   "id": "cvs-colgate-optic-white",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Colgate Optic White Advanced, Charcoal, Sensitive, Total or hello toothpaste",
-   "buy": 2,
-   "pay": 5.98,
-   "final": 0.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.99 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$6 off 2 digital coupon in the CVS app"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $5 ExtraBucks when you buy 2"
-    }
-   ],
-   "limit": "Load the app coupon first; some sites list about $3.49 each if it isn’t in your account",
-   "ends": "2026-12-19",
-   "src": "I Heart CVS",
-   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html",
-   "also": [
-    {
-     "src": "The Krazy Coupon Lady",
-     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
-    }
-   ]
-  },
-  {
-   "id": "cvs-colgate-stain-fighter-2in1",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Colgate Optic White Stain Fighter, Max or 2-in-1 toothpaste",
-   "buy": 2,
-   "pay": 4.98,
-   "final": 0.99,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$3.99 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$3 off 2 digital coupon in the CVS app"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $3 ExtraBucks when you buy 2"
-    }
-   ],
-   "limit": "Load the app coupon first",
-   "ends": "2026-12-19",
-   "src": "I Heart CVS",
-   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html",
-   "also": [
-    {
-     "src": "The Krazy Coupon Lady",
-     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
-    }
-   ]
-  },
-  {
-   "id": "cvs-crest-3d-white-2",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Crest 3D White, Pro-Health or 3-in-1 toothpaste",
-   "buy": 2,
-   "pay": 5.0,
-   "final": 1.0,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "2 for $8"
-    },
-    {
-     "t": "coupon",
-     "x": "$3 off 2 digital coupon in the CVS app"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $3 ExtraBucks when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-maybelline-eyeshadow",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Beauty",
-   "item": "Maybelline Expert Wear eyeshadow",
-   "buy": 2,
-   "pay": 6.58,
-   "final": 0.79,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$4.79 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$3 off Maybelline coupon (app/CVS coupon)"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $5 ExtraBucks when you buy 2 Maybelline"
-    }
-   ],
-   "limit": "Holiday gift sets excluded",
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-neutrogena-wipes-2",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Beauty",
-   "item": "Neutrogena makeup remover wipes, 25 ct",
-   "buy": 2,
-   "pay": 9.98,
-   "final": 1.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$6.99 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$4 off 2 Neutrogena cleansing wipes coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $7 ExtraBucks when you buy 2"
-    }
-   ],
-   "limit": "7 and 21 ct packs excluded",
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "Southern Savers",
-     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
-    },
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-palmolive-dish",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Paper & kitchen",
-   "item": "Palmolive dish soap, 20 oz",
-   "buy": 2,
-   "pay": 4.68,
-   "final": 1.34,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$3.79, second one 50% off"
-    },
-    {
-     "t": "coupon",
-     "x": "$1 off Palmolive Ultra 18 oz+ coupon (expires 12/19)"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $2 ExtraBucks when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "Southern Savers",
-     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
-    },
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-old-spice-deodorant",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Old Spice Pure Sport deodorant",
-   "buy": 2,
-   "pay": 3.98,
-   "final": 0.99,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.49 each, buy 2 (buy one, get one 50% off)"
-    },
-    {
-     "t": "coupon",
-     "x": "$7 off 2 digital coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $2 ExtraBucks when you buy 2"
-    }
-   ],
-   "limit": "Multi-packs excluded",
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-head-shoulders",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Head & Shoulders shampoo, 10.6–12.5 oz",
-   "buy": 2,
-   "pay": 9.58,
-   "final": 2.29,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$6.79 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$4 off 2 CVS eCoupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $5 ExtraBucks when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
-  },
-  {
-   "id": "cvs-loreal-elvive",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "L'Oréal Elvive shampoo or conditioner, 12.6 oz",
-   "buy": 2,
-   "pay": 7.98,
-   "final": 2.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.49 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$3 off 2 digital coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $3 ExtraBucks when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "I Heart CVS",
-   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html",
-   "also": [
-    {
-     "src": "The Krazy Coupon Lady",
-     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
-    },
-    {
-     "src": "Southern Savers",
-     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
-    }
-   ]
-  },
-  {
-   "id": "cvs-sensodyne-pronamel-kids-2",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Sensodyne Pronamel Kids toothpaste",
-   "buy": 2,
-   "pay": 7.98,
-   "final": 1.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$4.49 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$1 off CVS store coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $5 ExtraBucks when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
-  },
-  {
-   "id": "cvs-cinnamon-toast-crunch",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Food",
-   "item": "Cinnamon Toast Crunch cereal",
-   "buy": 2,
-   "pay": 4.0,
-   "final": 1.58,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$2.50 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$1 off CVS store coupon"
-    },
-    {
-     "t": "rebate",
-     "x": "85¢ back in Fetch"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
-  },
-  {
-   "id": "cvs-tide-downy-bundle",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Laundry & cleaning",
-   "item": "Bundle: Tide 29 oz + Tide 84 oz + Downy Unstopables",
-   "buy": 3,
-   "pay": 23.47,
-   "final": 2.82,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.99 + $12.99 + $13.49 — buy one of each"
-    },
-    {
-     "t": "coupon",
-     "x": "$5 off Downy, $3 off Tide and $1 off Tide app coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
-    },
-    {
-     "t": "rebate",
-     "x": "$5 back from the P&G rebate"
-    }
-   ],
-   "limit": "1 ExtraBucks reward per week",
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-gain-downy-bundle",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Laundry & cleaning",
-   "item": "Bundle: Gain 81 oz + Gain Flings 42 ct + Downy 44 oz",
-   "buy": 3,
-   "pay": 26.47,
-   "final": 3.82,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$12.99 + $13.49 + $5.99 — buy one of each"
-    },
-    {
-     "t": "coupon",
-     "x": "$3, $2 and $1 off coupons"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
-    },
-    {
-     "t": "rebate",
-     "x": "$5 back from the P&G rebate"
-    }
-   ],
-   "limit": "1 ExtraBucks reward per week",
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-charmin-bounty-dawn",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Paper & kitchen",
-   "item": "Bundle: Charmin 6 ct + Bounty 6 ct + Dawn",
-   "buy": 3,
-   "pay": 28.97,
-   "final": 4.66,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$9.99 + $15.99 + $5.99 — buy one of each"
-    },
-    {
-     "t": "coupon",
-     "x": "$2 off Bounty and $1 off Charmin store coupons"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
-    },
-    {
-     "t": "rebate",
-     "x": "$5 back from the P&G rebate"
-    }
-   ],
-   "limit": "1 ExtraBucks reward per week",
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart CVS",
-     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1219.html"
-    }
-   ]
-  },
-  {
-   "id": "cvs-all-free-clear",
-   "store": "CVS",
-   "kind": "drugstore",
-   "cat": "Laundry & cleaning",
-   "item": "all Free Clear laundry detergent, 73 oz",
-   "buy": 2,
-   "pay": 23.98,
-   "final": 8.99,
-   "per": "about 16¢ a load",
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$11.99 each, buy 2 — about $7.74–$8.99 each depending on rebates"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $6 ExtraBucks when you buy 2"
-    },
-    {
-     "t": "rebate",
-     "x": "Southern Savers lists a $2.50 Ibotta offer that takes it to about $7.74 each"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
-   "also": [
-    {
-     "src": "Southern Savers",
-     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
-    }
-   ]
-  },
-  {
-   "id": "wag-neutrogena-cleansers",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Beauty",
-   "item": "Neutrogena cleansers or makeup remover towelettes",
-   "buy": 2,
-   "pay": 7.98,
-   "final": 0.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5.99 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$4 off 2 Neutrogena coupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $7 Register Rewards when you buy 2"
-    }
-   ],
-   "limit": "I Heart Wags lists about $2.49 each without the coupon",
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-  },
-  {
-   "id": "wag-colgate-dental",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Colgate, hello or Tom's of Maine dental care",
-   "buy": 2,
-   "pay": 8.0,
-   "final": 1.5,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$5 each, buy 2"
-    },
-    {
-     "t": "coupon",
-     "x": "$2 off Colgate eCoupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $5 Register Rewards when you buy 2"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-  },
-  {
-   "id": "wag-gillette-clear-gel",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Personal care",
-   "item": "Gillette Clear Gel deodorant, 3.8 oz",
-   "buy": 4,
-   "pay": 20.47,
-   "final": 2.39,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$8.49, buy one get one 50% off — buy 4"
-    },
-    {
-     "t": "coupon",
-     "x": "$5 off 3 eCoupon"
-    },
-    {
-     "t": "rewards",
-     "x": "Get $8 Register Rewards when you buy 4"
-    },
-    {
-     "t": "rebate",
-     "x": "$1.90 back in Fetch and $1 in Ibotta"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad"
-  },
-  {
-   "id": "wag-storage-bags",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Paper & kitchen",
-   "item": "Walgreens storage bags, 20 ct",
-   "buy": 3,
-   "pay": 4.29,
-   "final": 1.43,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$4.29, buy 1 get 2 free"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
-   "also": [
-    {
-     "src": "I Heart Wags",
-     "srcUrl": "https://www.iheartwags.com/2026/12/1213-1219.html"
-    },
-    {
-     "src": "Southern Savers",
-     "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-    }
-   ]
-  },
-  {
-   "id": "wag-ziploc",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Paper & kitchen",
-   "item": "Ziploc bags (select varieties)",
-   "buy": 1,
-   "pay": 3.29,
-   "final": 2.04,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$3.29"
-    },
-    {
-     "t": "rebate",
-     "x": "$1.25 back in Ibotta"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-  },
-  {
-   "id": "wag-tide-73oz",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Laundry & cleaning",
-   "item": "Tide liquid detergent, 73 oz (52 loads)",
-   "buy": 1,
-   "pay": 9.99,
-   "final": 9.99,
-   "per": "about 19¢ a load",
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$12.99"
-    },
-    {
-     "t": "coupon",
-     "x": "$3 off Tide coupon"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad"
-  },
-  {
-   "id": "wag-celsius",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Food",
-   "item": "Celsius sparkling energy drink, single can",
-   "buy": 3,
-   "pay": 6.0,
-   "final": 1.25,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "3 for $6"
-    },
-    {
-     "t": "rebate",
-     "x": "75¢ back each in Ibotta"
-    }
-   ],
-   "limit": "Ibotta limit 5",
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-  },
-  {
-   "id": "wag-poppi",
-   "store": "Walgreens",
-   "kind": "drugstore",
-   "cat": "Food",
-   "item": "Poppi prebiotic soda, single can",
-   "buy": 2,
-   "pay": 3.5,
-   "final": 1.75,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "2 for $4.50"
-    },
-    {
-     "t": "coupon",
-     "x": "$1 off 2 Walgreens eCoupon"
-    }
-   ],
-   "ends": "2026-12-19",
-   "src": "Southern Savers",
-   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-13-12-19/"
-  },
-  {
    "id": "wmt-tootsie-hoots",
    "store": "Walmart",
    "kind": "grocery",
@@ -988,14 +239,1089 @@
    "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
   },
   {
-   "id": "sr-st-joseph-aspirin",
+   "id": "wmt-tide-to-go-pen",
+   "store": "Walmart",
+   "kind": "grocery",
+   "cat": "Laundry & cleaning",
+   "item": "Tide To Go jumbo stain pen",
+   "buy": 1,
+   "pay": 5.97,
+   "final": 0,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.97"
+    },
+    {
+     "t": "rebate",
+     "x": "100% back ($5.97) in Fetch"
+    }
+   ],
+   "limit": "Rebates while they last",
+   "checked": "2026-12-20",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/couponing/freebies-and-moneymakers",
+   "also": [
+    {
+     "src": "The Krazy Coupon Lady",
+     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
+    }
+   ]
+  },
+  {
+   "id": "wmt-oxiclean-xtra",
+   "store": "Walmart",
+   "kind": "grocery",
+   "cat": "Laundry & cleaning",
+   "item": "Xtra Plus OxiClean liquid laundry detergent, 203 oz",
+   "buy": 1,
+   "pay": 10.98,
+   "final": 8.98,
+   "per": "5¢ a load",
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$10.98"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $2 Walmart Cash"
+    }
+   ],
+   "checked": "2026-12-20",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walmart-weekly-ad"
+  },
+  {
+   "id": "cvs-colgate-optic-white",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Colgate Optic White Advanced, Charcoal, Sensitive, Total or hello toothpaste",
+   "buy": 2,
+   "pay": 5.98,
+   "final": 0.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.99 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$6 off 2 digital coupon in the CVS app"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 ExtraBucks when you buy 2"
+    }
+   ],
+   "limit": "Load the app coupon first; some sites list about $3.49 each if it isn’t in your account",
+   "ends": "2026-12-26",
+   "src": "I Heart CVS",
+   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html",
+   "also": [
+    {
+     "src": "The Krazy Coupon Lady",
+     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-colgate-stain-fighter-2in1",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Colgate Optic White Stain Fighter, Max or 2-in-1 toothpaste",
+   "buy": 2,
+   "pay": 4.98,
+   "final": 0.99,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$3.99 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$3 off 2 digital coupon in the CVS app"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $3 ExtraBucks when you buy 2"
+    }
+   ],
+   "limit": "Load the app coupon first; Hip2Save shows it free with the $6 off 2 coupon if you have it",
+   "ends": "2026-12-26",
+   "src": "I Heart CVS",
+   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html",
+   "also": [
+    {
+     "src": "The Krazy Coupon Lady",
+     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-crest-3d-white-2",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Crest 3D White, Pro-Health or 3-in-1 toothpaste",
+   "buy": 2,
+   "pay": 5.0,
+   "final": 1.0,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "2 for $8"
+    },
+    {
+     "t": "coupon",
+     "x": "$3 off 2 digital coupon in the CVS app"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $3 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-maybelline-eyeshadow",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Beauty",
+   "item": "Maybelline Expert Wear eyeshadow",
+   "buy": 2,
+   "pay": 6.58,
+   "final": 0.79,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$4.79 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$3 off Maybelline coupon (app/CVS coupon)"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 ExtraBucks when you buy 2 Maybelline"
+    }
+   ],
+   "limit": "Holiday gift sets excluded",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-neutrogena-wipes-2",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Beauty",
+   "item": "Neutrogena makeup remover wipes, 25 ct",
+   "buy": 2,
+   "pay": 9.98,
+   "final": 1.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$6.99 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$4 off 2 Neutrogena cleansing wipes coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $7 ExtraBucks when you buy 2"
+    }
+   ],
+   "limit": "7 and 21 ct packs excluded",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    },
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+    },
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-palmolive-dish",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Palmolive dish soap, 20 oz",
+   "buy": 2,
+   "pay": 4.68,
+   "final": 1.34,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$3.79, second one 50% off"
+    },
+    {
+     "t": "coupon",
+     "x": "$1 off Palmolive Ultra 18 oz+ digital coupon (expires 12/26)"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $2 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    },
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-old-spice-deodorant",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Old Spice Pure Sport deodorant",
+   "buy": 2,
+   "pay": 3.98,
+   "final": 0.99,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.49 each, buy 2 (buy one, get one 50% off)"
+    },
+    {
+     "t": "coupon",
+     "x": "$7 off 2 digital coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $2 ExtraBucks when you buy 2"
+    }
+   ],
+   "limit": "Multi-packs excluded",
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-head-shoulders",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Head & Shoulders shampoo or 2-in-1, 10.6–12.5 oz",
+   "buy": 2,
+   "pay": 9.98,
+   "final": 2.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$6.79–$6.99 each, buy 2 — about $2.29–$2.49 each depending on store"
+    },
+    {
+     "t": "coupon",
+     "x": "$4 off 2 CVS eCoupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-loreal-elvive",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "L'Oréal Elvive shampoo or conditioner, 12.6 oz",
+   "buy": 2,
+   "pay": 7.98,
+   "final": 2.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.49 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$3 off 2 digital coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $3 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "I Heart CVS",
+   "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html",
+   "also": [
+    {
+     "src": "The Krazy Coupon Lady",
+     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+    },
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    },
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-sensodyne-pronamel-kids-2",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Sensodyne Pronamel Kids toothpaste",
+   "buy": 2,
+   "pay": 8.98,
+   "final": 1.99,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$4.49 each, buy 2"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+  },
+  {
+   "id": "cvs-cinnamon-toast-crunch",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Food",
+   "item": "Cinnamon Toast Crunch cereal",
+   "buy": 2,
+   "pay": 5.0,
+   "final": 2.08,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$2.50 each, must buy 2"
+    },
+    {
+     "t": "rebate",
+     "x": "85¢ back in Fetch"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+  },
+  {
+   "id": "cvs-tide-downy-bundle",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Laundry & cleaning",
+   "item": "Bundle: Tide 29 oz + Tide 84 oz + Downy Unstopables",
+   "buy": 3,
+   "pay": 23.47,
+   "final": 2.82,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.99 + $12.99 + $13.49 — buy one of each"
+    },
+    {
+     "t": "coupon",
+     "x": "$5 off Downy, $3 off Tide and $1 off Tide app coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
+    },
+    {
+     "t": "rebate",
+     "x": "$5 back from the P&G rebate"
+    }
+   ],
+   "limit": "1 ExtraBucks reward per week",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-gain-downy-bundle",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Laundry & cleaning",
+   "item": "Bundle: Gain 81 oz + Gain Flings 42 ct + Downy 44 oz",
+   "buy": 3,
+   "pay": 26.47,
+   "final": 3.82,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$12.99 + $13.49 + $5.99 — buy one of each"
+    },
+    {
+     "t": "coupon",
+     "x": "$3, $2 and $1 off coupons"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
+    },
+    {
+     "t": "rebate",
+     "x": "$5 back from the P&G rebate"
+    }
+   ],
+   "limit": "1 ExtraBucks reward per week",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-charmin-bounty-dawn",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Bundle: Charmin 6 ct + Bounty 6 ct + Dawn",
+   "buy": 3,
+   "pay": 28.97,
+   "final": 4.66,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$9.99 + $15.99 + $5.99 — buy one of each"
+    },
+    {
+     "t": "coupon",
+     "x": "$2 off Bounty and $1 off Charmin store coupons"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $10 ExtraBucks when you spend $30 on P&G"
+    },
+    {
+     "t": "rebate",
+     "x": "$5 back from the P&G rebate"
+    }
+   ],
+   "limit": "1 ExtraBucks reward per week",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-all-free-clear",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Laundry & cleaning",
+   "item": "all Free Clear laundry detergent, 73 oz",
+   "buy": 2,
+   "pay": 23.98,
+   "final": 8.99,
+   "per": "about 16¢ a load",
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$11.99 each, buy 2 — about $7.74–$8.99 each depending on rebates"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $6 ExtraBucks when you buy 2"
+    },
+    {
+     "t": "rebate",
+     "x": "Southern Savers lists a $2.50 Ibotta offer that takes it to about $7.74 each"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/cvs-ad-coupons-12-13-12-26/"
+    },
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-gillette-foamy",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Gillette Foamy shave foam, 11 oz",
+   "buy": 2,
+   "pay": 5.53,
+   "final": 1.27,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$3.69, second one 50% off"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $3 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "Hip2Save",
+     "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/"
+    }
+   ]
+  },
+  {
+   "id": "cvs-nexxus-hair-mask",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Beauty",
+   "item": "Nexxus hair mask (1 ct)",
+   "buy": 2,
+   "pay": 13.98,
+   "final": 2.99,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$6.99 each, buy 2"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $8 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/upcoming-cvs-ad/",
+   "also": [
+    {
+     "src": "The Krazy Coupon Lady",
+     "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+    }
+   ]
+  },
+  {
+   "id": "cvs-clairol-hair-color",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Beauty",
+   "item": "Clairol hair color",
+   "buy": 2,
+   "pay": 11.58,
+   "final": 2.79,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$7.29 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$3 off 1 box coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $6 ExtraBucks when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+  },
+  {
+   "id": "cvs-total-home-tissue",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "CVS Total Home facial tissue, 6 pack",
+   "buy": 3,
+   "pay": 5.49,
+   "final": 1.83,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.49, buy 1 get 2 free"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+  },
+  {
+   "id": "cvs-total-home-trash-bags",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "CVS Total Home kitchen trash bags, 13 gal, 40 ct",
+   "buy": 2,
+   "pay": 11.89,
+   "final": 5.95,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$11.89, buy 1 get 1 free"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad",
+   "also": [
+    {
+     "src": "I Heart CVS",
+     "srcUrl": "https://www.iheartcvs.com/2026/12/1213-1226.html"
+    }
+   ]
+  },
+  {
+   "id": "cvs-scott-1000",
+   "store": "CVS",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Scott 1000 toilet paper, 12 rolls",
+   "buy": 2,
+   "pay": 19.98,
+   "final": 7.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$10.99 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$2 off 2 Scott bath tissue coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 ExtraBucks when you spend $20"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/cvs-weekly-ad"
+  },
+  {
+   "id": "wag-oralb-floss-picks",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Oral-B dental floss picks, 75 ct",
+   "buy": 3,
+   "pay": 8.5,
+   "final": 0.83,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$4.50 each, buy 3"
+    },
+    {
+     "t": "coupon",
+     "x": "$5 off 3 Crest/Oral-B/Burt’s Bees digital coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $6 Register Rewards when you buy 3"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad"
+  },
+  {
+   "id": "wag-neutrogena-cleansers",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Beauty",
+   "item": "Neutrogena cleansers or makeup remover towelettes",
+   "buy": 2,
+   "pay": 7.98,
+   "final": 0.49,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.99 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$4 off 2 Neutrogena eCoupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $7 Register Rewards when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "wag-colgate-maxfresh",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Colgate Max Fresh or Optic White toothpaste, or Colgate Total mouthwash",
+   "buy": 2,
+   "pay": 8.0,
+   "final": 2.0,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$4 each, buy 2"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $4 Register Rewards when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "wag-tampax-pearl",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Tampax Pearl tampons, 18 ct",
+   "buy": 2,
+   "pay": 10.94,
+   "final": 2.97,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$7.29, second one 50% off"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 Register Rewards when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad"
+  },
+  {
+   "id": "wag-head-shoulders",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Personal care",
+   "item": "Head & Shoulders Classic Clean, 12.5 oz",
+   "buy": 2,
+   "pay": 10.0,
+   "final": 3.0,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$7 each, buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$4 off 2 digital coupon"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $4 Register Rewards when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad"
+  },
+  {
+   "id": "wag-celsius",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Food",
+   "item": "Celsius sparkling energy drink, single can",
+   "buy": 3,
+   "pay": 6.0,
+   "final": 1.25,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "3 for $6"
+    },
+    {
+     "t": "rebate",
+     "x": "75¢ back each in Ibotta"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "wag-poppi",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Food",
+   "item": "Poppi prebiotic soda, single can",
+   "buy": 2,
+   "pay": 3.5,
+   "final": 1.75,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "2 for $4.50"
+    },
+    {
+     "t": "coupon",
+     "x": "$1 off 2 Walgreens eCoupon"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "wag-tide-simply",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Laundry & cleaning",
+   "item": "Tide Simply liquid detergent, 31 oz (22 loads)",
+   "buy": 2,
+   "pay": 5.0,
+   "final": 2.5,
+   "per": "11¢ a load",
+   "steps": [
+    {
+     "t": "sale",
+     "x": "2 for $5, must buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "wag-gain-39oz",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Laundry & cleaning",
+   "item": "Gain liquid detergent, 39 oz (29 loads)",
+   "buy": 2,
+   "pay": 7.0,
+   "final": 3.5,
+   "per": "12¢ a load",
+   "steps": [
+    {
+     "t": "sale",
+     "x": "2 for $8, must buy 2"
+    },
+    {
+     "t": "coupon",
+     "x": "$1 off 1 Gain liquid digital coupon (one per bottle)"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "wag-trash-bags",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Walgreens twist-tie trash bags, 30 ct",
+   "buy": 3,
+   "pay": 5.99,
+   "final": 2.0,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$5.99, buy 1 get 2 free"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/walgreens-weekly-ad",
+   "also": [
+    {
+     "src": "Southern Savers",
+     "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+    }
+   ]
+  },
+  {
+   "id": "wag-angel-soft-quilted",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Angel Soft 16 mega rolls or Quilted Northern Ultra 9 mega rolls",
+   "buy": 2,
+   "pay": 12.0,
+   "final": 3.5,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "2 for $14"
+    },
+    {
+     "t": "coupon",
+     "x": "Two $1 off coupons (Quilted Northern eCoupon expires 12/20)"
+    },
+    {
+     "t": "rewards",
+     "x": "Get $5 Register Rewards when you buy 2"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "wag-kleenex",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Kleenex facial tissue",
+   "buy": 3,
+   "pay": 5.0,
+   "final": 1.67,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "3 for $5"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "wag-gain-dish-soap",
+   "store": "Walgreens",
+   "kind": "drugstore",
+   "cat": "Paper & kitchen",
+   "item": "Gain Ultra EZ-Squeeze dish soap",
+   "buy": 1,
+   "pay": 1.99,
+   "final": 1.99,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$1.99"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "Southern Savers",
+   "srcUrl": "https://www.southernsavers.com/walgreens-ad-coupons-12-20-12-26/"
+  },
+  {
+   "id": "sr-colgate-toothpaste",
    "store": "ShopRite",
    "kind": "grocery",
    "cat": "Personal care",
-   "item": "St. Joseph safety-coated aspirin",
+   "item": "Colgate toothpaste, 6 oz",
    "buy": 1,
-   "pay": 0.49,
-   "final": 0.49,
+   "pay": 0.99,
+   "final": 0.99,
    "steps": [
     {
      "t": "sale",
@@ -1003,61 +1329,13 @@
     },
     {
      "t": "coupon",
-     "x": "$1.50 off ShopRite eCoupon"
+     "x": "$1 off ShopRite eCoupon"
     }
    ],
    "limit": "Price Plus card required; limit 4",
-   "ends": "2026-12-19",
+   "ends": "2026-12-26",
    "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
-  },
-  {
-   "id": "sr-colgate-toothpaste",
-   "store": "ShopRite",
-   "kind": "grocery",
-   "cat": "Personal care",
-   "item": "Colgate toothpaste",
-   "buy": 2,
-   "pay": 2.0,
-   "final": 1.0,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "2 for $6"
-    },
-    {
-     "t": "coupon",
-     "x": "$4 off 2 ShopRite eCoupon"
-    }
-   ],
-   "limit": "Price Plus card required; buy 2; limit 4",
-   "ends": "2026-12-19",
-   "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
-  },
-  {
-   "id": "sr-colgate-mouthwash-brush",
-   "store": "ShopRite",
-   "kind": "grocery",
-   "cat": "Personal care",
-   "item": "Colgate mouthwash or toothbrush (mix or match)",
-   "buy": 2,
-   "pay": 2.0,
-   "final": 1.0,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "2 for $6"
-    },
-    {
-     "t": "coupon",
-     "x": "$4 off 2 ShopRite eCoupon"
-    }
-   ],
-   "limit": "Price Plus card required; buy 2; limit 4",
-   "ends": "2026-12-19",
-   "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
+   "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/shoprite-coupon-deals-week-of-12-20-2.html"
   },
   {
    "id": "sr-college-inn-broth",
@@ -1079,47 +1357,29 @@
     }
    ],
    "limit": "Price Plus card required; limit 4",
-   "ends": "2026-12-19",
+   "ends": "2026-12-26",
    "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
-  },
-  {
-   "id": "sr-vaseline",
-   "store": "ShopRite",
-   "kind": "grocery",
-   "cat": "Personal care",
-   "item": "Vaseline petroleum jelly",
-   "buy": 1,
-   "pay": 1.49,
-   "final": 1.49,
-   "steps": [
+   "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/shoprite-coupon-deals-week-of-12-20-2.html",
+   "also": [
     {
-     "t": "sale",
-     "x": "$3.49"
-    },
-    {
-     "t": "coupon",
-     "x": "$2 off ShopRite eCoupon"
+     "src": "Living Rich With Coupons",
+     "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/college-inn-broth-cartons-just-0-99-each-at-shoprite-swagbucks-2.html"
     }
-   ],
-   "limit": "Price Plus card required; limit 4",
-   "ends": "2026-12-19",
-   "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
+   ]
   },
   {
-   "id": "sr-pepsi-2l",
+   "id": "sr-canada-dry-2l",
    "store": "ShopRite",
    "kind": "grocery",
    "cat": "Food",
-   "item": "Pepsi 2-liter",
+   "item": "Canada Dry ginger ale, 2 liter",
    "buy": 4,
-   "pay": 6.0,
-   "final": 1.5,
+   "pay": 5.0,
+   "final": 1.25,
    "steps": [
     {
      "t": "sale",
-     "x": "4 for $10"
+     "x": "4 for $9"
     },
     {
      "t": "coupon",
@@ -1127,57 +1387,33 @@
     }
    ],
    "limit": "Price Plus card required; buy 4; limit 4",
-   "ends": "2026-12-19",
+   "ends": "2026-12-26",
    "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
+   "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/shoprite-coupon-deals-week-of-12-20-2.html"
   },
   {
-   "id": "sr-chex",
+   "id": "sr-cool-whip",
    "store": "ShopRite",
    "kind": "grocery",
    "cat": "Food",
-   "item": "General Mills Chex cereal",
+   "item": "Cool Whip topping, 8 oz",
    "buy": 2,
-   "pay": 3.98,
-   "final": 1.49,
+   "pay": 3.0,
+   "final": 1.5,
    "steps": [
     {
      "t": "sale",
-     "x": "$1.99 each (half price), buy 2"
+     "x": "$1.99 each, buy 2"
     },
     {
-     "t": "rebate",
-     "x": "$1 back on 2 in Ibotta"
+     "t": "coupon",
+     "x": "98¢ off 2 ShopRite eCoupon"
     }
    ],
-   "limit": "Price Plus card required; limit 4",
-   "ends": "2026-12-19",
+   "limit": "Price Plus card required; buy 2; limit 4",
+   "ends": "2026-12-26",
    "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
-  },
-  {
-   "id": "sr-fage-sour-cream",
-   "store": "ShopRite",
-   "kind": "grocery",
-   "cat": "Food",
-   "item": "Fage Squeeze sour cream, 14 oz",
-   "buy": 1,
-   "pay": 1.99,
-   "final": 1.49,
-   "steps": [
-    {
-     "t": "sale",
-     "x": "$1.99"
-    },
-    {
-     "t": "rebate",
-     "x": "50¢ back in Ibotta"
-    }
-   ],
-   "limit": "Price Plus card required; limit 4",
-   "ends": "2026-12-19",
-   "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
+   "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/shoprite-coupon-deals-week-of-12-20-2.html"
   },
   {
    "id": "sr-russet-potatoes",
@@ -1198,10 +1434,95 @@
      "x": "$1.50 off ShopRite eCoupon"
     }
    ],
-   "limit": "Price Plus card required; limit 1",
+   "limit": "Price Plus card required; limit 1; holiday store coupon needs a $25 purchase",
    "ends": "2026-12-26",
    "src": "Living Rich With Coupons",
-   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2"
+   "srcUrl": "https://www.livingrichwithcoupons.com/shoprite-coupons-2",
+   "also": [
+    {
+     "src": "Living Rich With Coupons",
+     "srcUrl": "https://www.livingrichwithcoupons.com/2026/12/shoprite-coupon-deals-week-of-12-20-2.html"
+    }
+   ]
+  },
+  {
+   "id": "tgt-del-monte-green-beans",
+   "store": "Target",
+   "kind": "grocery",
+   "cat": "Food",
+   "item": "Del Monte cut green beans, 14.5 oz",
+   "buy": 4,
+   "pay": 3.8,
+   "final": 0.95,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "4 for $4"
+    },
+    {
+     "t": "coupon",
+     "x": "5% off with Target Circle"
+    }
+   ],
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad"
+  },
+  {
+   "id": "tgt-halfday-tea",
+   "store": "Target",
+   "kind": "grocery",
+   "cat": "Food",
+   "item": "Halfday prebiotic iced tea, 12 oz",
+   "buy": 1,
+   "pay": 2.65,
+   "final": 0.65,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$2.79"
+    },
+    {
+     "t": "coupon",
+     "x": "5% off with Target Circle"
+    },
+    {
+     "t": "rebate",
+     "x": "$2 back in Fetch"
+    }
+   ],
+   "limit": "Rebates while they last",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad"
+  },
+  {
+   "id": "tgt-bibigo-ramyun",
+   "store": "Target",
+   "kind": "grocery",
+   "cat": "Food",
+   "item": "Bibigo KBBQ ramyun noodles, 3.46 oz",
+   "buy": 1,
+   "pay": 2.37,
+   "final": 0.87,
+   "steps": [
+    {
+     "t": "sale",
+     "x": "$2.49"
+    },
+    {
+     "t": "coupon",
+     "x": "5% off with Target Circle"
+    },
+    {
+     "t": "rebate",
+     "x": "$1.50 back in Ibotta"
+    }
+   ],
+   "limit": "Rebates while they last",
+   "ends": "2026-12-26",
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/store-hacks/target-weekly-ad"
   }
  ],
  "clip": [
