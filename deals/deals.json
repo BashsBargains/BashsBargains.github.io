@@ -1,6 +1,30 @@
 {
- "updated": 1797763085935,
+ "updated": 1797763157862,
  "deals": [
+  {
+   "id": "web-lg-55-oled-b3-target-20261220",
+   "item": "LG 55\" Class 4K OLED Smart TV (OLED55B3)",
+   "store": "Target",
+   "price": 714.99,
+   "was": 1299.99,
+   "notes": "Listed on Target's clearance page at about 45% off. Clearance stock can sell out fast.",
+   "at": 1797763157862,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/lg-55-34-class-4k-oled-uhd-tv-oled55b3/-/A-88752591"
+  },
+  {
+   "id": "web-rubbermaid-30pc-easy-store-target-20261220",
+   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Half off on Target's clearance page. Handy for holiday leftovers.",
+   "at": 1797763157862,
+   "src": "Target",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-murdle-books-20261219",
    "item": "Murdle Mystery Puzzle Books",
