@@ -1,6 +1,74 @@
 {
- "updated": 1797680254031,
+ "updated": 1797765951655,
  "offers": [
+  {
+   "id": "woot-little-one-sale-20261220",
+   "title": "Woot Everything for Your Little One Sale (up to 72% off)",
+   "price": 7,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Toys & Games"
+   ],
+   "url": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html",
+   "start": "2026-12-20T04:58:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html",
+   "notes": "Baby and kids gear from $7. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-britax-willow-brook-20261220",
+   "title": "Britax Willow Brook S+ Travel System (stroller + infant car seat)",
+   "price": 200,
+   "was": 470,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html",
+   "start": "2026-12-20T04:58:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html",
+   "notes": "Part of the Little One sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-multipack-apparel-20261220",
+   "title": "Woot Multi-Pack Apparel Finds (from $5.99)",
+   "price": 5.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://dealnews.com/Multi-Pack-Apparel-Finds-at-Woot-for-From-5-99-free-shipping-w-Prime/22522390.html",
+   "start": "2026-12-20T05:24:00-05:00",
+   "end": "2026-12-26T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Multi-Pack-Apparel-Finds-at-Woot-for-From-5-99-free-shipping-w-Prime/22522390.html",
+   "notes": "Includes a 6-pack of men's fleece joggers with zip pockets for $32.99. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-shoe-sale-20261220",
+   "title": "Woot Shoe Good to Be True Sale (up to 70% off)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Woot-Shoe-Good-to-Be-True-Sale-Up-to-70-off-free-shipping-w-Prime/22522360.html",
+   "start": "2026-12-20T04:54:00-05:00",
+   "end": "2026-12-26T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Shoe-Good-to-Be-True-Sale-Up-to-70-off-free-shipping-w-Prime/22522360.html",
+   "notes": "Men's, women's, kids' and unisex shoes sorted by size. Free shipping with Prime, otherwise $6."
+  },
   {
    "id": "woot-personal-care-sale-20261218",
    "title": "Woot Personal Care Sale (up to 80% off)",
@@ -498,38 +566,6 @@
    "notes": "Part of Woot's Gifts Under $10 sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-samsung-odyssey-oled-m9-20261215",
-   "title": "Samsung 32\" Odyssey OLED M9 4K Smart Monitor (M90SF)",
-   "price": 997.99,
-   "was": 1999.99,
-   "cond": "New",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://computers.woot.com/offers/new-samsung-32-4k-m9-series-gaming-monitor-5",
-   "start": "2026-12-15T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-ninja-blast-2pk-20261215",
-   "title": "Ninja Blast Portable Blender 2-Pack, 18 oz",
-   "price": 79.99,
-   "was": 129.99,
-   "cond": "New",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://home.woot.com/offers/ninja-blast-two-pack-portable-blender",
-   "start": "2026-12-15T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-dewalt-dcl043-20261215",
    "title": "DeWalt DCL043 20V MAX LED Work Light (tool only)",
    "price": 59.99,
@@ -545,38 +581,6 @@
    "src": "Koupon",
    "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
    "notes": "Battery not included. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-galaxy-s25-ultra-512-20261215",
-   "title": "Samsung Galaxy S25 Ultra 512GB, unlocked",
-   "price": 849.99,
-   "was": 1419.99,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/samsung-sm-s938u1-s25-ultra-512gb-unlocked-jectblack-jectb",
-   "start": "2026-12-15T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-soundcore-rave-neo-2-20261215",
-   "title": "Soundcore by Anker Rave Neo 2 Portable Speaker",
-   "price": 84.99,
-   "was": 129.95,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/anker-a33a1-soundcore-anker-rave-neo-2z",
-   "start": "2026-12-15T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-kitchenaid-mini-mitts-20261215",
@@ -614,23 +618,6 @@
    "notes": "$10 off when you buy 2 or more. Blankets, chairs, speakers, inflatables. Free shipping with Prime."
   },
   {
-   "id": "woot-refurb-iphones-20261201",
-   "title": "Refurbished Apple iPhones, Grade A (iPhone 14 from $255, iPhone 15 $410)",
-   "price": 255,
-   "was": 0,
-   "cond": "Refurbished",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": "2026-12-19T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22455147.html",
-   "notes": "Grade A with replaced parts and a 90-day warranty. Free shipping with Prime."
-  },
-  {
    "id": "woot-dec-best-sellers-20261202",
    "title": "Woot December Best Sellers (up to 99% off)",
    "price": 4,
@@ -663,24 +650,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Grade-A-Refurb-Unlocked-Apple-iPhone-13-Pro-128-GB-Replaced-Parts-for-300-free-shipping-w-Prime/22462286.html",
    "notes": "Near the best price DealNews has seen. Has a replaced part (shows a notice in Settings), not AppleCare eligible, battery at least 85%. 90-day Woot warranty. Free shipping with Prime."
-  },
-  {
-   "id": "woot-team-spirit-20261206",
-   "title": "Woot Team Spirit Sale: NFL & college fan gear (up to 82% off)",
-   "price": 21.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors",
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Woot-Team-Spirit-Sale-Up-to-82-off-free-shipping-w-Prime/22469988.html",
-   "start": "2026-12-06T14:05:00-05:00",
-   "end": "2026-12-19T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Team-Spirit-Sale-Up-to-82-off-free-shipping-w-Prime/22469988.html",
-   "notes": "Lowest: Foco NFL oversized wearable throw $21.99 (list $75). Free shipping with Prime."
   },
   {
    "id": "woot-dec-prime-exclusive-20261207",
@@ -977,22 +946,6 @@
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/Olight-De-Walt-Flashlight-Deals-at-Woot-Up-to-57-off-extra-10-to-15-off-free-shipping-w-Prime/22497214.html",
    "notes": "Code FLASH10: extra 15% off for new customers, 10% off for returning. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-jbl-charge5-20261213",
-   "title": "JBL Charge 5 Portable Waterproof Speaker (Blue)",
-   "price": 109.95,
-   "was": 179.95,
-   "cond": "New",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://electronics.woot.com/offers/jbl-jblcharge5be-nr-charge-5-blue",
-   "start": "2026-12-15T10:00:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-gifts-under-50-20261211",
