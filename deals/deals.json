@@ -1,16 +1,338 @@
 {
- "updated": 1797680367467,
+ "updated": 1797763085935,
  "deals": [
   {
-   "id": "web-starbucks-egift-50-20261219",
-   "item": "$50 Starbucks eGift Card (digital delivery)",
+   "id": "web-murdle-books-20261219",
+   "item": "Murdle Mystery Puzzle Books",
    "store": "Amazon",
-   "price": 42.5,
+   "price": 7.72,
+   "was": 16,
+   "notes": "Popular logic-mystery books from $7.72, a fun gift for puzzle lovers of any age.",
+   "at": 1797741900000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/murdle-book/"
+  },
+  {
+   "id": "web-step2-mega-easel-kohls-20261219",
+   "item": "Step2 Mega Masterpiece Easel with Chalkboard & Dry Erase",
+   "store": "Kohl's",
+   "price": 64.99,
+   "was": 129.99,
+   "notes": "Half off and ships free, plus you get $10 Kohl's Cash. Promo codes don't apply to this one.",
+   "at": 1797729300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-sale/",
+   "url": "https://www.kohls.com/product/prd-8206640/step2-mega-masterpiece-easel-with-chalkboard-dry-erase-surface.jsp"
+  },
+  {
+   "id": "web-cuddl-duds-heated-throw-kohls-20261219",
+   "item": "Cuddl Duds Plush Heated Throw Blanket",
+   "store": "Kohl's",
+   "price": 33.74,
+   "was": 74.99,
+   "notes": "Use code TAKE25OFF at checkout. Cozy gift for anyone who is always cold.",
+   "at": 1797729300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-sale/",
+   "url": "https://www.kohls.com/product/prd-6931946/cuddl-duds-plush-heated-throw-blanket.jsp"
+  },
+  {
+   "id": "web-big-one-washcloths-kohls-20261219",
+   "item": "The Big One Solid Washcloths, 6-Pack",
+   "store": "Kohl's",
+   "price": 2.99,
+   "was": 5.99,
+   "notes": "Use code TAKE25OFF. About 50 cents a washcloth.",
+   "at": 1797729300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-sale/",
+   "url": "https://www.kohls.com/product/prd-6889324/the-big-one-solid-6-pack-washcloths.jsp"
+  },
+  {
+   "id": "web-brilliance-initial-set-kohls-20261219",
+   "item": "Brilliance Cubic Zirconia Initial Necklace & Earrings Set",
+   "store": "Kohl's",
+   "price": 16.49,
    "was": 50,
-   "notes": "Pay $42.50 for a $50 card, delivered by email. Easy way to stretch the coffee budget lol.",
-   "at": 1797680307467,
+   "notes": "Use code TAKE25OFF. Personalized-looking gift for under $17.",
+   "at": 1797729300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-sale/",
+   "url": "https://www.kohls.com/product/prd-8518465/brilliance-cubic-zirconia-script-initial-pendant-necklace-stud-earrings-set.jsp"
+  },
+  {
+   "id": "web-jollidays-ugly-sweater-kohls-20261219",
+   "item": "Jollidays Women's Ugly Christmas Sweaters",
+   "store": "Kohl's",
+   "price": 14.99,
+   "was": 39.99,
+   "notes": "Use code TAKE25OFF. Just in time for holiday parties.",
+   "at": 1797729300000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-sale/"
+  },
+  {
+   "id": "web-gold-bond-body-cream-20261219",
+   "item": "Gold Bond Body Cream, 14 oz (3 scents)",
+   "store": "Amazon",
+   "price": 4.72,
+   "was": 11.99,
+   "notes": "Under $5 for the big tub when you check out with Subscribe & Save (cancel anytime). Great for dry winter skin.",
+   "at": 1797726600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/gold-bond-lotion/",
+   "url": "https://www.amazon.com/dp/B0GY5YZBKF"
+  },
+  {
+   "id": "web-lowes-penguin-door-decor-20261219",
+   "item": "Holiday Living 30.75\" Animated Penguin Door Decoration",
+   "store": "Lowe's",
+   "price": 79.5,
+   "was": 159,
+   "notes": "Half off in Lowe's Christmas clearance online. In-store prices may be lower.",
+   "at": 1797723900000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-lowes-led-capybara-20261219",
+   "item": "Holiday Living 24\" LED Capybara Outdoor Christmas Decoration",
+   "store": "Lowe's",
+   "price": 34.99,
+   "was": 69.98,
+   "notes": "50% off lighted yard decor in the Lowe's holiday clearance.",
+   "at": 1797723900000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-lowes-gingerbread-girl-20261219",
+   "item": "Holiday Living 2' LED Gingerbread Girl Yard Decoration",
+   "store": "Lowe's",
+   "price": 24.99,
+   "was": 49.98,
+   "notes": "Half off lighted yard decoration, Lowe's Christmas clearance.",
+   "at": 1797723900000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-vaseline-lip-balm-5pk-20261219",
+   "item": "Vaseline Lip Balm Holiday 5-Pack",
+   "store": "Amazon",
+   "price": 9.89,
+   "was": 17.99,
+   "notes": "Clip the 40% off coupon (not showing for everyone) and pick Subscribe & Save. Easy stocking stuffers.",
+   "at": 1797723000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/vaseline-lip-balm/",
+   "url": "https://www.amazon.com/dp/B0HFP2Y1BH"
+  },
+  {
+   "id": "web-magnolia-silos-mug-20261219",
+   "item": "Magnolia No. 16 Saturday at the Silos Stoneware Mug",
+   "store": "Magnolia",
+   "price": 3.98,
+   "was": 18,
+   "notes": "Part of Magnolia's up-to-75%-off sale on Magnolia.com.",
+   "at": 1797713100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/magnolia-sale/"
+  },
+  {
+   "id": "web-magnolia-scalloped-bowl-20261219",
+   "item": "Magnolia 13\" Oversized Black Scalloped Serving Bowl",
+   "store": "Magnolia",
+   "price": 11.98,
+   "was": 63,
+   "notes": "Over 80% off a big serving bowl for holiday tables, on Magnolia.com.",
+   "at": 1797713100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/magnolia-sale/"
+  },
+  {
+   "id": "web-magnolia-foster-mirror-20261219",
+   "item": "Magnolia Foster Carved Wood Mirror",
+   "store": "Magnolia",
+   "price": 79.99,
+   "was": 198,
+   "notes": "60% off a decorative wood mirror in the Magnolia.com sale.",
+   "at": 1797713100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/magnolia-sale/"
+  },
+  {
+   "id": "web-scenario-puff-sleeve-dress-walmart-20261219",
+   "item": "Scenario Women's Short Puff Sleeve Seamed Dress (Dark Navy)",
+   "store": "Walmart",
+   "price": 8.92,
+   "was": 24.98,
+   "notes": "One of several Walmart dresses under $10 right now. Prices vary by size.",
+   "at": 1797709800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-dresses/"
+  },
+  {
+   "id": "web-mrs-meyers-peppermint-spray-20261219",
+   "item": "Mrs. Meyer's Peppermint Multi-Surface Spray, 16 oz",
+   "store": "Amazon",
+   "price": 2.94,
+   "was": 5.99,
+   "notes": "Holiday peppermint scent for under $3 with Subscribe & Save.",
+   "at": 1797704220000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/mrs-meyers-multi-surface-spray/",
+   "url": "https://www.amazon.com/dp/B01LCYTTIG"
+  },
+  {
+   "id": "web-old-el-paso-queso-2pk-20261219",
+   "item": "Old El Paso Creamy Queso Taco Sauce, 9 oz (2-Pack)",
+   "store": "Amazon",
+   "price": 3.8,
+   "was": 9.98,
+   "notes": "About $1.90 a bottle with Subscribe & Save.",
+   "at": 1797701880000,
    "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20559081-50-starbucks-gift-card-digital-42-50-amazon?src=frontpage"
+   "srcUrl": "https://slickdeals.net/f/20562180-2-pack-9-oz-old-el-paso-creamy-queso-taco-sauce-3-80-1-90-each-w-s-s-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-lego-grogu-homestead-20261219",
+   "item": "LEGO Star Wars Grogu's Homestead",
+   "store": "Amazon",
+   "price": 10,
+   "was": 19.99,
+   "notes": "Half off a small Star Wars set, a nice stocking-sized LEGO gift.",
+   "at": 1797701040000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-lego/",
+   "url": "https://www.amazon.com/dp/B0FMSBP2TL"
+  },
+  {
+   "id": "web-lego-miles-morales-mech-20261219",
+   "item": "LEGO Marvel Miles Morales Mech vs. Spider-Man",
+   "store": "Amazon",
+   "price": 8.99,
+   "was": 14.99,
+   "notes": "40% off. Under $10 Spidey gift for younger builders.",
+   "at": 1797701040000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-lego/",
+   "url": "https://www.amazon.com/dp/B0FMS81CZK"
+  },
+  {
+   "id": "web-lego-at-st-endor-smartplay-20261219",
+   "item": "LEGO Star Wars SMART Play: AT-ST Attack on Endor",
+   "store": "Amazon",
+   "price": 29.99,
+   "was": 49.99,
+   "notes": "$20 off one of the newer SMART Play Star Wars sets.",
+   "at": 1797701040000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-lego/",
+   "url": "https://www.amazon.com/dp/B0FMYWSMDF"
+  },
+  {
+   "id": "web-verb-ghost-duo-20261219",
+   "item": "VERB Ghost Shampoo & Conditioner Duo, 12 oz",
+   "store": "Amazon",
+   "price": 23.1,
+   "was": 39,
+   "notes": "Choose Subscribe & Save and the extra discount shows at checkout. Lightweight salon brand hair care.",
+   "at": 1797699840000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/verb-haircare/",
+   "url": "https://www.amazon.com/dp/B075ZH5Z9F"
+  },
+  {
+   "id": "web-persil-110-loads-20261219",
+   "item": "Persil Intense Fresh Liquid Laundry Detergent, 110 Loads",
+   "store": "Amazon",
+   "price": 9.96,
+   "was": 16.77,
+   "notes": "Clip the 30% off coupon and use Subscribe & Save to get it under $10, roughly 9 cents a load.",
+   "at": 1797697980000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-persil-laundry-detergent/",
+   "url": "https://www.amazon.com/dp/B07L5YKGCC"
+  },
+  {
+   "id": "web-north-face-jester-lumbar-20261219",
+   "item": "The North Face Jester Lumbar Pack (Lemon Mist-Pear)",
+   "store": "Amazon",
+   "price": 12.22,
+   "was": 30,
+   "notes": "Name-brand fanny pack for about 60% off in this color.",
+   "at": 1797694860000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/the-north-face-fanny-pack/",
+   "url": "https://www.amazon.com/dp/B0F98N1ZNY"
+  },
+  {
+   "id": "web-kind-breakfast-bars-36pk-20261219",
+   "item": "KIND Breakfast Protein Bars, 36-Pack",
+   "store": "Amazon",
+   "price": 14.8,
+   "was": 29.99,
+   "notes": "Clip the 40% off coupon on the page and choose Subscribe & Save. About 41 cents a bar for grab-and-go mornings.",
+   "at": 1797692040000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kind-bars/",
+   "url": "https://www.amazon.com/dp/B0GF43FS9H"
+  },
+  {
+   "id": "web-hello-kitty-mini-bag-walmart-20261219",
+   "item": "Hello Kitty & Friends Kids Faux Leather Mini Shoulder Bag",
+   "store": "Walmart",
+   "price": 6.99,
+   "was": 15,
+   "notes": "Cute stocking stuffer for under $7. Disney Princess version also on sale.",
+   "at": 1797690780000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20561805-disney-princess-or-hello-kitty-kids-faux-leather-mini-shoulder-bag-6-99"
+  },
+  {
+   "id": "web-razer-basilisk-v3-20261219",
+   "item": "Razer Basilisk V3 Wired RGB Gaming Mouse",
+   "store": "Amazon",
+   "price": 30,
+   "was": 70,
+   "notes": "Well-reviewed gaming mouse for less than half price.",
+   "at": 1797688260000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20559444-razer-basilisk-v3-wired-chroma-rgb-ergonomic-gaming-mouse-30-free-shipping-w-prime-or-on-orders-over-35"
+  },
+  {
+   "id": "web-nat-tree-4-5ft-dunhill-20261219",
+   "item": "National Tree Company 4.5 ft Pre-Lit Dunhill Fir Christmas Tree (multicolor lights)",
+   "store": "Amazon",
+   "price": 38.82,
+   "was": 178,
+   "notes": "Big markdown, but it arrives after Christmas. Good for next year or a late tree.",
+   "at": 1797687240000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20562318-national-tree-company-4-5-pre-lit-dunhill-fir-artificial-christmas-tree-w-450-multicolor-lights-stand-38-82-free-shipping"
+  },
+  {
+   "id": "web-ogx-argan-oil-20261219",
+   "item": "OGX Renewing + Argan Oil of Morocco Penetrating Hair Oil, 3.3 oz",
+   "store": "Amazon",
+   "price": 3.45,
+   "was": 11,
+   "notes": "Under $3.50 with Subscribe & Save.",
+   "at": 1797686100000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20562102-3-3-oz-ogx-renewing-argan-oil-of-morocco-extra-penetrating-hair-oil-3-44-w-s-s-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-grinch-blanket-sleeper-walmart-20261219",
+   "item": "Dr. Seuss The Grinch Boys' Hooded Blanket Sleeper (sizes 4-12)",
+   "store": "Walmart",
+   "price": 7.99,
+   "was": 17,
+   "notes": "Under $8 for Christmas-morning PJs. Free shipping with Walmart+ or $35 orders.",
+   "at": 1797685740000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20560854-dr-seuss-the-grinch-hooded-one-piece-blanket-sleeper-sizes-4-12-7-99-free-shipping-w-walmart-or-on-35"
   },
   {
    "id": "web-harman-kardon-onyx-studio-8-20261219",
@@ -24,28 +346,6 @@
    "srcUrl": "https://slickdeals.net/f/20498490-harman-kardon-onyx-studio-8-portable-stereo-bluetooth-speaker-3-colors-100-free-s-h?attrsrc=Frontpage%3AType%3AMissed&src=frontpage"
   },
   {
-   "id": "web-airpods-max-2-amazon-20261219",
-   "item": "Apple AirPods Max 2 Wireless Over-Ear Headphones",
-   "store": "Amazon",
-   "price": 399,
-   "was": 549,
-   "notes": "$150 off with free shipping. The big over-ear ones, finally under $400.",
-   "at": 1797680067467,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?src=frontpage"
-  },
-  {
-   "id": "web-airtag-4pack-gen2-bestbuy-20261219",
-   "item": "Apple AirTag 4-Pack (2nd Generation)",
-   "store": "Best Buy",
-   "price": 78.99,
-   "was": 99,
-   "notes": "Free shipping at Best Buy. Keys, bags, luggage — stop losing stuff lol.",
-   "at": 1797679947467,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20492952-apple-airtag-4-pack-2nd-generation-79-99-best-buy?src=frontpage"
-  },
-  {
    "id": "web-brooks-glycerin-flex-dicks-20261219",
    "item": "Brooks Men's Glycerin Flex Running Shoes (various colors)",
    "store": "Dick's Sporting Goods",
@@ -55,28 +355,6 @@
    "at": 1797679827467,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20549805-brooks-men-s-glycerin-flex-running-shoes-various-89-98-free-shipping?src=frontpage"
-  },
-  {
-   "id": "web-popeyes-12pc-wings-tenders-20261219",
-   "item": "Popeyes 12-Piece Wings (boneless or bone-in) or 12-Piece Tenders",
-   "store": "Popeyes",
-   "price": 12,
-   "notes": "Rewards members (free to join) — $12 for 12 pieces through Dec 21, app or site pickup. Dinner handled lol.",
-   "at": 1797679707467,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20556072-select-popeyes-stores-12-pc-wings-boneless-or-bone-in-or-12-pc-tenders-12-free-pickup-valid-thru-12-21?src=frontpage",
-   "expires": 1797915540000
-  },
-  {
-   "id": "web-lego-minecraft-evoker-village-20261219",
-   "item": "LEGO Minecraft Evoker Village Attack Set, 607 Pieces (21596)",
-   "store": "Amazon",
-   "price": 71.96,
-   "was": 90,
-   "notes": "Free shipping; also $71.96 at Walmart and $71.99 at Target if Amazon sells through.",
-   "at": 1797679587467,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20497176-607-pcs-lego-minecraft-evoker-village-attack-21596-71-99-free-s-h-at-target?src=frontpage"
   },
   {
    "id": "web-samsonite-omni2-24-woot-20261219",
@@ -99,17 +377,6 @@
    "at": 1797679347467,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20527518-nike-men-s-kobe-offcourt-slides-4-colors-17-23-free-shipping-on-50?src=frontpage"
-  },
-  {
-   "id": "web-spyder-80pc-bit-set-lowes-20261219",
-   "item": "Spyder 80-Piece 1/4\" Impact Driver Bit Set",
-   "store": "Lowe's",
-   "price": 19.98,
-   "was": 30,
-   "notes": "Free shipping for MyLowe's Rewards members (free to join) or free store pickup where in stock.",
-   "at": 1797679227467,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20520024-spyder-80-piece-1-4-mach-blue-impact-driver-bit-set-19-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?src=frontpage"
   },
   {
    "id": "web-cottonelle-32pk-amazon-20261219",
@@ -143,6 +410,28 @@
    "at": 1797678867467,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/walmart-womens-sweaters/"
+  },
+  {
+   "id": "web-lego-lucky-bamboo-walmart-20261219",
+   "item": "LEGO Botanicals Lucky Bamboo (325 pieces)",
+   "store": "Walmart",
+   "price": 24,
+   "was": 38,
+   "notes": "Comes with $9 in Walmart Cash too, so it works out even cheaper. Free pickup.",
+   "at": 1797676980000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20559510-9-wm-cash-lego-botanicals-lucky-bamboo-10344-325-pieces-24"
+  },
+  {
+   "id": "web-nat-tree-6ft-flocked-slim-20261219",
+   "item": "National Tree Company 6 ft Pre-Lit Flocked Acacia Slim Christmas Tree (250 clear lights)",
+   "store": "Amazon",
+   "price": 39.41,
+   "was": 210,
+   "notes": "About 80% off with free shipping. Check delivery date if you need it before Christmas.",
+   "at": 1797670500000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20561682-6-national-tree-company-pre-lit-flocked-acacia-slim-artificial-christmas-tree-w-250-clear-lights-39-41-free-shipping"
   },
   {
    "id": "web-highlights-hardest-hidden-pictures-20261218",
@@ -309,6 +598,17 @@
    "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
   },
   {
+   "id": "web-ninja-dualbrew-pro-bestbuy-20261218",
+   "item": "Ninja DualBrew Pro 12-Cup Coffee System with Thermal Carafe",
+   "store": "Best Buy",
+   "price": 149.99,
+   "was": 260,
+   "notes": "Makes pots or single K-cups and has a milk frother. Free shipping or store pickup.",
+   "at": 1797603000000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20552316-149-99-ninja-dualbrew-pro-12-cup-coffee-maker-w-thermal-carafe-k-cup-compatibility-milk-frother-at-best-buy"
+  },
+  {
    "id": "web-airpods-pro-3-walmart-20261218",
    "item": "Apple AirPods Pro 3 Wireless Earbuds",
    "store": "Walmart",
@@ -330,187 +630,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20512890-59-98-fs-lowes-craftsman-plastic-16-gallon-6-hp-corded-shop-vacuum-with-accessories-included?src=frontpage",
    "expires": 1800594000000
-  },
-  {
-   "id": "web-neutrogena-cleansing-bar-20261218",
-   "item": "Neutrogena Original Transparent Facial Cleansing Bar 3.5 oz",
-   "store": "Amazon",
-   "price": 1.1,
-   "was": 3.39,
-   "notes": "Clip the 40% off coupon and check out with Subscribe & Save.",
-   "at": 1797578340000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20558022"
-  },
-  {
-   "id": "web-listerine-cool-mint-2pk-20261218",
-   "item": "Listerine Cool Mint Antiseptic Mouthwash 33.8 oz, 2-Pack",
-   "store": "Amazon",
-   "price": 7.15,
-   "was": 13,
-   "notes": "Clip the 40% off coupon (select accounts) and use Subscribe & Save.",
-   "at": 1797572880000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20557632"
-  },
-  {
-   "id": "web-macys-arch-studio-comforter-20261218",
-   "item": "Arch Studio Down Alternative Reversible Comforter (any size)",
-   "store": "Macy's",
-   "price": 19.93,
-   "was": 80,
-   "notes": "Every size is the same low price for a limited time — great for guest beds.",
-   "at": 1797568200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/macys-comforters/"
-  },
-  {
-   "id": "web-murdle-vol3-20261218",
-   "item": "Murdle: Volume 3 Paperback (mystery puzzle book)",
-   "store": "Amazon",
-   "price": 7.72,
-   "was": 18,
-   "notes": "Popular logic-puzzle mystery book at a low price; other Murdle volumes also marked down. Nice stocking stuffer for teens and adults.",
-   "at": 1797562800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/murdle-book/",
-   "url": "https://www.amazon.com/dp/1250892333"
-  },
-  {
-   "id": "web-workpro-rotary-tool-walmart-20261218",
-   "item": "WORKPRO 12V Cordless Rotary Tool Kit",
-   "store": "Walmart",
-   "price": 29.99,
-   "was": 79,
-   "notes": "Cordless engraver/sander/polisher with a pile of accessories. Free shipping with Walmart+ or on $35+.",
-   "at": 1797559620000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20550438-workpro-12v-cordless-rotary-tool-kit-29-99-fs-with-walmart?src=frontpage"
-  },
-  {
-   "id": "web-disney-stitch-ukulele-plush-20261217",
-   "item": "Disney Animated Plush Stitch Playing Ukulele",
-   "store": "Home Depot",
-   "price": 14.98,
-   "was": 29.98,
-   "notes": "Half off with free delivery in Home Depot's Christmas decor sale. Availability varies by area.",
-   "at": 1797547800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/home-depot-christmas-decorations/",
-   "url": "https://www.homedepot.com/p/Disney-Animated-Plush-Stich-Playing-Ukulele-25GM87531/334529001"
-  },
-  {
-   "id": "web-disney-4ft-animated-mickey-20261217",
-   "item": "Disney 4 ft Animated Interactive Holiday Mickey Mouse",
-   "store": "Home Depot",
-   "price": 99,
-   "was": 199,
-   "notes": "50% off with free delivery; matching Minnie Mouse and Pluto are also $99.",
-   "at": 1797547800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/home-depot-christmas-decorations/",
-   "url": "https://www.homedepot.com/p/Disney-4-FT-Animated-Interactive-Holiday-Mickey-Mouse-26SV25369/341298216"
-  },
-  {
-   "id": "web-hd-led-candy-canes-3pk-20261217",
-   "item": "Home Accents Holiday 3 ft LED Candy Canes 3-Pack",
-   "store": "Home Depot",
-   "price": 9.98,
-   "was": 19.98,
-   "notes": "Half-price lighted walkway candy canes, free delivery.",
-   "at": 1797547800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/home-depot-christmas-decorations/",
-   "url": "https://www.homedepot.com/p/Home-Accents-Holiday-3-ft-LED-Candy-Canes-3-Pack-23RT04623181/325073527"
-  },
-  {
-   "id": "web-physicians-choice-womens-probiotic-20261217",
-   "item": "Physician's Choice Women's Probiotics 30-Count",
-   "store": "Amazon",
-   "price": 8.44,
-   "was": 29.98,
-   "notes": "Clip the 45% off on-page coupon and check out with Subscribe & Save to get this price (lower with 15% S&S). Coupon may vary by account.",
-   "at": 1797544800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/physicians-choice/"
-  },
-  {
-   "id": "web-merrell-agility-trail-20261217",
-   "item": "Merrell Men's Agility Trail Running Shoes",
-   "store": "Merrell",
-   "price": 49.19,
-   "was": 110,
-   "notes": "Use code EXTRA40 for 40% off the sale price in cart. Free shipping on $75+.",
-   "at": 1797539820000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20548530-merrell-men-s-agility-trail-shoe-burlap-or-oolong-49-19-free-shipping-75"
-  },
-  {
-   "id": "web-lego-christmas-stocking-20261217",
-   "item": "LEGO Christmas Stocking Hanging Decoration (Target exclusive)",
-   "store": "Target",
-   "price": 17.49,
-   "was": 34.99,
-   "notes": "Half off; other LEGO holiday sets also discounted at Target.",
-   "at": 1797535380000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/lego-christmas-sets/"
-  },
-  {
-   "id": "web-5ft-elf-on-the-shelf-20261217",
-   "item": "5-Foot Posable Elf on the Shelf Doll (boy or girl)",
-   "store": "Lowe's",
-   "price": 74.5,
-   "was": 149,
-   "notes": "Life-size Elf on the Shelf at half price with free shipping, limited time.",
-   "at": 1797535020000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/life-size-elf-on-the-shelf/"
-  },
-  {
-   "id": "web-lysol-wipes-3pack-amazon-20261218",
-   "item": "Lysol Disinfecting Wipes, 3-Pack of 80-Count (Lemon & Lime Blossom)",
-   "store": "Amazon",
-   "price": 8.43,
-   "was": 13,
-   "notes": "Clip the 30% coupon on the page and check out with Subscribe & Save. Stock-up price, lol.",
-   "at": 1797528000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20547570-3-pack-80-count-lysol-lemon-lime-blossom-disinfecting-wipes-8-43-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
-  },
-  {
-   "id": "web-degree-men-dryspray-3pack-amazon-20261218",
-   "item": "Degree Men UltraClear Black + White Antiperspirant Dry Spray, 3-Pack (3.8 oz each)",
-   "store": "Amazon",
-   "price": 7.79,
-   "was": 17,
-   "notes": "Clip the 40% coupon + Subscribe & Save and it drops to $2.60 a can.",
-   "at": 1797526740000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20547516-3-pack-3-8-oz-degree-men-ultraclear-black-white-antiperspirant-dry-spray-7-79-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage"
-  },
-  {
-   "id": "web-ruffles-40ct-20261217",
-   "item": "Ruffles Original Potato Chips 1 oz, 40-Count",
-   "store": "Amazon",
-   "price": 7.45,
-   "was": 16,
-   "notes": "Price shown with Subscribe & Save (select accounts). Handy for lunchboxes and parties.",
-   "at": 1797509460000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20552667-40-ct-1-oz-ruffles-potato-chips-original-7-45-w-s-s"
-  },
-  {
-   "id": "web-rubbermaid-30pc-easy-store-20261217",
-   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
-   "store": "Target",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "Target clearance; half off while it lasts. Handy for holiday leftovers.",
-   "at": 1797503957466,
-   "src": "Target",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
   }
  ]
 }
