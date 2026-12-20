@@ -1,5 +1,5 @@
 {
- "updated": 1797678776803,
+ "updated": 1797765864962,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -79,7 +79,7 @@
    "name": "Target",
    "status": "live",
    "early": "Aim for Dec 21 for items with free 2-day shipping (varies by ZIP). On Dec 24: Order Pickup or Drive Up by 6pm, same-day delivery by 3pm. Stores close by 8pm Dec 24 and are closed Dec 25",
-   "main": "Up to 50% off select toys Dec 17–24 (Melissa & Doug, Hot Wheels, Disney); up to 50% off tech, kitchen and floorcare through Dec 24; 30% off kids' and baby sweaters, outerwear and PJs through Dec 19; BOGO 50% off beauty gift sets Dec 20–24. Deal of the Day: Casaluna bedding and towels Dec 17, men's clothing Dec 18",
+   "main": "Up to 50% off select toys Dec 17–24 (Melissa & Doug, Hot Wheels, Disney); up to 50% off tech, kitchen and floorcare through Dec 24; BOGO 50% off beauty gift sets Dec 20–24",
    "ad": "",
    "src": "Target (Dec 2026)",
    "srcUrl": "https://corporate.target.com/press/fact-sheet/2026/12/last-minute-holiday-shopping"
@@ -119,10 +119,10 @@
    "name": "Costco",
    "status": "live",
    "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
-   "main": "Holiday Savings Event through Dec 24 in warehouses (Dec 25 online); holiday coupon book through Dec 20 (like $140 off Bose QuietComfort SC headphones and $60 off the Ninja Slushi Max)",
+   "main": "Holiday Savings Event through Dec 24 in warehouses (Dec 25 online); the holiday coupon book ends Dec 20. The new book (Dec 21 – Jan 18) has $230–$1,800 off Whirlpool appliances online, $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
    "ad": "New coupon book Dec 21 – Jan 18",
-   "src": "Cool Mom Picks (Dec 11, 2026)",
-   "srcUrl": "https://coolmompicks.com/costco-deals"
+   "src": "Costco97 (Dec 2026)",
+   "srcUrl": "https://costco97.com/coupon-book/january-2027/"
   },
   {
    "id": "sams-club",
@@ -168,121 +168,168 @@
    "id": "macys",
    "name": "Macy's",
    "status": "live",
-   "early": "Order by Dec 21 for delivery by Christmas; free shipping on $25+ through Dec 21",
+   "early": "Free standard shipping by 5pm ET Dec 21; Express by noon ET Dec 22; same-day delivery (select areas) by 10am local Dec 24; curbside or in-store pickup by 3pm local Dec 24 for in-stock items",
    "main": "Great Gift Sale, up to 60% off clothes, shoes, luggage and home, through Dec 20; up to 70% off select toys through Dec 24",
    "ad": "",
-   "src": "DealNews and Hip2Save (Dec 2026)",
-   "srcUrl": "https://www.dealnews.com/Macys-Great-Gift-Sale-Up-to-60-off-free-shipping-w-39/22500558.html"
+   "src": "The Krazy Coupon Lady (Dec 15, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-shipping-deadlines"
   }
  ],
  "deals": [
   {
-   "id": "hol-best-buy-skullcandy-crusher-anc-2",
-   "item": "Skullcandy Crusher ANC 2 Headphones",
-   "store": "Best Buy",
-   "price": 120,
-   "was": 240,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-walmart-monster-jam-cobra",
+   "item": "Monster Jam Cobra's Crazy Escape Playset",
+   "store": "Walmart",
+   "price": 23,
+   "was": 43.19,
+   "notes": "Online only",
+   "at": 1797724800000,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/deals/toys"
   },
   {
-   "id": "hol-best-buy-lenovo-chromebook-m-153",
-   "item": "Lenovo Chromebook M 15.3\" Laptop",
-   "store": "Best Buy",
-   "price": 169,
+   "id": "hol-lowes-kensington-pine-75",
+   "item": "Holiday Living 7.5-ft New Kensington Pine Flocked Tree (twinkling color-changing LEDs)",
+   "store": "Lowe's",
+   "price": 199.5,
+   "was": 399.99,
+   "notes": "50% off while supplies last. Store pickup or local delivery only",
+   "at": 1797707400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-christmas-trees/"
+  },
+  {
+   "id": "hol-lowes-willon-spruce-8ft",
+   "item": "Holiday Living 8-ft Willon Spruce Flocked Tree",
+   "store": "Lowe's",
+   "price": 199.5,
    "was": 399,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "notes": "50% off select trees while supplies last; ships free",
+   "at": 1797707400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-christmas-trees/"
   },
   {
-   "id": "hol-best-buy-hp-omnibook-3-14",
-   "item": "HP OmniBook 3 14\" Laptop (16GB/512GB)",
-   "store": "Best Buy",
-   "price": 550,
-   "was": 800,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-lowes-greensboro-tree-75",
+   "item": "Holiday Living 7.5-ft Greensboro Pre-Lit Tree (color-changing LEDs)",
+   "store": "Lowe's",
+   "price": 49.5,
+   "was": 99,
+   "notes": "50% off select trees while supplies last. Free store pickup only; stock varies by store",
+   "at": 1797707400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-christmas-trees/"
   },
   {
-   "id": "hol-best-buy-happrun-roku-projector",
-   "item": "Happrun Mini Projector with Roku TV",
-   "store": "Best Buy",
-   "price": 100,
-   "was": 300,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-amazon-vaseline-lip-balm-5pk",
+   "item": "Vaseline Lip Therapy Holiday 5-Pack",
+   "store": "Amazon",
+   "price": 9.89,
+   "was": 18,
+   "notes": "Ships free; easy stocking stuffer",
+   "at": 1797699600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/vaseline-lip-balm/"
   },
   {
-   "id": "hol-best-buy-eufy-solocam-s340-4cam",
-   "item": "eufy SoloCam S340 Security Camera, 4-Cam Kit",
-   "store": "Best Buy",
-   "price": 580,
-   "was": 1080,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-amazon-heated-vest",
+   "item": "Heated Vest",
+   "store": "Amazon",
+   "price": 39.59,
+   "was": 80,
+   "notes": "Ships free",
+   "at": 1797699600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/heated-vest-amazon/"
   },
   {
-   "id": "hol-best-buy-bella-pro-slow-cooker",
-   "item": "bella PRO 7-Quart Slow Cooker",
-   "store": "Best Buy",
-   "price": 30,
-   "was": 70,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-amazon-gold-bond-body-cream",
+   "item": "Gold Bond Body Cream",
+   "store": "Amazon",
+   "price": 4.72,
+   "was": 12,
+   "notes": "Ships free; price may need Subscribe & Save, so check before checkout",
+   "at": 1797699600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/gold-bond-lotion/"
   },
   {
-   "id": "hol-best-buy-sharper-image-s950",
-   "item": "Sharper Image S-950 Massage Chair",
-   "store": "Best Buy",
-   "price": 250,
-   "was": 440,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-linens-hutch-plush-throw",
+   "item": "Linens & Hutch Plush Throw Blanket",
+   "store": "Linens & Hutch",
+   "price": 40,
+   "was": 169,
+   "notes": "Ships free",
+   "at": 1797699600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/linens-and-hutch-blanket/"
   },
   {
-   "id": "hol-best-buy-redtiger-4k-dash-cam",
-   "item": "REDTIGER 4K Front & Rear Dash Cam",
-   "store": "Best Buy",
-   "price": 124,
-   "was": 260,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "id": "hol-amazon-ninja-air-fryer-pro",
+   "item": "Ninja Air Fryer Pro",
+   "store": "Amazon",
+   "price": 89,
+   "was": 129,
+   "notes": "Part of Amazon's Super Saturday & Super Sunday sale; prices can change anytime",
+   "at": 1797688800000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026",
+   "expires": 1797829140000
   },
   {
-   "id": "hol-best-buy-zafro-space-heater",
-   "item": "Zafro 1500W Space Heater",
+   "id": "hol-best-buy-asus-zenbook-14-oled",
+   "item": "ASUS Zenbook 14 OLED Laptop",
    "store": "Best Buy",
-   "price": 20,
-   "was": 33,
-   "notes": "Best Buy one-day deal for Dec 19 only",
-   "at": 1797678776803,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/19/best-buy-daily-electronics-deals/",
-   "expires": 1797742799000
+   "price": 899,
+   "was": 1299,
+   "notes": "Last-minute laptop deal",
+   "at": 1797688800000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026"
+  },
+  {
+   "id": "hol-best-buy-resident-evil-4",
+   "item": "Resident Evil 4",
+   "store": "Best Buy",
+   "price": 16,
+   "was": 59,
+   "notes": "Game deal from Best Buy's last-minute sale",
+   "at": 1797688800000,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026"
+  },
+  {
+   "id": "hol-best-buy-lego-one-piece-hut",
+   "item": "LEGO One Piece Windmill Village Hut",
+   "store": "Best Buy",
+   "price": 16.79,
+   "was": 29.99,
+   "notes": "Fun stocking-stuffer price",
+   "at": 1797688800000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Best-Buy-Last-Minute-Savings-Up-to-60-off-free-shipping/22515480.html"
+  },
+  {
+   "id": "hol-best-buy-apple-watch-ultra-3",
+   "item": "Apple Watch Ultra 3 (GPS + Cellular, Black Ocean Band)",
+   "store": "Best Buy",
+   "price": 549,
+   "was": 799,
+   "notes": "Listed alongside Best Buy's Last-Minute Savings event",
+   "at": 1797688800000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Best-Buy-Last-Minute-Savings-Up-to-60-off-free-shipping/22515480.html"
+  },
+  {
+   "id": "hol-walmart-lego-fortnite-tomatohead",
+   "item": "LEGO Fortnite Tomatohead",
+   "store": "Walmart",
+   "price": 8.97,
+   "was": 17.99,
+   "notes": "Part of Walmart's LEGO holiday markdowns (up to 66% off). Free shipping on $35+ or free store pickup",
+   "at": 1797684780000,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html"
   },
   {
    "id": "hol-amazon-airpods-max-2",
@@ -388,6 +435,29 @@
    "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
   },
   {
+   "id": "hol-amazon-victorinox-super-tinker",
+   "item": "Victorinox Swiss Army Super Tinker Pocket Knife (red)",
+   "store": "Amazon",
+   "price": 24.87,
+   "was": 45,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1797613200000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-costco-gerry-quarter-zip",
+   "item": "Gerry Men's Quarter-Zip Pullover",
+   "store": "Costco",
+   "price": 9.97,
+   "was": 50,
+   "notes": "Members only; through Dec 20",
+   "at": 1797592424702,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/t1/Deals/",
+   "expires": 1797829140000
+  },
+  {
    "id": "hol-best-buy-tcl-50-m8lf",
    "item": "TCL 50\" M8LF Mini-LED 4K TV",
    "store": "Best Buy",
@@ -446,29 +516,6 @@
    "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Top-100-Gifts-Up-to-57-off-free-shipping-w-35/22515549.html"
   },
   {
-   "id": "hol-walmart-gourmia-7qt-air-fryer",
-   "item": "Gourmia 7-Quart Digital Air Fryer",
-   "store": "Walmart",
-   "price": 69.17,
-   "was": 99.99,
-   "notes": "Price may change",
-   "at": 1797521940000,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-deals-on-friday-december-18-gaming-home-essentials-stocking-stuffers-and-toys-3556408"
-  },
-  {
-   "id": "hol-costco-gerry-quarter-zip",
-   "item": "Gerry Men's Quarter-Zip Pullover",
-   "store": "Costco",
-   "price": 9.97,
-   "was": 50,
-   "notes": "Members only; through Dec 20",
-   "at": 1797592424702,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/t1/Deals/",
-   "expires": 1797829140000
-  },
-  {
    "id": "hol-amazon-murdle-books",
    "item": "Murdle Puzzle Books",
    "store": "Amazon",
@@ -478,6 +525,17 @@
    "at": 1797562800000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/murdle-book/"
+  },
+  {
+   "id": "hol-lowes-led-crab",
+   "item": "Holiday Living 2.5-ft LED Crab Outdoor Decoration",
+   "store": "Lowe's",
+   "price": 49.99,
+   "was": 99.98,
+   "notes": "Half off; part of Lowe's holiday decor sale",
+   "at": 1797539700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20549943-holiday-living-2-5-ft-led-crab-outdoor-decoration-49-99"
   },
   {
    "id": "hol-lowes-holiday-living-twinkle-lights",
@@ -491,15 +549,15 @@
    "srcUrl": "https://slickdeals.net/f/20549115-christmas-lights-various-100-ct-holiday-living-twinkling-glitter-sparkle-led-christmas-string-lights-multi-or-clear-7-49-free-store-p-u-at-lowe-s-or-free-shipping-on-35"
   },
   {
-   "id": "hol-lowes-led-crab",
-   "item": "Holiday Living 2.5-ft LED Crab Outdoor Decoration",
-   "store": "Lowe's",
-   "price": 49.99,
-   "was": 99.98,
-   "notes": "Half off; part of Lowe's holiday decor sale",
-   "at": 1797539700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20549943-holiday-living-2-5-ft-led-crab-outdoor-decoration-49-99"
+   "id": "hol-walmart-gourmia-7qt-air-fryer",
+   "item": "Gourmia 7-Quart Digital Air Fryer",
+   "store": "Walmart",
+   "price": 69.17,
+   "was": 99.99,
+   "notes": "Price may change",
+   "at": 1797521940000,
+   "src": "TAG24",
+   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-deals-on-friday-december-18-gaming-home-essentials-stocking-stuffers-and-toys-3556408"
   },
   {
    "id": "hol-amazon-garvee-wreath",
@@ -522,50 +580,6 @@
    "at": 1797521700000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20548347-prime-meknow-400-led-white-christmas-tree-lights-with-remote-timer-9-99-free-shipping"
-  },
-  {
-   "id": "hol-amazon-funngo-outdoor-set",
-   "item": "FUNNGO 3-Piece Lighted Outdoor Christmas Decor Set (tree, bell, ornament)",
-   "store": "Amazon",
-   "price": 49.99,
-   "was": 119.99,
-   "notes": "Ships free",
-   "at": 1797377700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20537748-3-piece-funngo-160-led-lighted-outdoor-christmas-decoration-set-39-tree-37-bell-29-ornament-49-99-free-shipping"
-  },
-  {
-   "id": "hol-amazon-scentorini-diffusers",
-   "item": "SCENTORINI Christmas Reed Diffuser Set, 3-Pack",
-   "store": "Amazon",
-   "price": 10.99,
-   "was": 19.99,
-   "notes": "Free shipping with Prime or on $35+; easy hostess gift",
-   "at": 1797464100000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20542977-3-pack-scentorini-christmas-reed-diffuser-set-w-18-reed-sticks-5-3-oz-10-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-boscovs-fudge",
-   "item": "Boscov's Homemade Fudge, 1 lb (various flavors)",
-   "store": "Boscov's",
-   "price": 8.48,
-   "was": 14.99,
-   "notes": "Free shipping on $25+",
-   "at": 1797377700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20539185-1lb-boscov-s-homemade-fudge-various-flavors-8-48-free-s-h-on-25"
-  },
-  {
-   "id": "hol-walmart-gvdv-8ft-inflatables",
-   "item": "GVDV 8-ft Christmas Inflatables (Gingerbread Man & Tree)",
-   "store": "Walmart",
-   "price": 29.99,
-   "was": 76.99,
-   "notes": "Price may change",
-   "at": 1797377700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20534160-29-99-gvdv-8ft-christmas-inflatables-outdoor-decorations-gingerbread-man-christmas-tree-at-walmart-com"
   },
   {
    "id": "hol-macys-ralph-lauren-blanket",
@@ -658,6 +672,17 @@
    "at": 1797471000000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/airfire-humidifier/"
+  },
+  {
+   "id": "hol-amazon-scentorini-diffusers",
+   "item": "SCENTORINI Christmas Reed Diffuser Set, 3-Pack",
+   "store": "Amazon",
+   "price": 10.99,
+   "was": 19.99,
+   "notes": "Free shipping with Prime or on $35+; easy hostess gift",
+   "at": 1797464100000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20542977-3-pack-scentorini-christmas-reed-diffuser-set-w-18-reed-sticks-5-3-oz-10-99-free-shipping-w-prime-or-on-35"
   },
   {
    "id": "hol-amazon-initial-crossbody",
@@ -1312,6 +1337,17 @@
    "srcUrl": "https://slickdeals.net/f/20542137"
   },
   {
+   "id": "hol-amazon-reusable-gift-bags-8",
+   "item": "Reusable Christmas Gift Bags, 8-Pack",
+   "store": "Amazon",
+   "price": 7.99,
+   "was": 15.99,
+   "notes": "Prime member price, ships free. Handy for last-minute wrapping",
+   "at": 1797429600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-holiday-gift-bags/"
+  },
+  {
    "id": "hol-amazon-red-white-lights",
    "item": "100-ft Red and White LED Christmas String Lights",
    "store": "Amazon",
@@ -1585,6 +1621,39 @@
    "at": 1797385800000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20539587-melissa-doug-2-pack-magnetic-wooden-puzzle-game-set-fishing-bug-catching-15-29-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-amazon-funngo-outdoor-set",
+   "item": "FUNNGO 3-Piece Lighted Outdoor Christmas Decor Set (tree, bell, ornament)",
+   "store": "Amazon",
+   "price": 49.99,
+   "was": 119.99,
+   "notes": "Ships free",
+   "at": 1797377700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20537748-3-piece-funngo-160-led-lighted-outdoor-christmas-decoration-set-39-tree-37-bell-29-ornament-49-99-free-shipping"
+  },
+  {
+   "id": "hol-boscovs-fudge",
+   "item": "Boscov's Homemade Fudge, 1 lb (various flavors)",
+   "store": "Boscov's",
+   "price": 8.48,
+   "was": 14.99,
+   "notes": "Free shipping on $25+",
+   "at": 1797377700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20539185-1lb-boscov-s-homemade-fudge-various-flavors-8-48-free-s-h-on-25"
+  },
+  {
+   "id": "hol-walmart-gvdv-8ft-inflatables",
+   "item": "GVDV 8-ft Christmas Inflatables (Gingerbread Man & Tree)",
+   "store": "Walmart",
+   "price": 29.99,
+   "was": 76.99,
+   "notes": "Price may change",
+   "at": 1797377700000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20534160-29-99-gvdv-8ft-christmas-inflatables-outdoor-decorations-gingerbread-man-christmas-tree-at-walmart-com"
   },
   {
    "id": "hol-amazon-joyin-gift-bags",
@@ -2655,66 +2724,6 @@
    "srcUrl": "https://slickdeals.net/f/20529225-melissa-doug-animal-rescue-shape-sorting-wooden-truck-w-7-animals-2-play-figures-8-99-free-shipping-w-prime-or-on-35"
   },
   {
-   "id": "hol-amazon-hades-2",
-   "item": "Hades II: Nintendo Switch 2 Edition",
-   "store": "Amazon",
-   "price": 30,
-   "was": 50,
-   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
-   "at": 1797247920000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
-   "expires": 1797742740000
-  },
-  {
-   "id": "hol-amazon-ac-switch-2",
-   "item": "Animal Crossing: New Horizons, Switch 2 Edition",
-   "store": "Amazon",
-   "price": 45,
-   "was": 65,
-   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
-   "at": 1797247920000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
-   "expires": 1797742740000
-  },
-  {
-   "id": "hol-amazon-mario-odyssey",
-   "item": "Super Mario Odyssey (Switch)",
-   "store": "Amazon",
-   "price": 40,
-   "was": 60,
-   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
-   "at": 1797247920000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
-   "expires": 1797742740000
-  },
-  {
-   "id": "hol-amazon-mario-wonder",
-   "item": "Super Mario Bros. Wonder (Switch)",
-   "store": "Amazon",
-   "price": 40,
-   "was": 60,
-   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
-   "at": 1797247920000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
-   "expires": 1797742740000
-  },
-  {
-   "id": "hol-amazon-kirby-forgotten-land",
-   "item": "Kirby and the Forgotten Land (Switch)",
-   "store": "Amazon",
-   "price": 40,
-   "was": 60,
-   "notes": "Nintendo holiday sale, also at Best Buy, Walmart, Target and GameStop",
-   "at": 1797247920000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/14/nintendo-2026-holiday-sale-switch-2-bundle-games/",
-   "expires": 1797742740000
-  },
-  {
    "id": "hol-target-burrow-snowglobe",
    "item": "Harry Potter x Target The Burrow Snow Globe",
    "store": "Target",
@@ -2724,18 +2733,6 @@
    "at": 1797244200000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20528892-the-burrow-snowglobe-harry-potter-x-target-40-off-12"
-  },
-  {
-   "id": "hol-nike-ava-x",
-   "item": "Nike Men's Ava X Shoes",
-   "store": "Nike",
-   "price": 49,
-   "was": 125,
-   "notes": "Price with code FINISH; through Dec 19",
-   "at": 1797242400000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/",
-   "expires": 1797742740000
   },
   {
    "id": "hol-amazon-charlie-brown-bluray",
@@ -2947,18 +2944,6 @@
    "srcUrl": "https://slickdeals.net/f/20522265-nintendo-amiibo-super-mario-bros-metroid-from-7-99-free-store-pickup-at-best-buy"
   },
   {
-   "id": "hol-nike-air-max-ishod",
-   "item": "Nike Men's Air Max Ishod Shoes",
-   "store": "Nike",
-   "price": 55,
-   "was": 115,
-   "notes": "Price with code FINISH (Finish Strong sale); through Dec 19",
-   "at": 1797174000000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/",
-   "expires": 1797742740000
-  },
-  {
    "id": "hol-amazon-aspen-prelit-tree",
    "item": "6' Aspen Pre-Lit Tree (280 LEDs, app control)",
    "store": "Amazon",
@@ -3005,72 +2990,6 @@
    "expires": 1797829140000
   },
   {
-   "id": "hol-amazon-life-barbie",
-   "item": "The Game of Life: Barbie Edition",
-   "store": "Amazon",
-   "price": 16.69,
-   "was": 29.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797148800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20522202-hasbro-the-game-of-life-barbie-edition-board-game-amazon-exclusive-16-69-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-amazon-five-crowns",
-   "item": "Five Crowns Card Game",
-   "store": "Amazon",
-   "price": 7.87,
-   "was": 14.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797148800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20522157-playmonster-five-crowns-rummy-style-card-game-7-87-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-walmart-bose-quietcomfort",
-   "item": "Bose QuietComfort Headphones",
-   "store": "Walmart",
-   "price": 125,
-   "was": 349,
-   "notes": "About 64% off; price may change",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Walmart-Top-100-Holiday-Gifts-Up-to-79-off-free-shipping-w-35/22493176.html"
-  },
-  {
-   "id": "hol-walmart-vizio-50-qled",
-   "item": "VIZIO 50\" 4K QLED TV",
-   "store": "Walmart",
-   "price": 187,
-   "was": 298,
-   "notes": "Free shipping on $35+",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-walmart-chaps-quarter-zip",
-   "item": "Chaps Men's Fleece Quarter-Zip",
-   "store": "Walmart",
-   "price": 10,
-   "was": 25,
-   "notes": "Sizes and colors may be limited",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-best-buy-targus-backpack",
-   "item": "Targus Slate 15.6\" Laptop Backpack",
-   "store": "Best Buy",
-   "price": 9.99,
-   "was": 40,
-   "notes": "75% off",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
    "id": "hol-woot-yamaha-pacifica",
    "item": "Yamaha Pacifica Standard Plus Electric Guitar",
    "store": "Woot",
@@ -3093,105 +3012,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/",
    "expires": 1797829140000
-  },
-  {
-   "id": "hol-amazon-goliath-power-saber",
-   "item": "Goliath Power Saber",
-   "store": "Amazon",
-   "price": 7,
-   "was": 20,
-   "notes": "Stocking stuffer",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-amazon-food-warming-tray",
-   "item": "48\" Electric Food Warming Tray",
-   "store": "Amazon",
-   "price": 40,
-   "was": 90,
-   "notes": "Price with coupon code ANHE6F9Y; handy for holiday dinners",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-amazon-merino-thermal-socks",
-   "item": "Merino Wool Thermal Socks (3-pack)",
-   "store": "Amazon",
-   "price": 12,
-   "was": 25,
-   "notes": "",
-   "at": 1797094800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-amazon-sourdough-basket-set",
-   "item": "Sourdough Bread Proofing Basket Set",
-   "store": "Amazon",
-   "price": 17.49,
-   "was": 39,
-   "notes": "Ships free; nice gift for bakers",
-   "at": 1797094800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/sourdough-proofing-basket/"
-  },
-  {
-   "id": "hol-amazon-merry-christmas-sweatshirt",
-   "item": "Merry Christmas Sweatshirt",
-   "store": "Amazon",
-   "price": 13.49,
-   "was": 26,
-   "notes": "",
-   "at": 1797094800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/merry-christmas-sweatshirt/"
-  },
-  {
-   "id": "hol-target-lego-christmas-stocking",
-   "item": "LEGO Christmas Stocking (40958, 342 pcs)",
-   "store": "Target",
-   "price": 17.49,
-   "was": 34.99,
-   "notes": "Half off; free store pickup or free shipping on $35+",
-   "at": 1797085800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20516571-342-piece-lego-christmas-stocking-17-49-free-store-pickup-at-target-or-free-shipping-on-35"
-  },
-  {
-   "id": "hol-amazon-velvet-stockings",
-   "item": "Winnerwhy Velvet Stockings (4-pack)",
-   "store": "Amazon",
-   "price": 9.99,
-   "was": 32.99,
-   "notes": "Ships free with Prime or on $35+",
-   "at": 1797085800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20517564-4-pack-18-winnerwhy-velvet-christmas-stockings-w-bow-embroidery-burgundy-green-9-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-walmart-duplo-bluey-house",
-   "item": "LEGO DUPLO Bluey House",
-   "store": "Walmart",
-   "price": 40,
-   "was": 70,
-   "notes": "LEGO Rollback",
-   "at": 1797080400000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
-  },
-  {
-   "id": "hol-walmart-hisense-65-roku",
-   "item": "Hisense 65\" 4K Roku TV",
-   "store": "Walmart",
-   "price": 228,
-   "was": 398,
-   "notes": "Holiday Tech Rollback",
-   "at": 1797080400000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
   },
   {
    "id": "hol-costco-bose-qc-sc",
