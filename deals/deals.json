@@ -1,6 +1,138 @@
 {
- "updated": 1797849550186,
+ "updated": 1797853500000,
  "deals": [
+  {
+   "id": "web-pixel-watch2-woot-20261221",
+   "item": "Google Pixel Watch 2 GPS 41mm Smartwatch, Matte Black (Watch Only \u2014 No Wristband/Puck)",
+   "store": "Woot",
+   "price": 57.99,
+   "was": 350,
+   "notes": "83% off with free shipping for Prime members ($6 otherwise). Heads up: this is the watch only, no band or charger puck included, so factor that in lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20566128-58-new-google-pixel-watch-2-41mm-ga05377-us-matte-black-no-wristband-puck-only-at-woot?src=frontpage",
+   "at": 1797853500000
+  },
+  {
+   "id": "web-airpods5-walmart-20261221",
+   "item": "Apple AirPods 5",
+   "store": "Walmart",
+   "price": 89,
+   "was": 129,
+   "notes": "Best price Hip2Save has seen, with free shipping. Also $89 at Amazon. Up to 20 hours listening with the USB-C case.",
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/apple-airpods-5/",
+   "at": 1797853440000
+  },
+  {
+   "id": "web-sony-wh1000xm4c-amazon-20261221",
+   "item": "Sony WH-1000XM4C Wireless Noise-Cancelling Over-Ear Headphones (Select Colors)",
+   "store": "Amazon",
+   "price": 168,
+   "was": 300,
+   "notes": "Select Prime members: $178 minus $10 auto-applied at checkout = $168, plus 10% back with Prime Visa. Free shipping. Availability varies by account.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20564109-select-prime-members-sony-wh-1000xm4c-wireless-headphones-10-back-w-prime-visa-168-free-s-h?src=frontpage",
+   "at": 1797853380000
+  },
+  {
+   "id": "web-stanley-quencher-30oz-amazon-20261221",
+   "item": "Stanley Quencher H2.0 FlowState 30 oz Tumbler (Various Colors)",
+   "store": "Amazon",
+   "price": 20,
+   "was": 40,
+   "notes": "Half off with free shipping with Prime or on $35+ orders. Tons of colors still listed, cupholder-friendly with the handle everyone loves.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20550726-30-oz-stanley-quencher-h2-0-flowstate-stainless-steel-insulated-tumbler-various-20?src=frontpage",
+   "at": 1797853320000
+  },
+  {
+   "id": "web-fanttik-f2-rotary-amazon-20261221",
+   "item": "Fanttik F2 Master Kit Mini Cordless Rotary Tool & Engraving Pen with 28 Accessories",
+   "store": "Amazon",
+   "price": 29.99,
+   "was": 76,
+   "notes": "$41.99 minus $12 with code L39L3NDW at checkout = $29.99, free shipping. Quiet little tool for crafts, engraving and small fixes.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20565879-fanttik-f2-master-kit-mini-cordless-rotary-tool-engraving-pen-29-99-free-shipping-w-prime-or-on-35?src=frontpage",
+   "at": 1797853260000
+  },
+  {
+   "id": "web-adidas-grand-court-amazon-20261221",
+   "item": "adidas Men's Grand Court 3.0 Shoes (Charcoal/Black/Gum)",
+   "store": "Amazon",
+   "price": 25.18,
+   "was": 52.49,
+   "notes": "Free shipping with Prime or on $35+ orders. Compare at $52.49+ elsewhere; sizes 6.5-13 listed but they vary, so check yours fast.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20564964-adidas-men-s-grand-court-3-0-various-sizes-25-18-at-amazon?src=frontpage",
+   "at": 1797853200000
+  },
+  {
+   "id": "web-macys-arch-comforter-20261221",
+   "item": "Arch Studio Microfiber Down Alternative Reversible Comforter, Any Size",
+   "store": "Macy's",
+   "price": 19.93,
+   "was": 80,
+   "notes": "Any size for $19.93, regularly $80 and up to $120 depending on size. Lightweight, reversible and machine washable.",
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/macys-comforters/",
+   "at": 1797853140000
+  },
+  {
+   "id": "web-ozark-trail-rain-jacket-walmart-20261221",
+   "item": "Ozark Trail Women's Asymmetrical Zip Hooded Rain Jacket, Black (Various Sizes)",
+   "store": "Walmart",
+   "price": 13.92,
+   "was": 28,
+   "notes": "Clearance at Walmart, free shipping on $35+ or with Walmart+. Lightweight, water-resistant and seam-sealed for errand days lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20556171-women-s-ozark-trail-asymmetrical-zip-hooded-rain-jacket-in-black-various-sizes-13-90-free-s-h-on-35?src=frontpage",
+   "at": 1797853080000
+  },
+  {
+   "id": "web-adidas-premise-backpack-20261221",
+   "item": "adidas Premise 2.0 Backpack (Desert Camo / Black)",
+   "store": "adidas",
+   "price": 14,
+   "was": 50,
+   "notes": "$20 minus 30% with code HOLIDAY in cart = $14. Free shipping for adiClub members (free to join). Laptop sleeve inside.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20552760-adidas-premise-2-0-backpack-desert-camo-black-14?src=frontpage",
+   "at": 1797853020000
+  },
+  {
+   "id": "web-cap-barbell-yoga-mat-amazon-20261221",
+   "item": "CAP Barbell 1/2\" High Density Exercise Yoga Mat with Strap (Black or Gray)",
+   "store": "Amazon",
+   "price": 11.99,
+   "was": 19,
+   "notes": "Black $11.99, gray $12.37, free shipping with Prime or on $35+. Also $11.99 at Target. Thick cushion for home workouts.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20565177-cap-barbell-1-2-high-density-exercise-yoga-mat-w-strap-2-colors-from-12?src=frontpage",
+   "at": 1797852960000
+  },
+  {
+   "id": "web-logitech-f310-bestbuy-20261221",
+   "item": "Logitech G F310 Wired USB PC Gamepad Controller",
+   "store": "Best Buy",
+   "price": 9.99,
+   "was": 20,
+   "notes": "Half off at Best Buy with free shipping for My Best Buy members (free to join); also $9.99 at Amazon. Easy plug-and-play PC controller.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20554140-logitech-g-f310-wired-usb-pc-gamepad-controller-10-free-s-h?src=frontpage",
+   "at": 1797852900000
+  },
+  {
+   "id": "web-hand-warmers-amazon-20261221",
+   "item": "HIUIH Rechargeable Hand Warmer 2-Pack",
+   "store": "Amazon",
+   "price": 6.49,
+   "was": 19.98,
+   "notes": "Use code VIL85FB4 (exp. 1/16/27) for the $6.49 final cost for Prime members. Cold hands season is officially here lol.",
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-hand-warmer/",
+   "at": 1797852840000
+  },
   {
    "id": "web-jlab-jbuds-party-speaker-bestbuy-20261221",
    "item": "JLab JBuds Party Speaker with LabSync Audio & RGB Lighting (Black)",
@@ -309,7 +441,7 @@
    "store": "Walmart",
    "price": 44.49,
    "was": 75,
-   "notes": "Black is $44.49, white is $47.49, both with free shipping. Only 7 inches wide — made for that skinny gap next to the toilet or washer.",
+   "notes": "Black is $44.49, white is $47.49, both with free shipping. Only 7 inches wide \u2014 made for that skinny gap next to the toilet or washer.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20561658-costway-7-4-tier-narrow-bathroom-storage-cabinet-w-slide-out-drawers-black-44-49-free-shipping?src=frontpage",
    "at": 1797766627262
@@ -364,7 +496,7 @@
    "store": "Amazon",
    "price": 19.98,
    "was": 29,
-   "notes": "Also $19.98 at Lowe's. 11 bits plus 2 nut driver sizes in one handle — the junk-drawer upgrade lol. Free shipping with Prime or on $35+.",
+   "notes": "Also $19.98 at Lowe's. 11 bits plus 2 nut driver sizes in one handle \u2014 the junk-drawer upgrade lol. Free shipping with Prime or on $35+.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20551830-klein-tools-knect-16-in-1-impact-rated-hybrid-screwdriver-20-free-shipping-w-prime-or-35?src=frontpage",
    "at": 1797766327262
@@ -386,7 +518,7 @@
    "store": "Walmart",
    "price": 8.98,
    "was": 27,
-   "notes": "$8.98 shipped for a $27 value box. Heads up: buying it starts a seasonal subscription at $8.98 a box — you can cancel anytime, just don't forget lol.",
+   "notes": "$8.98 shipped for a $27 value box. Heads up: buying it starts a seasonal subscription at $8.98 a box \u2014 you can cancel anytime, just don't forget lol.",
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/walmart-beauty-boxes/",
    "at": 1797766207262
@@ -419,7 +551,7 @@
    "store": "Amazon",
    "price": 8.64,
    "was": 16,
-   "notes": "Clip the 20% coupon on the page and check out with Subscribe & Save — works out to $1.44 a bottle. Free shipping with Prime or on $35+.",
+   "notes": "Clip the 20% coupon on the page and check out with Subscribe & Save \u2014 works out to $1.44 a bottle. Free shipping with Prime or on $35+.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20554536-sns-ac-8-64-or-7-49-6-count-22-oz-spray-n-wash-laundry-stain-remover-spray-bottles-at-amazon?src=frontpage",
    "at": 1797766027262
@@ -842,7 +974,7 @@
    "store": "Best Buy",
    "price": 99.99,
    "was": 500,
-   "notes": "80% off and still holding at $99.99 with free shipping — also at Walmart and eBay at the same price.",
+   "notes": "80% off and still holding at $99.99 with free shipping \u2014 also at Walmart and eBay at the same price.",
    "at": 1797680187467,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20498490-harman-kardon-onyx-studio-8-portable-stereo-bluetooth-speaker-3-colors-100-free-s-h?attrsrc=Frontpage%3AType%3AMissed&src=frontpage"
@@ -897,7 +1029,7 @@
    "store": "Walgreens",
    "price": 3.19,
    "was": 7.99,
-   "notes": "Clip the $1 coupon on the item page and use code MERRY20 in cart. Free store pickup on $10+ orders — stack it with other Walgreens deals to hit $10.",
+   "notes": "Clip the $1 coupon on the item page and use code MERRY20 in cart. Free store pickup on $10+ orders \u2014 stack it with other Walgreens deals to hit $10.",
    "at": 1797678987467,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20544894-29-oz-tide-liquid-laundry-detergent-3-19-walgreens-w-store-pickup-on-10?src=frontpage"
