@@ -1,6 +1,19 @@
 {
- "updated": 1797849479457,
+ "updated": 1797849550186,
  "deals": [
+  {
+   "id": "web-jlab-jbuds-party-speaker-bestbuy-20261221",
+   "item": "JLab JBuds Party Speaker with LabSync Audio & RGB Lighting (Black)",
+   "store": "Best Buy",
+   "price": 29.99,
+   "was": 59.99,
+   "notes": "Best Buy Deal of the Day: half off today only, ends 11:59 PM Central.",
+   "at": 1797849550186,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/dotdemail",
+   "url": "https://www.bestbuy.com/product/jlab-jbuds-party-speaker-feat-labsync-audio-and-rgb-lighting-black/J3GW8XZW3H/sku/6642342",
+   "expires": 1798178340000
+  },
   {
    "id": "web-tums-96ct-20261221",
    "item": "TUMS Extra Strength Antacid Chewables, 96-Count (Assorted Fruit)",
