@@ -1,44 +1,6 @@
 {
- "updated": 1797505047798,
+ "updated": 1797850949505,
  "deals": [
-  {
-   "id": "krispy-kreme-holiday-sweater-dec-18-2026",
-   "chain": "Krispy Kreme",
-   "cat": "Breakfast",
-   "offer": "Free doughnut when you wear a holiday sweater on Friday, Dec 18",
-   "how": "Friday, Dec 18 only. Wear a holiday sweater to a participating Krispy Kreme shop and get one free Original Glazed or Classic Assorted Ring doughnut. Call ahead to make sure your shop is taking part.",
-   "where": [
-    "In store"
-   ],
-   "code": "",
-   "ask": "No code. Just wear your holiday sweater.",
-   "start": "2026-12-18",
-   "ends": "2026-12-18",
-   "link": "https://www.krispykreme.com/offers",
-   "linkText": "Go to Krispy Kreme's offers",
-   "official": false,
-   "src": "Daily Voice",
-   "srcUrl": "https://dailyvoice.com/article/get-free-krispy-kreme-doughnuts-1-dozens-during-holidays-heres-how/",
-   "checked": "2026-12-17"
-  },
-  {
-   "id": "dunkin-free-tote-dec-18-2026",
-   "chain": "Dunkin'",
-   "cat": "Breakfast",
-   "offer": "Free holiday tote bag with 6 or more donuts on Friday, Dec 18",
-   "how": "Friday, Dec 18 only. Buy six or more donuts and get a free Dunkin' tote bag (there are three designs). While supplies last at participating locations, so go early.",
-   "where": [
-    "In store"
-   ],
-   "code": "",
-   "ask": "No code. Ask for the free tote when you buy 6 or more donuts.",
-   "start": "2026-12-18",
-   "ends": "2026-12-18",
-   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
-   "linkText": "See Dunkin's deal",
-   "official": true,
-   "checked": "2026-12-17"
-  },
   {
    "id": "bww-bogo-boneless-thursday",
    "chain": "Buffalo Wild Wings",
@@ -57,7 +19,7 @@
    "link": "https://www.buffalowildwings.com/bogo-days/",
    "linkText": "See Buffalo Wild Wings' BOGO days",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "papa-johns-papa-pairings-699",
@@ -75,7 +37,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "mcdonalds-5-mcchicken-meal-deal",
@@ -93,7 +55,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
@@ -113,7 +75,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "dunkin-free-donut-dec-21-2026",
@@ -133,7 +95,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -155,7 +117,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -172,7 +134,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "bertuccis-two-for-tuesday",
@@ -190,7 +152,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "outback-kids-eat-free",
@@ -209,7 +171,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -226,7 +188,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "outback-tuesday-tails",
@@ -243,7 +205,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "shake-shack-shack-sundays-2026",
@@ -265,7 +227,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -284,7 +246,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -302,7 +264,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -320,7 +282,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "mcdonalds-free-medium-fries-weekly-2026",
@@ -340,7 +302,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -358,7 +320,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -377,7 +339,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -397,7 +359,7 @@
    "linkText": "See Lansdale Tavern's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -417,7 +379,7 @@
    "linkText": "See KC's Alley's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -437,7 +399,7 @@
    "linkText": "See Drake Tavern's Burger Night",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -457,7 +419,7 @@
    "linkText": "See Drake Tavern's Taco Tuesday",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -477,7 +439,7 @@
    "linkText": "See Kabuto's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -497,7 +459,7 @@
    "linkText": "See Southern Cross Kitchen's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -517,7 +479,7 @@
    "linkText": "See NaBrasa's pricing",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -537,7 +499,7 @@
    "linkText": "See Al Pastor's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -553,11 +515,11 @@
    "city": "Exton",
    "addr": "286 Main Street",
    "zip": "19341",
-   "link": "https://appetitesonmain.com/menu/daily-specials",
+   "link": "https://www.appetitesonmain.com/daily-specials",
    "linkText": "See Appetites on Main's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -579,7 +541,7 @@
    "linkText": "See The Pizza Stop's coupons",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -599,7 +561,7 @@
    "linkText": "See Mike's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -619,7 +581,7 @@
    "linkText": "See Pinocchio's specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -640,7 +602,7 @@
    "linkText": "See VIP Pizza's weekly specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -661,7 +623,7 @@
    "linkText": "See Bravo Pizza's daily specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -683,7 +645,7 @@
    "linkText": "See Hog Island's lunch specials",
    "official": true,
    "area": "Montco",
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "srcDate": "Oct 2026"
   },
   {
@@ -704,7 +666,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -722,7 +684,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "outback-aussie-3-course-2026",
@@ -738,7 +700,7 @@
    "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
    "linkText": "See Outback's 3-Course Meal",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "papa-johns-899-large-carryout",
@@ -755,7 +717,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "wendys-frosty-key-tag-2027",
@@ -768,11 +730,11 @@
    ],
    "code": "",
    "ask": "No code. Ask for a Frosty Key Tag at the counter or drive-thru.",
-   "ends": "2027-12-31",
+   "ends": "2027-01-31",
    "link": "https://www.wendys.com/adoption/frosty-key-tags",
    "linkText": "See Frosty Key Tags",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "wendys-biggie-bag-delivery-2-off-2026",
@@ -791,7 +753,7 @@
    "link": "https://www.wendys.com/delivery",
    "linkText": "See Wendy's delivery",
    "official": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   {
    "id": "dominos-799-carryout-special",
@@ -810,7 +772,234 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/dominos-pizza-coupons-specials-2/",
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "shake-shack-ourtreat-bogo-dec-2026",
+   "chain": "Shake Shack",
+   "cat": "Burgers",
+   "offer": "Two single ShackBurgers for the price of one",
+   "how": "Through Monday, Dec 21. Add two single ShackBurgers to your order and enter the code to get one free, up to $9.99 off. Kiosk orders in the Shack, or pickup and delivery in the Shake Shack app or website. One per order, singles only. Not at drive-thrus, airports or stadiums, or on third-party delivery apps.",
+   "where": [
+    "In store",
+    "Pickup",
+    "Delivery",
+    "App"
+   ],
+   "code": "OURTREAT",
+   "start": "2026-12-15",
+   "ends": "2026-12-21",
+   "link": "https://shakeshack.com/",
+   "linkText": "Go to Shake Shack",
+   "official": false,
+   "src": "Korea Daily",
+   "srcUrl": "https://en.koreadaily.com/shake-shack-bogo-deal/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "burger-king-winter-whopper-land-2026",
+   "chain": "Burger King",
+   "cat": "Burgers",
+   "offer": "Free hamburger with a $3+ order Dec 22, plus $1–$2 treats through Dec 24",
+   "how": "Royal Perks members (free to join), one offer a day in the BK app or website. Dec 22: free hamburger with a $3+ purchase. Dec 23: 5-piece French Toast Sticks or large hash browns for $2. Dec 24: two chocolate chip cookies for $1. Participating locations.",
+   "where": [
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Log in to Royal Perks in the BK app or website on the day.",
+   "start": "2026-12-22",
+   "ends": "2026-12-24",
+   "link": "https://www.bk.com/",
+   "linkText": "Go to Burger King",
+   "official": false,
+   "src": "Living On The Cheap",
+   "srcUrl": "https://livingonthecheap.com/burger-king-holiday-daily-deals-free-food/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "taco-bell-1-nacho-fries-dec-22-2026",
+   "chain": "Taco Bell",
+   "cat": "Mexican",
+   "offer": "$1 Nacho Fries on Tuesday, Dec 22 (first 20,000 members)",
+   "how": "Tuesday, Dec 22 only. The first 20,000 Taco Bell Rewards members to claim the Tuesday Drop in the app get regular Nacho Fries for $1 plus tax. It goes fast, and it's reported to open just before 3pm ET. One per person. Use it that same day at a participating location.",
+   "where": [
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Tap Claim Reward on the Tuesday Drop in the Taco Bell app.",
+   "start": "2026-12-22",
+   "ends": "2026-12-22",
+   "link": "https://www.tacobell.com/newsroom/taco-bell-makes-nacho-fries-permanent",
+   "linkText": "See Taco Bell's announcement",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "royal-farms-12-days-of-rofo-2026",
+   "chain": "Royal Farms",
+   "cat": "Breakfast",
+   "offer": "$3 breakfast sandwich Dec 21, $6 cold sub Dec 22, 99¢ drink Dec 23",
+   "how": "One deal a day for ROFO Rewards members (free to join). Dec 21: any breakfast sandwich $3. Dec 22: any cold sub $6. Dec 23: any dispensed drink 99¢. Dec 24: 200 bonus points with a qualifying non-fuel purchase. While supplies last.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Use your ROFO Rewards account. To join, get the app or text ROFO to 43751.",
+   "start": "2026-12-13",
+   "ends": "2026-12-24",
+   "link": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/",
+   "linkText": "See Royal Farms' 12 Days",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "wingstop-30-for-30-thu-sun-2026",
+   "chain": "Wingstop",
+   "cat": "Wings",
+   "offer": "30 wings for $30 on Thursdays and Sundays",
+   "how": "Every Thursday and Sunday through Jan 3, 2027. Get 30 wings for $30. Participating locations; prices can vary, so check your store in the app before you order.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the 30 for $30 deal.",
+   "ends": "2027-01-03",
+   "repeat": "Every Thursday & Sunday",
+   "link": "https://www.wingstop.com/",
+   "linkText": "Go to Wingstop",
+   "official": false,
+   "src": "Eat Drink Deals",
+   "srcUrl": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "subway-bogo50-happy-hour-2026",
+   "chain": "Subway",
+   "cat": "Subs",
+   "offer": "Buy one footlong, get the second 50% off",
+   "how": "Happy Hour deal: Monday to Friday from 4pm to close, and all day Saturday and Sunday. Buy a footlong and get a second one half off. Use the code when you order online. Limited time, participating locations.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "BOGO50",
+   "repeat": "Weekdays after 4pm, all day weekends",
+   "link": "https://www.subway.com/en-us",
+   "linkText": "Go to Subway",
+   "official": false,
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "wendys-999-daves-double-combo",
+   "chain": "Wendy's",
+   "cat": "Burgers",
+   "offer": "$9.99 Dave's Double, small fry and small drink",
+   "how": "For a limited time, a Dave's Double with a small fry and small soft drink is $9.99. No substitutions, and it can't be combined with other offers. Prices vary and may be higher on delivery.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the $9.99 Dave's Double combo.",
+   "link": "https://www.wendys.com/offers-coupons",
+   "linkText": "See Wendy's deals",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "mcdonalds-4-breakfast-meal-deal",
+   "chain": "McDonald's",
+   "cat": "Breakfast",
+   "offer": "$4 Breakfast Meal Deal",
+   "how": "Get a Sausage McMuffin or Sausage Biscuit with hash browns and a small coffee for $4. Not on delivery. Prices and participation vary by location.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the $4 Breakfast Meal Deal.",
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
+   "linkText": "See McDonald's deals",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "red-robin-big-yummm-999",
+   "chain": "Red Robin",
+   "cat": "Burgers",
+   "offer": "Big Yummm Deals: burger, bottomless side and drink from $9.99",
+   "how": "Pick a featured item like the Red's Double Burger and get a bottomless side plus a bottomless soda, tea or lemonade, starting at $9.99. Other picks cost more. Prices and choices vary by location.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Ask for the Big Yummm Deals.",
+   "link": "https://www.redrobin.com/deals-and-promos",
+   "linkText": "See Red Robin's deals",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "applebees-gift-card-bonus-2026",
+   "chain": "Applebee's",
+   "cat": "Gift cards",
+   "offer": "Free $10 bonus card with every $50 gift card",
+   "how": "Through Jan 3, 2027. Buy a $50 Applebee's gift card in the restaurant or online and get a $10 bonus card. You can't use the bonus card the same day, and it expires Feb 28, 2027. Participating locations.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. The bonus comes with your $50 gift card purchase, in store or online.",
+   "start": "2026-10-12",
+   "ends": "2027-01-03",
+   "link": "https://www.applebees.com/en/gift-cards/holiday",
+   "linkText": "See Applebee's gift cards",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "panera-gift-card-bonus-2026",
+   "chain": "Panera Bread",
+   "cat": "Gift cards",
+   "offer": "Free $10 bonus card with every $50 in gift cards",
+   "how": "Through Dec 31. Buy or reload $50 in Panera gift cards in one transaction, in the cafe or online, and get a $10 bonus card. The bonus only works Jan 1–31, 2027, at participating cafes, in the app or online. In-cafe bonus cards are while supplies last.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. The bonus comes with your $50 gift card purchase, in store or online.",
+   "start": "2026-11-04",
+   "ends": "2026-12-31",
+   "link": "https://www.panerabread.com/en-us/gift-cards.html",
+   "linkText": "See Panera's gift cards",
+   "official": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "bertuccis-gift-card-bonus-2026",
+   "chain": "Bertucci's",
+   "cat": "Gift cards",
+   "offer": "Free $10 bonus card with a $50 gift card",
+   "how": "Through Dec 31. Buy a $50 Bertucci's gift card in the restaurant or online and get a $10 bonus card, good Jan 1 to Feb 28, 2027.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. The bonus comes with your $50 gift card purchase, in store or online.",
+   "start": "2026-11-01",
+   "ends": "2026-12-31",
+   "link": "https://www.bertuccis.com/gift-cards/",
+   "linkText": "See Bertucci's gift cards",
+   "official": true,
+   "checked": "2026-12-21"
   }
  ],
  "apps": [],
