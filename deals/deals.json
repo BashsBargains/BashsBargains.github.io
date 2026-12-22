@@ -1,6 +1,19 @@
 {
- "updated": 1797935827530,
+ "updated": 1797935890525,
  "deals": [
+  {
+   "id": "web-airpods-pro3-bestbuy-dotd-20261222",
+   "item": "Apple AirPods Pro 3 Wireless Noise-Cancelling Earbuds (White)",
+   "store": "Best Buy",
+   "price": 149.99,
+   "was": 249.99,
+   "notes": "Best Buy's Deal of the Day: $100 off, today only. A great last-minute gift; check store pickup if you need it before Christmas.",
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "at": 1797935890525,
+   "url": "https://www.bestbuy.com/product/apple-airpods-pro-3-wireless-active-noise-cancelling-earbuds-with-heart-rate-sensing-feature-white/JJGCQLYK5F/sku/6376563",
+   "expires": 1798005540000
+  },
   {
    "id": "web-nike-revolution8-20261222",
    "item": "Nike Men's Revolution 8 Road Running Shoes",
