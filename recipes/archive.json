@@ -2,6 +2,466 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-lemon-oregano-drumsticks-smashed-potatoes-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Greek lemon-oregano drumsticks with crispy smashed potatoes & garlicky green beans",
+   "serves": 4,
+   "total": 10,
+   "cal": 690,
+   "protein": 56,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Butcher\u2019s Specialty chicken drumsticks",
+     "store": "Lidl",
+     "price": 1.29,
+     "unit": "/lb"
+    },
+    {
+     "item": "Jumbo russet potatoes, 5 lb",
+     "store": "Lidl",
+     "price": 2.29
+    },
+    {
+     "item": "French green beans, 1 lb",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "2 lemons"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "dried oregano",
+    "smoked paprika",
+    "garlic powder",
+    "red pepper flakes",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Whisk 3 Tbsp olive oil, the zest and juice of 1 lemon, 4 minced garlic cloves, 2 tsp dried oregano, 1 tsp smoked paprika, 1 tsp salt and \u00bd tsp pepper. Toss with 3 lb chicken drumsticks and let sit 20 minutes (or overnight in the fridge).",
+    "Meanwhile boil 2 lb russets, cut into 2-inch chunks, in salted water 12\u201315 minutes until tender; drain and let steam dry.",
+    "Heat the oven to 425\u00b0F. Spread the drumsticks on one sheet pan. On a second oiled pan, press each potato chunk flat with a glass, brush with 1 Tbsp oil and sprinkle with garlic powder, salt and oregano. Roast both 40\u201345 minutes, turning the chicken once, until the drumsticks reach 165\u00b0F and the potatoes are deeply crisp.",
+    "In the last 10 minutes, saut\u00e9 1 lb trimmed green beans in 1 tsp oil with 2 sliced garlic cloves and a pinch of red pepper flakes for 5\u20136 minutes. Squeeze the second lemon over everything and spoon the pan juices over the chicken."
+   ]
+  },
+  {
+   "id": "meal-ginger-soy-beef-broccoli-rice-bowls-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Ginger-soy beef & charred broccoli rice bowls",
+   "serves": 4,
+   "total": 15,
+   "cal": 630,
+   "protein": 46,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "93% lean fresh ground beef",
+     "store": "Food Lion",
+     "price": 5.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Ben\u2019s Original family-size Ready Rice, basmati or jasmine, 17.3 oz",
+     "store": "Aldi",
+     "price": 3.98
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "brown sugar",
+    "garlic",
+    "ground ginger or fresh ginger",
+    "rice vinegar",
+    "sesame oil",
+    "red pepper flakes",
+    "cornstarch",
+    "vegetable oil"
+   ],
+   "steps": [
+    "Stir together \u00bc cup soy sauce, 2 Tbsp brown sugar, 1 Tbsp rice vinegar, 1 Tbsp sesame oil, 1 tsp ginger, \u00bd tsp red pepper flakes, 1 tsp cornstarch and \u00bc cup water.",
+    "Heat 1 Tbsp oil in a large skillet over high heat. Add 1\u00bd lb broccoli florets and cook 5\u20136 minutes without stirring much until charred in spots; add 2 Tbsp water, cover 1 minute, then move to a plate.",
+    "In the same pan, brown 1\u00bd lb 93% lean ground beef with 4 minced garlic cloves and the white parts of the green onions, breaking it up, 6\u20138 minutes until no pink remains and it reaches 160\u00b0F.",
+    "Pour in the sauce and simmer 1\u20132 minutes until glossy, then fold the broccoli back in. Heat the Ready Rice as the package directs and serve the beef over it, topped with sliced green onion tops."
+   ]
+  },
+  {
+   "id": "meal-cuban-mojo-pork-loin-lime-onions-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Cuban-style mojo pork loin with lime-pickled onions & garlic rice",
+   "serves": 6,
+   "total": 13,
+   "cal": 610,
+   "protein": 54,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Whole boneless pork loin",
+     "store": "ShopRite",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Limes",
+     "store": "ShopRite",
+     "price": 0.39
+    },
+    {
+     "item": "Bowl & Basket yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "1 orange (or \u00bd cup orange juice)"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "ground cumin",
+    "dried oregano",
+    "white rice",
+    "chicken broth or bouillon",
+    "sugar",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Make the mojo: blend or whisk \u00bc cup olive oil, juice of 4 limes, juice of 1 orange, 8 minced garlic cloves, 2 tsp cumin, 2 tsp oregano, 2 tsp salt and 1 tsp pepper. Pour over a 3 lb piece of boneless pork loin and marinate at least 1 hour (up to overnight).",
+    "Quick pickle: thinly slice 1 onion and toss with the juice of 2 limes, \u00bd tsp sugar and \u00bd tsp salt; let stand while the pork cooks.",
+    "Heat the oven to 400\u00b0F. Set the pork in a baking dish with 1 sliced onion under it and pour the marinade over. Roast 50\u201360 minutes, basting twice, until it reaches 145\u00b0F; rest 10 minutes, then slice.",
+    "While it roasts, saut\u00e9 3 minced garlic cloves in 1 Tbsp oil, add 1\u00bd cups rice and 3 cups broth, cover and simmer 18 minutes. Serve the sliced pork with the pan onions and juices spooned over, the pickled onions and lime wedges."
+   ]
+  },
+  {
+   "id": "meal-skillet-turkey-lasagna-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "One-pan skillet turkey lasagna with herby ricotta",
+   "serves": 6,
+   "total": 15,
+   "cal": 790,
+   "protein": 48,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Shady Brook 93% lean ground turkey, 16 oz",
+     "store": "ShopRite",
+     "price": 4.99
+    },
+    {
+     "item": "Colavita imported pasta, 16 oz",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Tomato & garlic pasta sauce",
+     "store": "Lidl",
+     "price": 0.99
+    },
+    {
+     "item": "Galbani ricotta, 32 oz",
+     "store": "ShopRite",
+     "price": 3.99
+    },
+    {
+     "item": "Galbani mozzarella, 16 oz",
+     "store": "ShopRite",
+     "price": 2.99
+    },
+    {
+     "item": "a second jar of tomato & garlic pasta sauce"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "onion",
+    "Italian seasoning",
+    "red pepper flakes",
+    "grated Parmesan",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "In a large oven-safe skillet, heat 1 Tbsp olive oil over medium-high. Cook 1 diced onion 4 minutes, then add 1 lb ground turkey, 4 minced garlic cloves, 2 tsp Italian seasoning, \u00bd tsp red pepper flakes and 1 tsp salt; cook, breaking it up, until it reaches 165\u00b0F, about 7 minutes.",
+    "Stir in 2 jars pasta sauce and 2\u00bd cups water, bring to a boil, then add 1 lb short pasta (or broken lasagna noodles). Cover and simmer 12\u201314 minutes, stirring often, until the pasta is just tender and the sauce is thick.",
+    "Meanwhile mix 2 cups ricotta with \u00bc cup Parmesan, 1 tsp Italian seasoning, \u00bc tsp pepper and a pinch of salt.",
+    "Dollop the ricotta over the pasta, top with 2 cups shredded mozzarella and another \u00bc cup Parmesan, and broil 3\u20134 minutes until bubbly and browned in spots. Rest 5 minutes before serving."
+   ]
+  },
+  {
+   "id": "meal-smothered-chicken-onion-gravy-mash-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Southern smothered chicken in caramelized onion gravy with buttery mashed potatoes",
+   "serves": 4,
+   "total": 8,
+   "cal": 790,
+   "protein": 58,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket boneless chicken breast, value pack",
+     "store": "ShopRite",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Bowl & Basket yellow onions, 3 lb bag",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Bowl & Basket russet potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    }
+   ],
+   "pantry": [
+    "all-purpose flour",
+    "butter",
+    "vegetable oil",
+    "chicken broth",
+    "garlic powder",
+    "onion powder",
+    "smoked paprika",
+    "dried thyme",
+    "Worcestershire sauce",
+    "milk",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Halve 2 lb chicken breasts into thin cutlets. Season with 1 tsp each garlic powder, onion powder and smoked paprika, \u00bd tsp thyme, 1 tsp salt and \u00bd tsp pepper, then dredge lightly in \u2153 cup flour.",
+    "Brown the cutlets in 2 Tbsp oil in a large skillet over medium-high, 3 minutes per side; set aside. Lower the heat, add 1 Tbsp butter and 2 thinly sliced onions with a pinch of salt and cook 10\u201312 minutes until deep golden.",
+    "Sprinkle 2 Tbsp flour over the onions, stir 1 minute, then whisk in 2 cups broth and 1 tsp Worcestershire. Return the chicken, cover and simmer 10\u201312 minutes until it reaches 165\u00b0F and the gravy is thick.",
+    "Meanwhile boil 2\u00bd lb peeled, cubed russets 15 minutes until tender; drain and mash with 2 Tbsp butter, \u00bd cup warm milk, salt and pepper. Serve the chicken and onion gravy over the potatoes."
+   ]
+  },
+  {
+   "id": "meal-broccoli-cheddar-loaded-potatoes-chickpeas-dec23w",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Broccoli-cheddar loaded baked potatoes with smoky crispy chickpeas (meatless)",
+   "serves": 4,
+   "total": 7,
+   "cal": 770,
+   "protein": 30,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Bowl & Basket russet potatoes, 5 lb bag",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Broccoli crowns",
+     "store": "ShopRite",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "Good & Gather cheese, select varieties",
+     "store": "Target",
+     "price": 1.99
+    },
+    {
+     "item": "1 can (15 oz) chickpeas"
+    },
+    {
+     "item": "\u00bd cup sour cream"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "butter",
+    "smoked paprika",
+    "garlic powder",
+    "chili powder",
+    "hot sauce",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Heat the oven to 425\u00b0F. Scrub 4 large russets, prick with a fork, rub with a little oil and salt, and bake directly on the rack 50\u201360 minutes until soft when squeezed.",
+    "Drain, rinse and pat dry 1 can chickpeas; toss with 1 Tbsp olive oil, 1 tsp smoked paprika, \u00bd tsp garlic powder, \u00bd tsp chili powder and \u00bd tsp salt. Roast on a sheet pan for the last 25 minutes, shaking once, until crunchy.",
+    "Steam or microwave 1 lb broccoli florets 4\u20135 minutes until bright and tender; chop and season with salt, pepper and a dash of hot sauce.",
+    "Split the potatoes, fluff the insides with 2 Tbsp butter, salt and pepper, then pile on the broccoli and 2 cups shredded cheddar. Return to the oven 5 minutes to melt, and top with sour cream, the chickpeas and more hot sauce."
+   ]
+  },
+  {
+   "id": "meal-andouille-shrimp-jambalaya-dec30",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky andouille & shrimp jambalaya",
+   "serves": 6,
+   "total": 17,
+   "cal": 430,
+   "protein": 28,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Dulano andouille chicken sausage",
+     "store": "Lidl",
+     "price": 3.49
+    },
+    {
+     "item": "Ocean Sea frozen wild Gulf shrimp, 31/40 ct, 16 oz",
+     "store": "Lidl",
+     "price": 7.99
+    },
+    {
+     "item": "Organic jasmine rice",
+     "store": "Lidl",
+     "price": 3.99
+    },
+    {
+     "item": "1 green bell pepper"
+    },
+    {
+     "item": "2 celery ribs"
+    },
+    {
+     "item": "1 bunch green onions"
+    }
+   ],
+   "pantry": [
+    "vegetable oil",
+    "onion",
+    "garlic",
+    "canned diced tomatoes",
+    "chicken broth",
+    "smoked paprika",
+    "dried thyme",
+    "dried oregano",
+    "cayenne or hot sauce",
+    "bay leaf",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Slice 12 oz andouille chicken sausage into coins and brown in 1 Tbsp oil in a large pot over medium-high, 4\u20135 minutes; remove. Thaw and peel 1 lb shrimp if needed and toss with \u00bd tsp smoked paprika and a pinch of salt.",
+    "Add 1 more Tbsp oil, 1 diced onion, 1 diced bell pepper and 2 diced celery ribs; cook 6 minutes. Stir in 4 minced garlic cloves, 2 tsp smoked paprika, 1 tsp thyme, 1 tsp oregano and \u00bc\u2013\u00bd tsp cayenne for 1 minute.",
+    "Add 1\u00bd cups jasmine rice, a 14.5 oz can diced tomatoes, 2\u00bd cups broth, 1 bay leaf and the sausage. Bring to a boil, cover and simmer on low 18 minutes.",
+    "Lay the shrimp on top, cover and cook 5\u20136 minutes until pink and opaque (145\u00b0F) and the sausage is hot (165\u00b0F). Fluff, season with salt, pepper and hot sauce, and finish with sliced green onions."
+   ]
+  },
+  {
+   "id": "meal-honey-garlic-pork-tenderloin-cauliflower-slaw-dec30",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Honey-garlic glazed pork tenderloin with roasted cauliflower & tangy red cabbage slaw",
+   "serves": 6,
+   "total": 11,
+   "cal": 430,
+   "protein": 42,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "Smithfield fresh pork tenderloin, twin pack",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Cauliflower",
+     "store": "Lidl",
+     "price": 2.39
+    },
+    {
+     "item": "Red cabbage",
+     "store": "Lidl",
+     "price": 1.59
+    }
+   ],
+   "pantry": [
+    "honey",
+    "soy sauce",
+    "garlic",
+    "Dijon mustard",
+    "apple cider vinegar",
+    "butter",
+    "olive oil",
+    "smoked paprika",
+    "garlic powder",
+    "sugar",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Heat the oven to 425\u00b0F. Cut 1 head cauliflower into florets, toss with 2 Tbsp olive oil, 1 tsp smoked paprika, \u00bd tsp garlic powder and \u00bd tsp salt, and roast 25\u201330 minutes until browned.",
+    "Whisk \u00bc cup honey, 3 Tbsp soy sauce, 1 Tbsp Dijon and 4 minced garlic cloves. Pat dry about 2\u00bd lb pork tenderloin (2 pieces), season with salt and pepper, and sear in 1 Tbsp oil in an oven-safe skillet 2 minutes per side.",
+    "Pour the glaze over the pork, add 1 Tbsp butter and roast 15\u201320 minutes, basting once, until it reaches 145\u00b0F. Rest 5 minutes, then slice and spoon the pan glaze over.",
+    "For the slaw, thinly slice half a red cabbage and toss with 2 Tbsp cider vinegar, 1 Tbsp olive oil, 1 tsp sugar, \u00bd tsp salt and pepper; let sit 15 minutes. Serve the pork with the cauliflower and slaw."
+   ]
+  },
+  {
+   "id": "meal-smoky-beef-bean-chili-avocado-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky two-bean beef chili with avocado & lime",
+   "serves": 6,
+   "total": 11,
+   "cal": 570,
+   "protein": 33,
+   "week": "2026-12-23",
+   "ingredients": [
+    {
+     "item": "80% lean ground beef",
+     "store": "ShopRite",
+     "price": 3.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Mini avocados, 6 count",
+     "store": "Lidl",
+     "price": 2.19
+    },
+    {
+     "item": "1 lime"
+    }
+   ],
+   "pantry": [
+    "onion",
+    "garlic",
+    "chili powder",
+    "ground cumin",
+    "smoked paprika",
+    "dried oregano",
+    "tomato paste",
+    "canned crushed tomatoes",
+    "canned kidney beans",
+    "canned black beans",
+    "beef broth or bouillon",
+    "brown sugar",
+    "apple cider vinegar",
+    "vegetable oil",
+    "salt"
+   ],
+   "steps": [
+    "Brown 2 lb 80% lean ground beef in a large pot over medium-high, 8\u201310 minutes until it reaches 160\u00b0F; spoon off most of the fat. Add 1 diced onion and cook 5 minutes, then 5 minced garlic cloves for 1 minute.",
+    "Stir in 3 Tbsp chili powder, 2 tsp cumin, 2 tsp smoked paprika, 1 tsp oregano and 2 Tbsp tomato paste; toast 1\u20132 minutes until fragrant.",
+    "Add a 28 oz can crushed tomatoes, 1 can each drained kidney and black beans, 1 cup broth, 1 Tbsp brown sugar and 1 tsp salt. Simmer uncovered 30\u201340 minutes, stirring now and then, until thick.",
+    "Stir in 1 Tbsp cider vinegar and adjust the salt. Serve topped with diced avocado (3 mini avocados) and lime wedges."
+   ]
+  },
+  {
    "id": "meal-honey-garlic-soy-thighs-broccoli-dec20",
    "kind": "meal",
    "type": "Dinner",
