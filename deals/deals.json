@@ -1,5 +1,5 @@
 {
- "updated": 1798022255798,
+ "updated": 1798022337183,
  "deals": [
   {
    "id": "web-nike-revolution8-20261222",
@@ -665,6 +665,19 @@
    "at": 1797973800000,
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/walmart-womens-sweaters/"
+  },
+  {
+   "id": "web-insignia-55-qf-dotd-20261223",
+   "item": "Insignia 55\" Class QF Series QLED 4K Smart Fire TV",
+   "store": "Best Buy",
+   "price": 169.99,
+   "was": 399.99,
+   "notes": "Best Buy Deal of the Day (Day 23) - today only, until sold out.",
+   "at": 1798022337183,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/insignia-55-class-qf-series-qled-4k-uhd-smart-fire-tv/J2FPJK97F5/sku/6616640",
+   "expires": 1798091940000
   }
  ]
 }
