@@ -1,6 +1,24 @@
 {
- "updated": 1798025218324,
+ "updated": 1798111544414,
  "offers": [
+  {
+   "id": "woot-merrell-speed-strike-20261222",
+   "title": "Merrell Men's Speed Strike Hiking Shoes (sizes 9.5 & under)",
+   "price": 29.99,
+   "was": 100,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/Merrell-Mens-Speed-Strike-Hiking-Shoes-9-5-under-for-30-free-shipping-w-Prime/22530163.html",
+   "start": "2026-12-22T11:09:00-05:00",
+   "end": "2026-12-27T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Merrell-Mens-Speed-Strike-Hiking-Shoes-9-5-under-for-30-free-shipping-w-Prime/22530163.html",
+   "notes": "Men's sizes 9.5 and under, various colors. Free shipping with Prime, otherwise $6."
+  },
   {
    "id": "woot-luggage-travel-sale-20261223",
    "title": "Woot Luggage & Travel Sale (up to 82% off)",
@@ -1231,23 +1249,6 @@
    "notes": "Part of Woot's holiday gaming sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-dewalt-dcl043-20261215",
-   "title": "DeWalt DCL043 20V MAX LED Work Light (tool only)",
-   "price": 59.99,
-   "was": 109,
-   "cond": "New",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://tools.woot.com/offers/dewalt-dcl043-20v-max-led-work-light-19",
-   "start": "2026-12-15T10:00:00-05:00",
-   "end": "2026-12-23T23:59:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-15-2026",
-   "notes": "Battery not included. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-dec-best-sellers-20261202",
    "title": "Woot December Best Sellers (up to 99% off)",
    "price": 4,
@@ -1334,24 +1335,6 @@
    "notes": "Pegboard kit $20, 12-ton shop press $115, 7-piece outdoor furniture set $500 (was $1,059). Free shipping with Prime (otherwise $6)."
   },
   {
-   "id": "woot-philips-hue-sale-20261209",
-   "title": "Philips Hue Smart Lighting Sale (up to 61% off + extra 20%)",
-   "price": 30,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Electronics",
-    "Home & Kitchen"
-   ],
-   "url": "https://dealnews.com/Philips-Hue-Smart-Lighting-Deals-at-Woot-Up-to-61-off-extra-20-off-free-shipping-w-Prime/22481386.html",
-   "start": "2026-12-09T07:11:00-05:00",
-   "end": "2026-12-23T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/Philips-Hue-Smart-Lighting-Deals-at-Woot-Up-to-61-off-extra-20-off-free-shipping-w-Prime/22481386.html",
-   "notes": "Code LIGHTS takes an extra 20% off (once per customer, max $40). $30 = Gradient Lightstrip (list $77) before code. Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-workwear-dickies-carhartt-20261210",
    "title": "Woot Workwear Sale: Dickies, Carhartt & more (up to 78% off)",
    "price": 6.99,
@@ -1367,41 +1350,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Dickies-Carhartt-Workear-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22485710.html",
    "notes": "Dickies 874 work pants $13.99 (was $30); Amazon Essentials utility shirts $6.99. Some sizes sold out. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-olight-dewalt-flashlights-20261213",
-   "title": "Olight & DeWalt Flashlight Sale at Woot (up to 57% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://dealnews.com/Olight-De-Walt-Flashlight-Deals-at-Woot-Up-to-57-off-extra-10-to-15-off-free-shipping-w-Prime/22497214.html",
-   "start": "2026-12-13T05:03:00-05:00",
-   "end": "2026-12-23T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/Olight-De-Walt-Flashlight-Deals-at-Woot-Up-to-57-off-extra-10-to-15-off-free-shipping-w-Prime/22497214.html",
-   "notes": "Code FLASH10: extra 15% off for new customers, 10% off for returning. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-nfl-wireless-mouse-20261214",
-   "title": "NFL Team Wireless Mouse (Soar)",
-   "price": 13.6,
-   "was": 22.62,
-   "cond": "",
-   "cats": [
-    "Computers",
-    "Sports & Outdoors"
-   ],
-   "url": "https://computers.woot.com/offers/soar-nfl-wireless-mouse-and-mouse-0",
-   "start": "2026-12-14T06:30:00-05:00",
-   "end": "2026-12-23T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-collins-luggage-3pc-20261213",
