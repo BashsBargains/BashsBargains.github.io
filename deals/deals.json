@@ -1,6 +1,43 @@
 {
- "updated": 1798108705457,
+ "updated": 1798108785724,
  "deals": [
+  {
+   "id": "web-bestbuy-powerbeats-pro2-20261224",
+   "item": "Beats Powerbeats Pro 2 Noise-Cancelling Wireless Earbuds (Quick Sand & Black)",
+   "store": "Best Buy",
+   "price": 149.99,
+   "was": 249.99,
+   "notes": "Best Buy Deal of the Day, $100 off. Today only.",
+   "at": 1798108785724,
+   "src": "Best Buy Deal of the Day",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/beats-powerbeats-pro-2-true-wireless-active-noise-canceling-earbuds-quick-sand-black/JJGCQPT745/sku/6501056",
+   "expires": 1798178340000
+  },
+  {
+   "id": "web-target-lg-oled55b3-20261224",
+   "item": "LG 55\" Class B3 4K OLED Smart TV (OLED55B3)",
+   "store": "Target",
+   "price": 714.99,
+   "was": 1299.99,
+   "notes": "Clearance price on Target.com, about 45% off. Older 2023 model.",
+   "at": 1798108785724,
+   "src": "Target.com",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/lg-55-34-class-4k-oled-uhd-tv-oled55b3/-/A-88752591"
+  },
+  {
+   "id": "web-target-rubbermaid-30pc-20261224",
+   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Half off on Target's clearance page; online stock can change quickly.",
+   "at": 1798108785724,
+   "src": "Target.com",
+   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
+   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
+  },
   {
    "id": "web-macys-tahlina-comforter-20261223",
    "item": "Macy's Tahlina Festive 3-Piece Comforter Set (any size)",
