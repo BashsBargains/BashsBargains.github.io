@@ -1,6 +1,72 @@
 {
- "updated": 1798108785724,
+ "updated": 1798112309917,
  "deals": [
+  {
+   "id": "web-airpods-pro3-amazon-20261224",
+   "item": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation",
+   "store": "Amazon",
+   "price": 149,
+   "was": 249,
+   "notes": "$149 with free shipping \u2014 $100 off and $50 under the next best price I could find. The good earbuds, finally at the good price lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20569707-apple-airpods-pro-3-wireless-earbuds-w-anc-149-00-free-shipping?src=frontpage",
+   "at": 1798112309917
+  },
+  {
+   "id": "web-blink-outdoor4-1cam-amazon-20261224",
+   "item": "Blink Outdoor 4 Wireless Smart Security Camera w/ Sync Module Core (1-Camera System)",
+   "store": "Amazon",
+   "price": 19.99,
+   "was": 79.99,
+   "notes": "$19.99 with free shipping with Prime or on $35+ orders. 1080p, two-year battery life, two-way talk. 2-camera system is $29.99 if you want the porch AND the driveway.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20496036-19-99-blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-1-camera-system-at-amazon?attrsrc=Personalization%3AInterspersed%3ATrue&src=frontpage_disco",
+   "at": 1798112309917
+  },
+  {
+   "id": "web-ego-snow-shovel-amazon-20261224",
+   "item": "EGO Power+ 12\" Cordless Electric Snow Shovel w/ 56V 2.5Ah Battery & Charger",
+   "store": "Amazon",
+   "price": 299,
+   "was": 360,
+   "notes": "$299 with free shipping. Battery and charger included \u2014 grab it now, not during the first storm when everything sells out lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582487-299-ego-power-12-cordless-electric-snow-shovel-w-56v-2-5ah-battery-charger-at-amazon",
+   "at": 1798112309917
+  },
+  {
+   "id": "web-crkd-ult-pro-amazon-20261224",
+   "item": "CRKD ULT PRO Wireless Gaming Controller w/ 4 Back Buttons & Charging Dock (Smoke Black)",
+   "store": "Amazon",
+   "price": 49.99,
+   "was": 70,
+   "notes": "$49.99 with free shipping with Prime or on $35+ orders. Pro controller with back buttons AND the dock for fifty bucks.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582508-49-99-crkd-ult-pro-wireless-gaming-controller-w-4-back-buttons-charging-dock-smoke-black-at-amazon",
+   "at": 1798112309917
+  },
+  {
+   "id": "web-target-googleplay-gc-20261224",
+   "item": "$50 Google Play eGift Card + FREE $5 Target Promotional Gift Card",
+   "store": "Target",
+   "price": 50,
+   "was": 55,
+   "notes": "Buy the $50 Google Play card (email delivery) and Target adds a $5 Target gift card free, automatically in cart. Dec 24 only, while supplies last.",
+   "src": "Slickdeals",
+   "srcUrl": "https://api-ext.slickdeals.net/f/20556360-starts-12-20-target-spend-50-on-google-play-gift-cards-get-a-5-target-giftcard-free",
+   "at": 1798112309917
+  },
+  {
+   "id": "web-ninja-dualbrew-bestbuy-20261224",
+   "item": "Ninja DualBrew Pro Specialty Coffee System w/ 12-Cup Thermal Carafe (CFP305)",
+   "store": "Best Buy",
+   "price": 149.99,
+   "was": 259.99,
+   "notes": "$149.99, free shipping for My Best Buy members (free to join). Brews grounds or pods, with a fold-away frother. Doorbuster ends Dec 24, so today is the day.",
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/products/Ninja/Ninja-Dual-Brew-Pro-12-Cup-Specialty-Coffee-System/573960.html",
+   "at": 1798112309917
+  },
   {
    "id": "web-bestbuy-powerbeats-pro2-20261224",
    "item": "Beats Powerbeats Pro 2 Noise-Cancelling Wireless Earbuds (Quick Sand & Black)",
@@ -252,7 +318,7 @@
    "store": "Amazon",
    "price": 249.99,
    "was": 450,
-   "notes": "$249.99 with free shipping. Solar charging, built-in flashlight, 10 ATM water rating — the outdoorsy watch that basically never needs charging lol.",
+   "notes": "$249.99 with free shipping. Solar charging, built-in flashlight, 10 ATM water rating \u2014 the outdoorsy watch that basically never needs charging lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping",
    "at": 1798025929036
@@ -274,7 +340,7 @@
    "store": "Best Buy",
    "price": 24.97,
    "was": 50,
-   "notes": "Half off the co-op hit from the It Takes Two folks — split-screen, and a friend plays free with the Friend's Pass. Free shipping for My Best Buy members or free store pickup.",
+   "notes": "Half off the co-op hit from the It Takes Two folks \u2014 split-screen, and a friend plays free with the Friend's Pass. Free shipping for My Best Buy members or free store pickup.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20574048-split-fiction-ps5-24-97-free-store-pickup-at-best-buy",
    "at": 1798025809036
@@ -285,7 +351,7 @@
    "store": "Home Depot",
    "price": 89,
    "was": 238,
-   "notes": "$89 with free shipping. Two batteries, charger AND the impact wrench — a whole RYOBI starter setup for under $90 lol.",
+   "notes": "$89 with free shipping. Two batteries, charger AND the impact wrench \u2014 a whole RYOBI starter setup for under $90 lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20570913-ryobi-one-18v-lithium-starter-kit-w-1-2-0-ah-battery-1-4-0-ah-battery-charger-w-one-18v-1-2-in-impact-wrench-89-at-home-depot",
    "at": 1798025749036
@@ -590,7 +656,7 @@
   },
   {
    "id": "web-baseus-w1-camera-amazon-20261222",
-   "item": "Baseus W1 4K Indoor Window Security Camera w/ 130° View & Night Vision",
+   "item": "Baseus W1 4K Indoor Window Security Camera w/ 130\u00b0 View & Night Vision",
    "store": "Amazon",
    "price": 39.99,
    "was": 69.99,
@@ -601,7 +667,7 @@
   },
   {
    "id": "web-tapo-doorbell-amazon-20261222",
-   "item": "Tapo 2K D205 Wireless Smart Video Doorbell, 160° Ultra-Wide View",
+   "item": "Tapo 2K D205 Wireless Smart Video Doorbell, 160\u00b0 Ultra-Wide View",
    "store": "Amazon",
    "price": 37.98,
    "was": 50,
