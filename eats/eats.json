@@ -1,5 +1,5 @@
 {
- "updated": 1797850949505,
+ "updated": 1798110278765,
  "deals": [
   {
    "id": "bww-bogo-boneless-thursday",
@@ -19,7 +19,7 @@
    "link": "https://www.buffalowildwings.com/bogo-days/",
    "linkText": "See Buffalo Wild Wings' BOGO days",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "papa-johns-papa-pairings-699",
@@ -37,7 +37,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "mcdonalds-5-mcchicken-meal-deal",
@@ -55,7 +55,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
@@ -75,27 +75,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "dunkin-free-donut-dec-21-2026",
-   "chain": "Dunkin'",
-   "cat": "Breakfast",
-   "offer": "Free classic donut with any drink on Monday, Dec 21",
-   "how": "Monday, Dec 21 only. Dunkin' Rewards members get a free classic donut with any drink. Order ahead in the app, scan your Rewards ID or pay with your enrolled Dunkin' card. One per member; fancies and specialty donuts don't count, and the drink can't be part of a Meal Deal.",
-   "where": [
-    "In store",
-    "Pickup",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Scan your Dunkin' Rewards ID or order in the app on Dec 21.",
-   "start": "2026-12-21",
-   "ends": "2026-12-21",
-   "link": "https://news.dunkindonuts.com/news/dunkin-new-holiday-menu-and-play-doh-collection-december-2026",
-   "linkText": "See Dunkin's deal",
-   "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -117,7 +97,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -152,7 +132,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "outback-kids-eat-free",
@@ -171,7 +151,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -188,7 +168,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "outback-tuesday-tails",
@@ -205,7 +185,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "shake-shack-shack-sundays-2026",
@@ -246,7 +226,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -264,7 +244,7 @@
    "link": "https://www.wendys.com/offers-coupons",
    "linkText": "See Wendy's deals",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-fryday-free-fry",
@@ -302,7 +282,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -320,7 +300,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -666,7 +646,7 @@
    "link": "https://www.pizzahut.com/c/content/triple-treat-box",
    "linkText": "See Pizza Hut's Triple Treat Box",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "chick-fil-a-cow-calendar-2027",
@@ -684,7 +664,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "outback-aussie-3-course-2026",
@@ -700,7 +680,7 @@
    "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
    "linkText": "See Outback's 3-Course Meal",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "papa-johns-899-large-carryout",
@@ -717,7 +697,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-frosty-key-tag-2027",
@@ -734,7 +714,7 @@
    "link": "https://www.wendys.com/adoption/frosty-key-tags",
    "linkText": "See Frosty Key Tags",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-biggie-bag-delivery-2-off-2026",
@@ -753,7 +733,7 @@
    "link": "https://www.wendys.com/delivery",
    "linkText": "See Wendy's delivery",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "dominos-799-carryout-special",
@@ -772,36 +752,14 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/dominos-pizza-coupons-specials-2/",
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "shake-shack-ourtreat-bogo-dec-2026",
-   "chain": "Shake Shack",
-   "cat": "Burgers",
-   "offer": "Two single ShackBurgers for the price of one",
-   "how": "Through Monday, Dec 21. Add two single ShackBurgers to your order and enter the code to get one free, up to $9.99 off. Kiosk orders in the Shack, or pickup and delivery in the Shake Shack app or website. One per order, singles only. Not at drive-thrus, airports or stadiums, or on third-party delivery apps.",
-   "where": [
-    "In store",
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "OURTREAT",
-   "start": "2026-12-15",
-   "ends": "2026-12-21",
-   "link": "https://shakeshack.com/",
-   "linkText": "Go to Shake Shack",
-   "official": false,
-   "src": "Korea Daily",
-   "srcUrl": "https://en.koreadaily.com/shake-shack-bogo-deal/",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "burger-king-winter-whopper-land-2026",
    "chain": "Burger King",
    "cat": "Burgers",
-   "offer": "Free hamburger with a $3+ order Dec 22, plus $1–$2 treats through Dec 24",
-   "how": "Royal Perks members (free to join), one offer a day in the BK app or website. Dec 22: free hamburger with a $3+ purchase. Dec 23: 5-piece French Toast Sticks or large hash browns for $2. Dec 24: two chocolate chip cookies for $1. Participating locations.",
+   "offer": "Two chocolate chip cookies for $1 on Christmas Eve",
+   "how": "Thursday, Dec 24 only, the last of Burger King's holiday daily deals. Royal Perks members (free to join) can order two chocolate chip cookies for $1 in the BK app or website. One offer a day, participating locations.",
    "where": [
     "Pickup",
     "App"
@@ -813,34 +771,16 @@
    "link": "https://www.bk.com/",
    "linkText": "Go to Burger King",
    "official": false,
-   "src": "Living On The Cheap",
-   "srcUrl": "https://livingonthecheap.com/burger-king-holiday-daily-deals-free-food/",
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "taco-bell-1-nacho-fries-dec-22-2026",
-   "chain": "Taco Bell",
-   "cat": "Mexican",
-   "offer": "$1 Nacho Fries on Tuesday, Dec 22 (first 20,000 members)",
-   "how": "Tuesday, Dec 22 only. The first 20,000 Taco Bell Rewards members to claim the Tuesday Drop in the app get regular Nacho Fries for $1 plus tax. It goes fast, and it's reported to open just before 3pm ET. One per person. Use it that same day at a participating location.",
-   "where": [
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Tap Claim Reward on the Tuesday Drop in the Taco Bell app.",
-   "start": "2026-12-22",
-   "ends": "2026-12-22",
-   "link": "https://www.tacobell.com/newsroom/taco-bell-makes-nacho-fries-permanent",
-   "linkText": "See Taco Bell's announcement",
-   "official": true,
-   "checked": "2026-12-21"
+   "src": "The Krazy Coupon Lady",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
+   "checked": "2026-12-24"
   },
   {
    "id": "royal-farms-12-days-of-rofo-2026",
    "chain": "Royal Farms",
    "cat": "Breakfast",
-   "offer": "$3 breakfast sandwich Dec 21, $6 cold sub Dec 22, 99¢ drink Dec 23",
-   "how": "One deal a day for ROFO Rewards members (free to join). Dec 21: any breakfast sandwich $3. Dec 22: any cold sub $6. Dec 23: any dispensed drink 99¢. Dec 24: 200 bonus points with a qualifying non-fuel purchase. While supplies last.",
+   "offer": "200 bonus ROFO points with a purchase on Christmas Eve",
+   "how": "Thursday, Dec 24 only, the last day of Royal Farms' 12 Days of ROFO. ROFO Rewards members (free to join) get 200 bonus points with a qualifying non-fuel purchase. Daily limits apply.",
    "where": [
     "In store"
    ],
@@ -851,7 +791,7 @@
    "link": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/",
    "linkText": "See Royal Farms' 12 Days",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wingstop-30-for-30-thu-sun-2026",
@@ -873,7 +813,7 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "subway-bogo50-happy-hour-2026",
@@ -893,7 +833,7 @@
    "official": false,
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "wendys-999-daves-double-combo",
@@ -929,7 +869,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "red-robin-big-yummm-999",
@@ -945,25 +885,23 @@
    "link": "https://www.redrobin.com/deals-and-promos",
    "linkText": "See Red Robin's deals",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "applebees-gift-card-bonus-2026",
    "chain": "Applebee's",
    "cat": "Gift cards",
-   "offer": "Free $10 bonus card with every $50 gift card",
-   "how": "Through Jan 3, 2027. Buy a $50 Applebee's gift card in the restaurant or online and get a $10 bonus card. You can't use the bonus card the same day, and it expires Feb 28, 2027. Participating locations.",
-   "where": [
-    "In store"
-   ],
+   "offer": "Two free $10 bonus cards with $50 in gift cards online",
+   "how": "Dec 22 to 26 only, on applebees.com. Buy $50 in Applebee's gift cards online and get two $10 digital bonus cards. You can't use a bonus card the day it's issued, and they expire Feb 28, 2027.",
+   "where": [],
    "code": "",
-   "ask": "No code. The bonus comes with your $50 gift card purchase, in store or online.",
-   "start": "2026-10-12",
-   "ends": "2027-01-03",
+   "ask": "No code. The bonus comes with your $50 gift card purchase on applebees.com.",
+   "start": "2026-12-22",
+   "ends": "2026-12-26",
    "link": "https://www.applebees.com/en/gift-cards/holiday",
    "linkText": "See Applebee's gift cards",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "panera-gift-card-bonus-2026",
@@ -981,7 +919,7 @@
    "link": "https://www.panerabread.com/en-us/gift-cards.html",
    "linkText": "See Panera's gift cards",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "bertuccis-gift-card-bonus-2026",
@@ -999,15 +937,49 @@
    "link": "https://www.bertuccis.com/gift-cards/",
    "linkText": "See Bertucci's gift cards",
    "official": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "taco-bell-venmo-free-quesarito-2026",
+   "chain": "Taco Bell",
+   "cat": "Mexican",
+   "offer": "Free Quesarito when you pay with Venmo in the app",
+   "how": "Through Jan 6. Taco Bell Rewards members: open the Rewards tab, tap Start on the Venmo x Quesarito challenge, then pay for an app order with Venmo. You get a free Quesarito to use on your next app order of $5 or more (before tax and fees) within 14 days. App only.",
+   "where": [
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Start the Venmo challenge in the Taco Bell app's Rewards tab.",
+   "start": "2026-12-10",
+   "ends": "2027-01-06",
+   "link": "https://www.tacobell.com/",
+   "linkText": "Go to Taco Bell",
+   "official": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "taco-bell-free-nacho-fries-challenge-2026",
+   "chain": "Taco Bell",
+   "cat": "Mexican",
+   "offer": "Free Nacho Fries with a $10+ app order",
+   "how": "Through Dec 31. Taco Bell Rewards members: join the challenge under My Challenges in the app and place any app order (even 1 cent). Then you get free regular Nacho Fries on an app order of $10 or more. App only.",
+   "where": [
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Join the Nacho Fries challenge in the Taco Bell app.",
+   "start": "2026-12-10",
+   "ends": "2026-12-31",
+   "link": "https://www.tacobell.com/",
+   "linkText": "Go to Taco Bell",
+   "official": true,
+   "checked": "2026-12-24"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Eggnog Day",
-   "date": "2026-12-24"
-  },
   {
    "name": "National Fruitcake Day",
    "date": "2026-12-27"
@@ -1019,6 +991,10 @@
   {
    "name": "National Spaghetti Day",
    "date": "2027-01-04"
+  },
+  {
+   "name": "National Hot Tea Day",
+   "date": "2027-01-12"
   }
  ]
 }
