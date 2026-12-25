@@ -1,6 +1,62 @@
 {
- "updated": 1798195047531,
+ "updated": 1798203600000,
  "deals": [
+  {
+   "id": "web-airpods-max2-amazon-20261225",
+   "item": "Apple AirPods Max 2 Wireless Over-Ear Headphones",
+   "store": "Amazon",
+   "price": 399,
+   "was": 549,
+   "notes": "$399 in Amazon's Winter Sale — $150 off and an all-time low. Free shipping. The fancy ones, finally not full price lol.",
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/",
+   "at": 1798200000000
+  },
+  {
+   "id": "web-airpods5-amazon-20261225",
+   "item": "Apple AirPods 5 Wireless Earbuds",
+   "store": "Amazon",
+   "price": 89,
+   "was": 129,
+   "notes": "$89 in Amazon's Winter Sale, back in stock at $40 off. Free shipping.",
+   "src": "9to5Toys",
+   "srcUrl": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/",
+   "at": 1798200000000
+  },
+  {
+   "id": "web-kleenex-ultra-soft-180ct-amazon-20261225",
+   "item": "Kleenex Ultra Soft 3-Ply Facial Tissues, 180-Count (8-Pack)",
+   "store": "Amazon",
+   "price": 9.85,
+   "was": 16.42,
+   "notes": "$16.42 minus the 30% clipped coupon minus Subscribe & Save = $9.85, about $1.23 a box. Cold season stock-up price lol. Cancel S&S anytime.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20572347-8-pk-180-ct-kleenex-ultra-soft-3-ply-facial-tissues-9-85-w-s-s",
+   "at": 1798200000000
+  },
+  {
+   "id": "web-crockpot-7qt-walmart-20261225",
+   "item": "Crock-Pot 7-Quart Manual Slow Cooker w/ Removable Stoneware (3 colors)",
+   "store": "Walmart",
+   "price": 34.96,
+   "was": 79.99,
+   "notes": "$34.96 at Walmart.com, was $79.99. Feeds 9+, dishwasher-safe stoneware. Free shipping on $35+ or free store pickup.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20482698-7-quart-crock-pot-manual-slow-cooker-3-colors-34-96-free-shipping-w-walmart-or-on-35",
+   "url": "https://www.walmart.com/ip/15289615155",
+   "at": 1798200000000
+  },
+  {
+   "id": "web-workpro-wrench-set-walmart-20261225",
+   "item": "WORKPRO 3-Piece Adjustable Wrench Set w/ Ergonomic Grip (6\", 8\", 10\")",
+   "store": "Walmart",
+   "price": 10.99,
+   "was": 31,
+   "notes": "$10.99 at Walmart.com — the whole 3-wrench set for eleven bucks. Handy to have before something breaks, not after lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20580702-10-99-wm-workpro-3-piece-adjustable-wrench-set-6in-8in-10in-wrenches-with-ergonomic-grip",
+   "at": 1798200000000
+  },
   {
    "id": "web-yankee-woodwick-renew-20261224",
    "item": "WoodWick ReNew Large Candle (Ginger & Turmeric)",
@@ -173,28 +229,6 @@
    "notes": "$49.99 with free shipping with Prime or on $35+ orders. Pro controller with back buttons AND the dock for fifty bucks.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20582508-49-99-crkd-ult-pro-wireless-gaming-controller-w-4-back-buttons-charging-dock-smoke-black-at-amazon",
-   "at": 1798112309917
-  },
-  {
-   "id": "web-target-googleplay-gc-20261224",
-   "item": "$50 Google Play eGift Card + FREE $5 Target Promotional Gift Card",
-   "store": "Target",
-   "price": 50,
-   "was": 55,
-   "notes": "Buy the $50 Google Play card (email delivery) and Target adds a $5 Target gift card free, automatically in cart. Dec 24 only, while supplies last.",
-   "src": "Slickdeals",
-   "srcUrl": "https://api-ext.slickdeals.net/f/20556360-starts-12-20-target-spend-50-on-google-play-gift-cards-get-a-5-target-giftcard-free",
-   "at": 1798112309917
-  },
-  {
-   "id": "web-ninja-dualbrew-bestbuy-20261224",
-   "item": "Ninja DualBrew Pro Specialty Coffee System w/ 12-Cup Thermal Carafe (CFP305)",
-   "store": "Best Buy",
-   "price": 149.99,
-   "was": 259.99,
-   "notes": "$149.99, free shipping for My Best Buy members (free to join). Brews grounds or pods, with a fold-away frother. Doorbuster ends Dec 24, so today is the day.",
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/products/Ninja/Ninja-Dual-Brew-Pro-12-Cup-Specialty-Coffee-System/573960.html",
    "at": 1798112309917
   },
   {
