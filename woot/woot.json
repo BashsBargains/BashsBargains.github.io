@@ -1,6 +1,197 @@
 {
- "updated": 1798111544414,
+ "updated": 1798197945592,
  "offers": [
+  {
+   "id": "woot-ariat-yellowstone-sweater-20261224",
+   "title": "Ariat Women's Yellowstone Crinkle Sweater (Moss)",
+   "price": 29.99,
+   "was": 139.95,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/ariat-women-yellowstone-moss-crinkle-sweater-1",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-ae-skinny-stretch-jeans-20261224",
+   "title": "Amazon Essentials Men's Skinny-Fit High Stretch Jeans",
+   "price": 6.99,
+   "was": 27.9,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/amazon-essentials-men-skinny-fit-high-stretch-jean-6",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2026-12-29T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-florence-mills-90s-jeans-20261224",
+   "title": "Florence by Mills Women's '90s Wide-Leg Jeans",
+   "price": 14.99,
+   "was": 69.95,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/florence-by-mills-women-90s-wide-leg-jean",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-simms-waypoints-jacket-20261224",
+   "title": "Simms Men's Waypoints Jacket",
+   "price": 49.99,
+   "was": 200,
+   "cond": "New",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/simms-men-waypoints-jacket",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2027-01-01T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-simms-rivershed-sweater-20261224",
+   "title": "Simms Unisex Rivershed Sweater",
+   "price": 29.99,
+   "was": 139.95,
+   "cond": "New",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/simms-unisex-rivershed-sweater",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2027-01-01T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-vince-camuto-midi-dress-20261224",
+   "title": "Vince Camuto Women's Cap Sleeve U-Neck Midi Dress",
+   "price": 42.99,
+   "was": 188,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/vince-camuto-women-cap-sleeve-u-neck-midi-dress",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-reef-all-day-pants-20261224",
+   "title": "Reef Women's All Day Pants",
+   "price": 21.99,
+   "was": 78,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/reef-women-all-day-pant-1",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2026-12-28T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-legendary-whitetails-hoodie-20261224",
+   "title": "Legendary Whitetails Men's Pullover Hoodie",
+   "price": 20.99,
+   "was": 44.99,
+   "cond": "New",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/legendary-whitetails-men-pullover-long-sweatshirt",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2027-01-01T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-mh-stretch-ozonic-jacket-20261224",
+   "title": "Mountain Hardwear Women's Stretch Ozonic Insulated Jacket (Synth Green)",
+   "price": 119.99,
+   "was": 250,
+   "cond": "New",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/mountain-hardwear-women-stretch-jacket-synth-green",
+   "start": "2026-12-24T06:00:00-05:00",
+   "end": "2027-01-01T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon.ai",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
+   "notes": "Free shipping with Prime (otherwise $6); limited stock."
+  },
+  {
+   "id": "woot-outdoor-apparel-sale-20261223",
+   "title": "Woot Outdoor Apparel Sale (up to 80% off: Mountain Hardwear, Simms, Columbia, Vans)",
+   "price": 10,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://dealnews.com/Outdoor-Apparel-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22532631.html",
+   "start": "2026-12-23T06:53:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Outdoor-Apparel-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22532631.html",
+   "notes": "Vans tees from $10. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-columbia-steens-halfzip-20261223",
+   "title": "Columbia Men's Steens Mountain Half-Zip Fleece",
+   "price": 15,
+   "was": 65,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://dealnews.com/Outdoor-Apparel-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22532631.html",
+   "start": "2026-12-23T06:53:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://dealnews.com/Outdoor-Apparel-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22532631.html",
+   "notes": "Part of the Outdoor Apparel Sale. Free shipping with Prime (otherwise $6)."
+  },
   {
    "id": "woot-merrell-speed-strike-20261222",
    "title": "Merrell Men's Speed Strike Hiking Shoes (sizes 9.5 & under)",
@@ -357,23 +548,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Google-Pixel-Watch-2-GPS-Smartwatch-Puck-Only-for-58-free-shipping-w-Prime/22526045.html",
    "notes": "No wristband included. Limit 3 per customer. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-hue-play-gradient-55-20261221",
-   "title": "Philips Hue Play Gradient Light Strip for 55\" TVs",
-   "price": 70,
-   "was": 275,
-   "cond": "",
-   "cats": [
-    "Electronics",
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Philips-Hue-Play-Gradient-55-Smart-TV-Light-Strip-for-70-free-shipping-w-Prime/22526048.html",
-   "start": "2026-12-21T05:27:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Philips-Hue-Play-Gradient-55-Smart-TV-Light-Strip-for-70-free-shipping-w-Prime/22526048.html",
-   "notes": "Syncing to the TV needs a Hue Bridge and Sync Box, sold separately. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-hue-starter-kit-20261221",
@@ -976,74 +1150,6 @@
    "notes": "Part of the outdoor apparel sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-tamagotchi-connection-20261218",
-   "title": "Tamagotchi Connection Virtual Pet (Tropical Flower)",
-   "price": 22.49,
-   "was": 32.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/tamagotchi-connection-tropical-flower-7",
-   "start": "2026-12-18T06:30:00-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-rainbow-loom-kawaii-pop-20261218",
-   "title": "Rainbow Loom Kawaii Pop 6,000-Band Set with Auto Loom",
-   "price": 12.74,
-   "was": 21.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/rainbow-loom-kawaii-pop-6000-bands-w-auto-loom-for-kids-0",
-   "start": "2026-12-18T06:30:00-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-funko-mandalorian-20261218",
-   "title": "Funko POP! Star Wars The Mandalorian Figure",
-   "price": 8.99,
-   "was": 15,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/funko-pop-star-wars-the-mandalorian-3",
-   "start": "2026-12-18T06:30:00-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-nerf-zombie-corrupter-20261218",
-   "title": "Nerf Zombie Corrupter Dart Blaster with 22 Darts",
-   "price": 14.24,
-   "was": 24.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/nerf-zombie-corrupter-dart-blaster-22-darts-4",
-   "start": "2026-12-18T06:30:00-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-echo-alexa-sale-20261217",
    "title": "Amazon Echo & Alexa Device Sale at Woot (from $4.99)",
    "price": 4.99,
@@ -1059,142 +1165,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Amazon-Echo-Alexa-Devices-Deals-at-Woot-for-From-4-99-free-shipping-w-Prime/22504922.html",
    "notes": "Mix of new, like-new and scratch & dent, so check each listing. Echo Show 8 (2nd gen) $40, Echo (4th gen) $70. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-jumbo-strawberry-squishy-20261217",
-   "title": "Jumbo Strawberry Stress Squishy",
-   "price": 14.99,
-   "was": 49.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/squishy-stress-jumbo-strawberry-2",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $14.99 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-lego-minifigures-puzzle-20261217",
-   "title": "LEGO Minifigures 100-Piece Puzzle Set",
-   "price": 11.24,
-   "was": 23.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/lego-minifigures-100-piece-puzzle-set-0",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $11.24 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-disney-munchlings-mini-20261217",
-   "title": "Disney Munchlings Mini Munch Snack",
-   "price": 10.49,
-   "was": 20.57,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/disney-munchlings-mini-munch-snack-1",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $10.49 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-fp-wood-dressing-board-20261217",
-   "title": "Fisher-Price Wood Dressing Board",
-   "price": 8.24,
-   "was": 32.39,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/fisher-price-wood-montessori-toy-dressing-board-18",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $8.24 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-paw-patrol-playmat-20261217",
-   "title": "PAW Patrol Pup Squad Adventure Bay Playmat",
-   "price": 8.99,
-   "was": 26.35,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/paw-patrol-pup-squad-adventure-bay-playmat-11",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $8.99 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-squishy-cheese-3pk-20261217",
-   "title": "Squishy Stress Cheese, 3-Pack",
-   "price": 13.49,
-   "was": 49.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/3-pack-squishy-stress-cheese-2",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $13.49 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-holiday-squishy-cubes-3pk-20261217",
-   "title": "Holiday Squishy Stress Cubes, 3-Pack",
-   "price": 16.49,
-   "was": 49.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/3-pack-holiday-squishy-stress-cubes-2",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $16.49 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-holiday-squishy-dumpling-3pk-20261217",
-   "title": "Holiday Squishy Stress Dumplings, 3-Pack",
-   "price": 16.49,
-   "was": 49.99,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://home.woot.com/offers/3-pack-holiday-squishy-stress-dumpling-2",
-   "start": "2026-12-17T06:32:51-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/best-woot-deals",
-   "notes": "KCL also shows a lower $16.49 price without saying how to get it, so check your cart. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-holiday-gaming-sale-20261215",
@@ -1333,23 +1303,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Vevor-Deals-at-Woot-Up-to-53-off-free-shipping-w-Prime/22477277.html",
    "notes": "Pegboard kit $20, 12-ton shop press $115, 7-piece outdoor furniture set $500 (was $1,059). Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-workwear-dickies-carhartt-20261210",
-   "title": "Woot Workwear Sale: Dickies, Carhartt & more (up to 78% off)",
-   "price": 6.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Dickies-Carhartt-Workear-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22485710.html",
-   "start": "2026-12-10T07:04:00-05:00",
-   "end": "2026-12-24T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Dickies-Carhartt-Workear-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22485710.html",
-   "notes": "Dickies 874 work pants $13.99 (was $30); Amazon Essentials utility shirts $6.99. Some sizes sold out. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-collins-luggage-3pc-20261213",
