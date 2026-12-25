@@ -1,5 +1,5 @@
 {
- "updated": 1798111171128,
+ "updated": 1798197565964,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
@@ -51,6 +51,10 @@
   {
    "name": "After-Christmas sales",
    "date": "2026-12-26"
+  },
+  {
+   "name": "Best Buy Year-End Sale ends",
+   "date": "2026-12-31"
   }
  ],
  "stores": [
@@ -58,69 +62,69 @@
    "id": "amazon",
    "name": "Amazon",
    "status": "live",
-   "early": "Prime: order most items by Dec 22; some can be ordered as late as Dec 24. Without Prime, standard shipping is getting tight. Amazon doesn't post one official cutoff and it varies by ZIP, so check the arrival date on each item",
-   "main": "Winter Sale launched Dec 23: up to 40% off (some household items up to 75% off), Amazon devices up to 60% off, AirPods Pro 3 $149, Echo Dot $50. A few items can still arrive by Christmas, so check each arrival date",
-   "ad": "Winter Sale started Dec 23 (no end date posted)",
-   "src": "9to5Toys (Dec 23, 2026)",
-   "srcUrl": "https://9to5toys.com/2026/12/23/amazon-launches-giant-winter-sale/"
+   "early": "Christmas shipping cutoffs have passed; digital gift cards still deliver instantly",
+   "main": "Winter Sale is still running: up to 40% off (household supplies up to 75%), AirPods Pro 3 $149, AirPods 5 $89, Echo Dot $50, M5 MacBook Air from $999; Amazon is now shifting to New Year offers",
+   "ad": "Winter Sale running now (started Dec 23, no end date posted)",
+   "src": "9to5Toys (Dec 25, 2026)",
+   "srcUrl": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/"
   },
   {
    "id": "walmart",
    "name": "Walmart",
    "status": "live",
-   "early": "Standard shipping: order by 12:30pm local Dec 21. On Dec 24: same-day pickup and delivery orders by noon, Express Delivery by 4pm (where available)",
-   "main": "Holiday Top 100 Gifts and Holiday Tech Rollbacks running now; code HOLIDAY10 takes $10 off your first three pickup or delivery orders of $35+ (exclusions apply, may end anytime). Stores close at 6pm Dec 24 and all day Dec 25",
-   "ad": "",
-   "src": "Walmart (Dec 2026)",
-   "srcUrl": "https://corporate.walmart.com/news/2026/12/last-minute-holiday-shopping"
+   "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Walmart.com is open",
+   "main": "Holiday rollbacks continue online; code HOLIDAY10 takes $10 off your first three pickup or delivery orders of $35+ (exclusions apply, may end anytime)",
+   "ad": "Christmas clearance expected Dec 26 at 50% off, about 75% from Dec 29 and up to 90% around Jan 2–4 (KCL forecast)",
+   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   },
   {
    "id": "target",
    "name": "Target",
    "status": "live",
-   "early": "Aim for Dec 21 for items with free 2-day shipping (varies by ZIP). On Dec 24: Order Pickup or Drive Up by 6pm, same-day delivery by 3pm. Stores close by 8pm Dec 24 and are closed Dec 25",
-   "main": "Up to 50% off select toys Dec 17\u201324 (Melissa & Doug, Hot Wheels, Disney); up to 50% off tech, kitchen and floorcare through Dec 24; BOGO 50% off beauty gift sets Dec 20\u201324; stocking stuffers from $1, wrapping paper from $4 and gift bags from $3; Fujifilm instax mini 12 gift set $79.99 through Dec 24",
-   "ad": "",
-   "src": "DealNews (Dec 22, 2026)",
-   "srcUrl": "https://www.dealnews.com/Target-Last-Minute-Holiday-Gift-Ideas-Up-to-50-off-pickup-or-free-shipping-w-35/22529795.html"
+   "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Target.com is open",
+   "main": "Wondershop holiday items already up to 30% off; LEGO deals up to 40% off online",
+   "ad": "Christmas clearance expected Dec 26 at 50% off (holiday food 30%), 70% from Jan 4, up to 90% from Jan 7; toy clearance ran Dec 26–Jan 11 last year (KCL forecast)",
+   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   },
   {
    "id": "best-buy",
    "name": "Best Buy",
    "status": "live",
-   "early": "Free shipping for Christmas arrival on select gifts ended 11:30am ET Dec 23. Store or curbside pickup orders are often ready in about an hour; pickup orders by 5pm Dec 24 (stores open until 7pm Christmas Eve)",
-   "main": "Last-Minute Savings Event through Dec 24, plus a 48-hour Flash Sale: Galaxy S26 Ultra for $1,000, laptops from $159, 5% off e-gift cards, TCL 50\" mini-LED TV $269.99, AirPods Max 2 $150 off",
-   "ad": "Year-End Sale Dec 25\u201331",
-   "src": "9to5Toys (Dec 23, 2026)",
-   "srcUrl": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/"
+   "early": "Christmas shipping and pickup cutoffs have passed; e-gift cards are available in the app and online",
+   "main": "Year-End Sale Dec 25–31: use holiday gift cards on TVs, computers, phones and appliances, with new deals under $100 every day; trade in old tech for a Best Buy e-gift card",
+   "ad": "Year-End Sale Dec 25–31",
+   "src": "Best Buy (Dec 4, 2026)",
+   "srcUrl": "https://corporate.bestbuy.com/2026/holiday-deals/"
   },
   {
    "id": "home-depot",
    "name": "Home Depot",
    "status": "live",
-   "early": "Shipping cutoffs have passed; use store or curbside pickup (curbside 9am\u20135pm Dec 24). Stores close at 5pm Dec 24 and are closed Dec 25",
-   "main": "Christmas decor up to 75% off, most of it shipping free (trees from $22.50, inflatables from $8.98); up to 35% off furniture and mattresses through Dec 30; select free tools with purchase through Jan 31",
-   "ad": "",
-   "src": "DealNews (Dec 24, 2026)",
-   "srcUrl": "https://www.dealnews.com/Home-Depot-Christmas-Decorations-Sale-Up-to-75-off-most-items-ship-free/22535155.html"
+   "early": "Shipping cutoffs have passed. Stores are closed Dec 25",
+   "main": "Select Christmas merchandise 75% off (trees from $22.50, inflatables from $8.98, most ship free); up to 35% off furniture and mattresses through Dec 30; select free tools with purchase through Jan 31",
+   "ad": "Christmas decor 50%–75% off from Dec 26 into January (KCL forecast)",
+   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   },
   {
    "id": "lowes",
    "name": "Lowe's",
    "status": "live",
-   "early": "Shipping cutoffs have passed (Dec 17, or Dec 20 for select items). MyLowe's Rewards members get free same-day delivery on eligible $25+ orders placed by 2pm, or use store pickup",
-   "main": "Holiday decor now marked down to 75% off at many stores (selection varies); December Deal Drops through Dec 24 (up to 57% off tools); stores closed Christmas Day",
-   "ad": "",
-   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+   "early": "Shipping cutoffs have passed. Stores are closed Christmas Day; online orders can be picked up when stores reopen",
+   "main": "Christmas decor 75% off on Lowes.com (lights, home and outdoor decor) with free store pickup where in stock or free shipping on $25+; many items selling out",
+   "ad": "75%–90% off remaining holiday items from Dec 24 into January at select stores (KCL forecast)",
+   "src": "Slickdeals (Dec 24, 2026)",
+   "srcUrl": "https://slickdeals.net/f/20583201-lowe-s-christmas-holiday-decoration-clearance-lights-home-decor-outdoor-decor-75-off-more-free-pickup"
   },
   {
    "id": "costco",
    "name": "Costco",
    "status": "live",
    "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
-   "main": "Holiday Savings Event through Dec 24 in warehouses (Dec 25 online). The new coupon book started Dec 21: $230\u2013$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
-   "ad": "New coupon book Dec 21 \u2013 Jan 18",
+   "main": "Holiday Savings Event wraps up online Dec 25 (ended in warehouses Dec 24). The coupon book running Dec 21 – Jan 18 has $230–$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
+   "ad": "New coupon book Dec 21 – Jan 18",
    "src": "Costco97 (Dec 2026)",
    "srcUrl": "https://costco97.com/coupon-book/january-2027/"
   },
@@ -138,18 +142,18 @@
    "id": "kohls",
    "name": "Kohl's",
    "status": "live",
-   "early": "The Dec 20 standard shipping cutoff has passed. Buy online and pick up in store by 4pm local Dec 24, or order same-day delivery by 5pm local Dec 24. Stores open 7am\u20136pm Christmas Eve",
-   "main": "Friends and Family Sale: 25% off qualifying purchases (code TAKE25OFF) plus $10 Kohl's Cash for every $50 spent, through Dec 24. Spend that Kohl's Cash Dec 25\u201330",
-   "ad": "Spend Kohl's Cash Dec 25\u201330; post-holiday markdowns start Dec 26",
-   "src": "Kohl's (Dec 14, 2026)",
-   "srcUrl": "https://corporate.kohls.com/news/kohls-brings-extended-hours-savings-and-kohls-cash-for-last-minute-shoppers"
+   "early": "Shipping and pickup cutoffs have passed",
+   "main": "Clearance up to 70% off holiday finds and closeouts; Intimates Stock-Up Event through Jan 6 (select panties 5 for $35, bras $19.99); spend earned Kohl’s Cash Dec 25–30",
+   "ad": "End-of-season items expected 30%–70% off from Dec 26, 70% off from Jan 1 (KCL forecast); spend Kohl’s Cash Dec 25–30",
+   "src": "Kohl's (Dec 2026)",
+   "srcUrl": "https://www.kohls.com/sale-event/todays-deals.jsp"
   },
   {
    "id": "bjs",
    "name": "BJ's",
-   "status": "live",
+   "status": "expected",
    "early": "The Dec 16 ship-by date for top gifting deals has passed; use free same-day delivery on $200+ orders or shop in club",
-   "main": "Gifting deals through Dec 24, with free same-day delivery on $200+ orders; 10% back in rewards on toys through Dec 24; $20 off when you buy a holiday ham and fresh sides (terms apply)",
+   "main": "Holiday gifting deals ended Dec 24; watch the deals page for year-end offers",
    "ad": "",
    "src": "BJ's",
    "srcUrl": "https://www.bjs.com/deals/"
@@ -157,9 +161,9 @@
   {
    "id": "sephora",
    "name": "Sephora",
-   "status": "live",
+   "status": "expected",
    "early": "Free standard shipping cutoff (6am ET Dec 22) has passed; 2-day by 9am ET Dec 22; 1-day by 9am ET Dec 23",
-   "main": "Extra 20% off fragrance, including gift sets, with code ALLSCENTS through Dec 24 (Beauty Insider members, one use)",
+   "main": "The ALLSCENTS holiday fragrance code ended Dec 24; watch for after-Christmas gift set markdowns",
    "ad": "",
    "src": "DealNews (Dec 15, 2026)",
    "srcUrl": "https://dealnews.com/Sephora-Fragrance-Deals-extra-20-off-free-shipping/22505532.html"
@@ -167,15 +171,158 @@
   {
    "id": "macys",
    "name": "Macy's",
-   "status": "live",
-   "early": "Free standard shipping by 5pm ET Dec 21; Express by noon ET Dec 22; same-day delivery (select areas) by 10am local Dec 24; curbside or in-store pickup by 3pm local Dec 24 for in-stock items",
-   "main": "Up to 70% off select toys through Dec 24, plus furniture clearance up to 86% off. (The Great Gift Sale ended Dec 20)",
-   "ad": "",
-   "src": "The Krazy Coupon Lady (Dec 15, 2026)",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-shipping-deadlines"
+   "status": "expected",
+   "early": "Shipping and pickup cutoffs have passed",
+   "main": "Holiday toy and Great Gift sales have ended; furniture clearance was up to 86% off",
+   "ad": "After-Christmas sale usually starts online Christmas Day and in stores Dec 26 (holiday beauty sets often half off)",
+   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   }
  ],
  "deals": [
+  {
+   "id": "hol-wellbots-togopower-600w",
+   "item": "Togopower Infinity 600W Portable Power Station (560Wh LiFePO4)",
+   "store": "Wellbots",
+   "price": 209,
+   "was": 479,
+   "notes": "Free shipping",
+   "at": 1798148520000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20585166-togopower-infinity-600w-portable-power-station-w-560wh-lifepo4-battery-209-free-shipping"
+  },
+  {
+   "id": "hol-lowes-holiday-graphic-tee",
+   "item": "Holiday Graphic T-Shirts (men's & women's)",
+   "store": "Lowe's",
+   "price": 2.5,
+   "was": 9.98,
+   "notes": "Free store pickup",
+   "at": 1798137720000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20584347-holiday-men-s-women-s-graphic-t-shirt-various-2-50-free-pickup"
+  },
+  {
+   "id": "hol-amazon-ntc-dunhill-9",
+   "item": "National Tree Company 9-ft Dunhill Fir Tree (unlit, with stand)",
+   "store": "Amazon",
+   "price": 188.99,
+   "was": 609.99,
+   "notes": "Part of an up-to-83%-off National Tree Company sale. Free shipping",
+   "at": 1798126920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20583729-national-tree-company-9-unlit-dunhill-fir-full-artificial-christmas-tree-w-stand-duh-90-188-99-free-shipping"
+  },
+  {
+   "id": "hol-amazon-ntc-dunhill-mini-4",
+   "item": "National Tree Company 4-ft Dunhill Fir Mini Tree (unlit)",
+   "store": "Amazon",
+   "price": 31.99,
+   "was": 87.99,
+   "notes": "Free shipping with Prime or on $35+",
+   "at": 1798126920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20583717-national-tree-company-4-unlit-dunhill-fir-mini-artificial-christmas-tree-duh-40-31-99-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "hol-home-depot-holiday-bucket",
+   "item": "Home Depot 2-Gallon White Holiday Bucket",
+   "store": "Home Depot",
+   "price": 0.88,
+   "was": 1.88,
+   "notes": "In-store price may vary (YMMV)",
+   "at": 1798126920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20583540-ymmv-home-depot-2-gal-white-holiday-bucket-0-88"
+  },
+  {
+   "id": "hol-home-depot-ryobi-power-scrubber",
+   "item": "Ryobi ONE+ 18V Vortex Power Scrubber (tool only)",
+   "store": "Home Depot",
+   "price": 30,
+   "was": 79,
+   "notes": "Limit 5 per order",
+   "at": 1798113720000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/features/discounts/holidays/after-christmas/"
+  },
+  {
+   "id": "hol-sams-club-razor-powerrider-360",
+   "item": "Razor PowerRider 360 Electric Ride-On",
+   "store": "Sam's Club",
+   "price": 69,
+   "was": 170,
+   "notes": "Members only",
+   "at": 1798113720000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/features/discounts/holidays/after-christmas/"
+  },
+  {
+   "id": "hol-dicks-on-cloudmonster-3",
+   "item": "On Cloudmonster 3 Men's Running Shoes",
+   "store": "Dick's Sporting Goods",
+   "price": 93,
+   "was": 190,
+   "notes": "Sizes and colors vary",
+   "at": 1798113720000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/features/discounts/holidays/after-christmas/"
+  },
+  {
+   "id": "hol-target-lego-wreath-kit",
+   "item": "LEGO Icons Wreath-Making Kit",
+   "store": "Target",
+   "price": 60,
+   "was": 100,
+   "notes": "Part of Target LEGO deals up to 40% off",
+   "at": 1798113720000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/features/discounts/holidays/after-christmas/"
+  },
+  {
+   "id": "hol-walmart-gillette-proglide-set",
+   "item": "Gillette Fusion5 ProGlide Salute to Service Gift Set",
+   "store": "Walmart",
+   "price": 20,
+   "was": 30,
+   "notes": "Free shipping on $35+",
+   "at": 1798113720000,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/features/discounts/holidays/after-christmas/"
+  },
+  {
+   "id": "hol-lowes-100-led-string-lights",
+   "item": "Holiday Living 100-Count LED String Lights (24.75 ft, several colors)",
+   "store": "Lowe's",
+   "price": 2.25,
+   "was": 8.98,
+   "notes": "Christmas clearance. Free store pickup or free shipping on $35+; stock varies by store",
+   "at": 1798108920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582817-holiday-living-100-count-24-75-led-christmas-string-lights-red-blue-green-purple-white-or-yellow-2-25-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
+  {
+   "id": "hol-lowes-popup-snowman-5ft",
+   "item": "Holiday Living 5-ft Pop-Up Snowman with LED Lights",
+   "store": "Lowe's",
+   "price": 32.25,
+   "was": 129,
+   "notes": "75% off Christmas clearance. Free store pickup or free shipping on $35+",
+   "at": 1798108920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582814-holiday-living-5-ft-pop-up-snowman-outdoor-decoration-w-9-cool-white-c7-led-lights-32-25-more-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
+  {
+   "id": "hol-lowes-flocked-greensboro-pencil-7",
+   "item": "Holiday Living 7-ft Flocked Greensboro Pencil Pre-Lit Tree (color-changing LEDs)",
+   "store": "Lowe's",
+   "price": 32.25,
+   "was": 129,
+   "notes": "75% off select trees. Free store pickup; stock varies",
+   "at": 1798108920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582775-lowe-s-save-75-on-select-x-mas-trees-holiday-living-7-flocked-greensboro-pencil-pre-lit-artificial-christmas-tree-w-color-changing-led-lights-32-25-more-free-store-pickup"
+  },
   {
    "id": "hol-amazon-cascading-tree-lights",
    "item": "400-LED Cascading Twinkle Christmas Tree Lights",
@@ -197,6 +344,61 @@
    "at": 1798107540000,
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Home-Depot-Christmas-Decorations-Sale-Up-to-75-off-most-items-ship-free/22535155.html"
+  },
+  {
+   "id": "hol-lowes-net-lights-150",
+   "item": "Holiday Living 150-Count Net Lights (6 x 4 ft, multicolor or white)",
+   "store": "Lowe's",
+   "price": 3.25,
+   "was": 12.98,
+   "notes": "Christmas clearance. Free store pickup or free shipping on $35+",
+   "at": 1798105320000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582718-holiday-living-150-count-6-x-4-incandescent-christmas-net-lights-multicolor-or-white-3-25-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
+  {
+   "id": "hol-lowes-clear-mini-lights-100",
+   "item": "Holiday Living 100-Count Clear Mini String Lights",
+   "store": "Lowe's",
+   "price": 1,
+   "was": 3.98,
+   "notes": "Christmas clearance. Free store pickup",
+   "at": 1798105320000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582616-100-count-holiday-living-clear-incandescent-mini-christmas-string-lights-1-more-free-store-pickup-at-lowe-s"
+  },
+  {
+   "id": "hol-lowes-c9-led-lights-50ft",
+   "item": "Holiday Living 100-Count C9 LED String Lights (50 ft, warm or cool white)",
+   "store": "Lowe's",
+   "price": 7.5,
+   "was": 29.98,
+   "notes": "Christmas clearance. Free store pickup",
+   "at": 1798105320000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582628-100-count-50-holiday-living-c9-led-christmas-string-lights-warm-white-or-cool-white-7-50-free-store-pickup-at-lowe-s"
+  },
+  {
+   "id": "hol-lowes-25ft-led-lights-100",
+   "item": "Holiday Living 100-Count LED String Lights (25 ft, multicolor or white)",
+   "store": "Lowe's",
+   "price": 3.25,
+   "was": 12.98,
+   "notes": "Christmas clearance. Free store pickup or free shipping on $35+",
+   "at": 1798105320000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582643-100-count-holiday-living-25-led-christmas-string-lights-multicolor-warm-white-or-cool-white-3-25-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
+  {
+   "id": "hol-amazon-zuru-mini-brands-advent",
+   "item": "ZURU Mini Brands 24-Piece Mini Book Advent Calendar",
+   "store": "Amazon",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Half price; tuck away for next year. Free shipping with Prime or on $35+",
+   "at": 1798105320000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20578236-24-piece-zuru-mini-brands-mini-book-advent-calendar-9-99-free-shipping-w-prime-or-on-35"
   },
   {
    "id": "hol-walmart-jolly-ugly-sweater",
@@ -395,42 +597,6 @@
    "at": 1798030800000,
    "src": "9to5Toys",
    "srcUrl": "https://9to5toys.com/2026/12/23/amazon-launches-giant-winter-sale/"
-  },
-  {
-   "id": "hol-best-buy-galaxy-s26-ultra",
-   "item": "Samsung Galaxy S26 Ultra 256GB (unlocked)",
-   "store": "Best Buy",
-   "price": 1000,
-   "was": 1400,
-   "notes": "48-hour Flash Sale; store or curbside pickup ready in about an hour at many stores",
-   "at": 1798024428085,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-best-buy-airpods-max-2",
-   "item": "Apple AirPods Max 2 (all colors)",
-   "store": "Best Buy",
-   "price": 399,
-   "was": 549,
-   "notes": "All-time low; $150 off every color",
-   "at": 1798024428085,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-best-buy-samsung-27-gaming-monitor",
-   "item": "Samsung 27\" Gaming Monitor",
-   "store": "Best Buy",
-   "price": 179.99,
-   "was": 299.99,
-   "notes": "Last-Minute Doorbuster; sale ends Dec 24",
-   "at": 1798024428085,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
-   "expires": 1798174740000
   },
   {
    "id": "hol-amazon-ntc-carolina-garland",
@@ -1031,30 +1197,6 @@
    "srcUrl": "https://slickdeals.net/f/20560233-super-mario-galaxy-movie-hatchin-yoshi-interactive-yoshi-figure-for-ages-4-and-up-27-99"
   },
   {
-   "id": "hol-best-buy-beats-studio-pro",
-   "item": "Beats Studio Pro Headphones",
-   "store": "Best Buy",
-   "price": 139.99,
-   "was": 299.99,
-   "notes": "Last-Minute Savings Event; select colors",
-   "at": 1797768000000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-Buy-Half-Price-or-Better-Holiday-Deals-At-least-50-off-everything-free-shipping-in-time-for-Christmas/22519081.html",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-best-buy-targus-backpack",
-   "item": "Targus Slate 15.6-in Laptop Backpack",
-   "store": "Best Buy",
-   "price": 9.99,
-   "was": 40,
-   "notes": "Many of these half-price deals end Dec 24",
-   "at": 1797768000000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-Buy-Half-Price-or-Better-Holiday-Deals-At-least-50-off-everything-free-shipping-in-time-for-Christmas/22519081.html",
-   "expires": 1798174740000
-  },
-  {
    "id": "hol-best-buy-lego-monster-truck",
    "item": "LEGO Creator 3-in-1 Mini Convertible Monster Truck",
    "store": "Best Buy",
@@ -1287,7 +1429,7 @@
   },
   {
    "id": "hol-walmart-grinch-sleeper",
-   "item": "Dr. Seuss The Grinch Kids' Hooded One-Piece Sleeper (sizes 4\u201312)",
+   "item": "Dr. Seuss The Grinch Kids' Hooded One-Piece Sleeper (sizes 4–12)",
    "store": "Walmart",
    "price": 7.99,
    "was": 16.98,
@@ -1385,50 +1527,6 @@
    "srcUrl": "https://slickdeals.net/f/20560044-dx-da-xin-tabletop-basketball-pong-game-w-180-rotating-hoop-music-12-mini-balls-9-99-free-shipping-w-prime-or-on-35"
   },
   {
-   "id": "hol-best-buy-asus-zenbook-14-oled",
-   "item": "ASUS Zenbook 14 OLED Laptop",
-   "store": "Best Buy",
-   "price": 899,
-   "was": 1299,
-   "notes": "Last-minute laptop deal",
-   "at": 1797688800000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026"
-  },
-  {
-   "id": "hol-best-buy-resident-evil-4",
-   "item": "Resident Evil 4",
-   "store": "Best Buy",
-   "price": 16,
-   "was": 59,
-   "notes": "Game deal from Best Buy's last-minute sale",
-   "at": 1797688800000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://tomsguide.com/sales-events/best-super-saturday-deals-and-last-minute-holiday-gifts-2026"
-  },
-  {
-   "id": "hol-best-buy-lego-one-piece-hut",
-   "item": "LEGO One Piece Windmill Village Hut",
-   "store": "Best Buy",
-   "price": 16.79,
-   "was": 29.99,
-   "notes": "Fun stocking-stuffer price",
-   "at": 1797688800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-Buy-Last-Minute-Savings-Up-to-60-off-free-shipping/22515480.html"
-  },
-  {
-   "id": "hol-best-buy-apple-watch-ultra-3",
-   "item": "Apple Watch Ultra 3 (GPS + Cellular, Black Ocean Band)",
-   "store": "Best Buy",
-   "price": 549,
-   "was": 799,
-   "notes": "Listed alongside Best Buy's Last-Minute Savings event",
-   "at": 1797688800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Best-Buy-Last-Minute-Savings-Up-to-60-off-free-shipping/22515480.html"
-  },
-  {
    "id": "hol-walmart-lego-fortnite-tomatohead",
    "item": "LEGO Fortnite Tomatohead",
    "store": "Walmart",
@@ -1438,61 +1536,6 @@
    "at": 1797684780000,
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html"
-  },
-  {
-   "id": "hol-walmart-ice-branches-tree",
-   "item": "4-ft Twinkle LED Ice Branches Tree",
-   "store": "Walmart",
-   "price": 28,
-   "was": 119.99,
-   "notes": "Part of Walmart's Dec 19 price cuts; prices can change",
-   "at": 1797678776803,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
-  },
-  {
-   "id": "hol-walmart-rudolph-inflatable-14ft",
-   "item": "14-ft Airblown Inflatable Standing Rudolph",
-   "store": "Walmart",
-   "price": 189.99,
-   "was": 329.99,
-   "notes": "Part of Walmart's Dec 19 price cuts; prices can change",
-   "at": 1797678776803,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
-  },
-  {
-   "id": "hol-walmart-600-led-lights-200ft",
-   "item": "200-ft Christmas String Lights (600 LEDs)",
-   "store": "Walmart",
-   "price": 29.99,
-   "was": 59.99,
-   "notes": "Part of Walmart's Dec 19 price cuts; prices can change",
-   "at": 1797678776803,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
-  },
-  {
-   "id": "hol-walmart-poinsettia-wreath",
-   "item": "26\" Everglow Poinsettia Christmas Wreath",
-   "store": "Walmart",
-   "price": 89.98,
-   "was": 149.99,
-   "notes": "Part of Walmart's Dec 19 price cuts; prices can change",
-   "at": 1797678776803,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
-  },
-  {
-   "id": "hol-walmart-blue-buffalo-bursts",
-   "item": "Blue Buffalo Bursts Crunchy & Creamy Cat Treats",
-   "store": "Walmart",
-   "price": 2.98,
-   "was": 8.98,
-   "notes": "Stocking stuffer for pets; part of Walmart's Dec 19 price cuts",
-   "at": 1797678776803,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-last-minute-christmas-deals-on-saturday-december-19-gift-ideas-kitchenaid-airtags-holiday-decor-3558337"
   },
   {
    "id": "hol-amazon-dtiafu-wrapping-paper",
@@ -1537,296 +1580,6 @@
    "at": 1797613200000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-best-buy-tcl-50-m8lf",
-   "item": "TCL 50\" M8LF Mini-LED 4K TV",
-   "store": "Best Buy",
-   "price": 269.99,
-   "was": 659.99,
-   "notes": "Last-Minute Savings doorbuster, $390 off; through Dec 24",
-   "at": 1797588000000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/18/best-buy-launches-final-last-minute-doorbuster-savings-sale/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-best-buy-lenovo-ideapad-slim-156",
-   "item": "Lenovo 15.6\" IdeaPad Slim Laptop (Intel N150)",
-   "store": "Best Buy",
-   "price": 249.99,
-   "was": 399.99,
-   "notes": "Last-Minute Savings doorbuster, $150 off; through Dec 24",
-   "at": 1797588000000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/18/best-buy-launches-final-last-minute-doorbuster-savings-sale/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-best-buy-hp-omnibook-3-16",
-   "item": "HP OmniBook 3 16\" Laptop",
-   "store": "Best Buy",
-   "price": 399.99,
-   "was": 849.99,
-   "notes": "Last-Minute Savings doorbuster, $450 off; through Dec 24",
-   "at": 1797588000000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/18/best-buy-launches-final-last-minute-doorbuster-savings-sale/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-walmart-kitchenaid-45qt-mixer",
-   "item": "KitchenAid 4.5-Quart Tilt-Head Stand Mixer",
-   "store": "Walmart",
-   "price": 279,
-   "was": 450,
-   "notes": "Walmart Top 100 Holiday Gifts; free shipping on $35+",
-   "at": 1797586740000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Top-100-Gifts-Up-to-57-off-free-shipping-w-35/22515549.html"
-  },
-  {
-   "id": "hol-walmart-dell-156-touch-laptop",
-   "item": "Dell 15.6\" Touchscreen Laptop (512GB SSD)",
-   "store": "Walmart",
-   "price": 449,
-   "was": 850,
-   "notes": "Walmart Top 100 Holiday Gifts; free shipping on $35+",
-   "at": 1797586740000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Walmart-Holiday-Top-100-Gifts-Up-to-57-off-free-shipping-w-35/22515549.html"
-  },
-  {
-   "id": "hol-amazon-murdle-books",
-   "item": "Murdle Puzzle Books",
-   "store": "Amazon",
-   "price": 7.72,
-   "was": 16,
-   "notes": "Starting price; varies by book. Fun gift for puzzle lovers",
-   "at": 1797562800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/murdle-book/"
-  },
-  {
-   "id": "hol-lowes-led-crab",
-   "item": "Holiday Living 2.5-ft LED Crab Outdoor Decoration",
-   "store": "Lowe's",
-   "price": 49.99,
-   "was": 99.98,
-   "notes": "Half off; part of Lowe's holiday decor sale",
-   "at": 1797539700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20549943-holiday-living-2-5-ft-led-crab-outdoor-decoration-49-99"
-  },
-  {
-   "id": "hol-lowes-holiday-living-twinkle-lights",
-   "item": "Holiday Living 100-Count Twinkling LED String Lights",
-   "store": "Lowe's",
-   "price": 7.49,
-   "was": 14.98,
-   "notes": "Multi or clear; free store pickup or free shipping on $35+",
-   "at": 1797528900000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20549115-christmas-lights-various-100-ct-holiday-living-twinkling-glitter-sparkle-led-christmas-string-lights-multi-or-clear-7-49-free-store-p-u-at-lowe-s-or-free-shipping-on-35"
-  },
-  {
-   "id": "hol-target-instant-pot-9in1",
-   "item": "Instant Pot 9-in-1 Pressure Cooker (6 qt)",
-   "store": "Target",
-   "price": 69.99,
-   "was": 139.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-shark-rocket",
-   "item": "Shark Rocket Ultra-Light Corded Stick Vacuum",
-   "store": "Target",
-   "price": 109.99,
-   "was": 199.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-toniebox-lite",
-   "item": "Tonies Sleepy Duck Toniebox Lite Starter Set",
-   "store": "Target",
-   "price": 47.99,
-   "was": 79.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-beats-pill",
-   "item": "Beats Pill Bluetooth Speaker",
-   "store": "Target",
-   "price": 79.99,
-   "was": 149.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-jbl-vibe-beam-2",
-   "item": "JBL Vibe Beam 2 Noise-Cancelling Earbuds",
-   "store": "Target",
-   "price": 39.99,
-   "was": 64.98,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-hiro-43-tv",
-   "item": "Hiro 43-in 1080p Roku TV",
-   "store": "Target",
-   "price": 89.99,
-   "was": 179.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-lego-santa",
-   "item": "LEGO Up-Scaled Santa Minifigure",
-   "store": "Target",
-   "price": 35.99,
-   "was": 59.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-target-lego-stocking",
-   "item": "LEGO Christmas Stocking",
-   "store": "Target",
-   "price": 17.48,
-   "was": 34.99,
-   "notes": "Part of Target's last-minute deals through Dec 24",
-   "at": 1797526800000,
-   "src": "TODAY",
-   "srcUrl": "https://www.today.com/shop/target-last-minute-holiday-deals-2026-rcna614722",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-amazon-blink-outdoor-2k",
-   "item": "Blink Outdoor 2K+ Security Camera",
-   "store": "Amazon",
-   "price": 34,
-   "was": 99,
-   "notes": "Price may change",
-   "at": 1797526800000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://www.tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026"
-  },
-  {
-   "id": "hol-amazon-asics-kayano-30",
-   "item": "ASICS Women's Gel-Kayano 30 Running Shoes",
-   "store": "Amazon",
-   "price": 69,
-   "was": 160,
-   "notes": "Price varies by size and color",
-   "at": 1797526800000,
-   "src": "Tom's Guide",
-   "srcUrl": "https://www.tomsguide.com/sales-events/best-christmas-deals-that-arrive-by-december-24-2026"
-  },
-  {
-   "id": "hol-walmart-gourmia-7qt-air-fryer",
-   "item": "Gourmia 7-Quart Digital Air Fryer",
-   "store": "Walmart",
-   "price": 69.17,
-   "was": 99.99,
-   "notes": "Price may change",
-   "at": 1797521940000,
-   "src": "TAG24",
-   "srcUrl": "https://www.tag24.com/en/shoppingandservice/walmart-deals-on-friday-december-18-gaming-home-essentials-stocking-stuffers-and-toys-3556408"
-  },
-  {
-   "id": "hol-amazon-garvee-wreath",
-   "item": "Garvee 26\" Pre-Lit Christmas Wreath with Pinecones",
-   "store": "Amazon",
-   "price": 13.99,
-   "was": 29.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797521700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20548500-garvee-26-pre-lit-artificial-christmas-wreath-w-pinecones-berries-13-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-amazon-meknow-tree-lights",
-   "item": "Meknow 400-LED White Christmas Tree Lights with Remote",
-   "store": "Amazon",
-   "price": 9.99,
-   "was": 24.99,
-   "notes": "Prime members; ships free",
-   "at": 1797521700000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20548347-prime-meknow-400-led-white-christmas-tree-lights-with-remote-timer-9-99-free-shipping"
-  },
-  {
-   "id": "hol-macys-spongebob-foosball",
-   "item": "SpongeBob SquarePants Wooden Tabletop Foosball Game",
-   "store": "Macy's",
-   "price": 19.99,
-   "was": 49.99,
-   "notes": "Select toys up to 70% off while supplies last; order by Dec 21 for Christmas delivery. Free shipping on $25+",
-   "at": 1797474600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/macys-toys/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-macys-uno-artiste",
-   "item": "Mattel UNO Artiste Collection Gray Malin Card Game",
-   "store": "Macy's",
-   "price": 6.96,
-   "was": 25,
-   "notes": "Select toys up to 70% off while supplies last; order by Dec 21 for Christmas delivery. Free shipping on $25+",
-   "at": 1797474600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/macys-toys/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-macys-fluffie-stuffiez",
-   "item": "Fluffie Stuffiez Large Plush",
-   "store": "Macy's",
-   "price": 11.96,
-   "was": 29.99,
-   "notes": "Select toys up to 70% off while supplies last; order by Dec 21 for Christmas delivery. Free shipping on $25+",
-   "at": 1797474600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/macys-toys/",
-   "expires": 1798174740000
-  },
-  {
-   "id": "hol-lowes-craftsman-242-set",
-   "item": "Craftsman 242-Piece Mechanics Tool Set",
-   "store": "Lowe's",
-   "price": 99,
-   "was": 229,
-   "notes": "December Tool Deal Drops; free shipping over $25 for MyLowe's Rewards members",
-   "at": 1797458280000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/",
-   "expires": 1798174740000
   },
   {
    "id": "hol-woot-collins-luggage-set",
