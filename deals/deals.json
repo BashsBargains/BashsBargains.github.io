@@ -1,13 +1,143 @@
 {
- "updated": 1798112309917,
+ "updated": 1798195047531,
  "deals": [
+  {
+   "id": "web-yankee-woodwick-renew-20261224",
+   "item": "WoodWick ReNew Large Candle (Ginger & Turmeric)",
+   "store": "Yankee Candle",
+   "price": 6.89,
+   "was": 27.5,
+   "notes": "Yankee Candle semi-annual clearance, up to 75% off candles and gift sets.",
+   "at": 1798148400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/yankee-candle-semi-annual-sale/",
+   "url": "https://www.yankeecandle.com/large-renew-candles/ginger-turmeric/SAP_1726348.html"
+  },
+  {
+   "id": "web-yankee-car-jar-3pk-20261224",
+   "item": "Yankee Candle Car Air Freshener 3-Pack",
+   "store": "Yankee Candle",
+   "price": 3,
+   "was": 12,
+   "notes": "Semi-annual clearance; 3-wick candles also drop to $10 at checkout.",
+   "at": 1798148400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/yankee-candle-semi-annual-sale/",
+   "url": "https://www.yankeecandle.com/yankee-candle/car/car-air-freshener-styles/ultimate-hanging-jars/ultimate-car-jar-3-packs/midsummers-night-leather-sage-citrus/SAP_2674177.html"
+  },
+  {
+   "id": "web-ancestrydna-kit-20261224",
+   "item": "AncestryDNA Origins DNA Test Kit",
+   "store": "Amazon",
+   "price": 29,
+   "was": 99,
+   "notes": "Price is for Prime members; ships free.",
+   "at": 1798145400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ancestry-dna-test/",
+   "url": "https://www.amazon.com/dp/B00TRLVKW0"
+  },
+  {
+   "id": "web-lowes-xmas-trees-75-20261224",
+   "item": "Lowe's Christmas Clearance: Artificial Christmas Trees (75% off)",
+   "store": "Lowe's",
+   "price": 27.25,
+   "was": 109,
+   "notes": "75% off holiday clearance online: trees from $27.25, wreaths from $8.75, lights from $1. Prices vary by item and store.",
+   "at": 1798144800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "web-active-mold-remover-20261224",
+   "item": "Active Mold & Mildew Stain Remover Spray",
+   "store": "Amazon",
+   "price": 9.25,
+   "was": 21.95,
+   "notes": "Clip 35% off coupon and use code HIP2SAVEACT2 at checkout; Subscribe & Save drops it a bit more.",
+   "at": 1798141800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/active-mold-stain-remover/",
+   "url": "https://www.amazon.com/dp/B0CTS8VQ85"
+  },
+  {
+   "id": "web-kindle-colorsoft-20261224",
+   "item": "Amazon Kindle Colorsoft E-Reader (color display, weeks-long battery)",
+   "store": "Amazon",
+   "price": 169.99,
+   "was": 289.99,
+   "notes": "About $120 off; ships free.",
+   "at": 1798140600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-kindle-colorsoft/",
+   "url": "https://www.amazon.com/dp/B0CGVSKR1G"
+  },
+  {
+   "id": "web-bodyarmor-zero-12pk-20261224",
+   "item": "BODYARMOR Zero Sugar Sports Drink, Fruit Punch, 16 oz 12-Pack",
+   "store": "Amazon",
+   "price": 5.69,
+   "was": 16,
+   "notes": "Clip the 35% off coupon and choose Subscribe & Save (5%); about $4.74 at 10% S&S.",
+   "at": 1798134000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/bodyarmor/",
+   "url": "https://www.amazon.com/dp/B0CP2Z28JN"
+  },
+  {
+   "id": "web-finish-quantum-70ct-20261224",
+   "item": "Finish Ultimate Quantum Dishwasher Pods, 70-Count",
+   "store": "Amazon",
+   "price": 10.6,
+   "was": 22.99,
+   "notes": "Clip both the $1.69 and 35% off coupons and choose Subscribe & Save.",
+   "at": 1798130100000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/finish-dishwasher-detergent/",
+   "url": "https://www.amazon.com/dp/B0G3C95X54"
+  },
+  {
+   "id": "web-campbells-mushroom-12pk-20261224",
+   "item": "Campbell's Condensed Cream of Mushroom Soup, 10.5 oz 12-Pack",
+   "store": "Amazon",
+   "price": 5.7,
+   "was": 11,
+   "notes": "Price with Subscribe & Save; sold and shipped by Amazon.",
+   "at": 1798119780000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586660-12-pack-10-5-oz-campbell-s-condensed-cream-of-mushroom-soup-5-70-w-s-s-free-shipping-w-prime-or-on-35"
+  },
+  {
+   "id": "web-ae-womens-heavy-puffer-woot-20261224",
+   "item": "Amazon Essentials Women's Heavyweight Puffer Jacket",
+   "store": "Woot",
+   "price": 10.99,
+   "was": 54.9,
+   "notes": "Part of an Amazon Essentials outerwear sale on Woot (men's and women's from $6.99) through Jan 3 or while supplies last; free shipping for Prime.",
+   "at": 1798117920000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-essentials-outerwear/",
+   "url": "https://sport.woot.com/offers/amazon-essentials-women-heavyweight-puffer-jacket-10"
+  },
+  {
+   "id": "web-ae-mens-hooded-puffer-woot-20261224",
+   "item": "Amazon Essentials Men's Mid-Length Hooded Puffer Jacket",
+   "store": "Woot",
+   "price": 13.99,
+   "was": 59.9,
+   "notes": "Amazon Essentials outerwear sale on Woot through Jan 3 or while supplies last; free shipping for Prime.",
+   "at": 1798117920000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/amazon-essentials-outerwear/",
+   "url": "https://sport.woot.com/offers/amazon-essentials-men-mid-length-hooded-puffer-8"
+  },
   {
    "id": "web-airpods-pro3-amazon-20261224",
    "item": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation",
    "store": "Amazon",
    "price": 149,
    "was": 249,
-   "notes": "$149 with free shipping \u2014 $100 off and $50 under the next best price I could find. The good earbuds, finally at the good price lol.",
+   "notes": "$149 with free shipping — $100 off and $50 under the next best price I could find. The good earbuds, finally at the good price lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20569707-apple-airpods-pro-3-wireless-earbuds-w-anc-149-00-free-shipping?src=frontpage",
    "at": 1798112309917
@@ -29,7 +159,7 @@
    "store": "Amazon",
    "price": 299,
    "was": 360,
-   "notes": "$299 with free shipping. Battery and charger included \u2014 grab it now, not during the first storm when everything sells out lol.",
+   "notes": "$299 with free shipping. Battery and charger included — grab it now, not during the first storm when everything sells out lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20582487-299-ego-power-12-cordless-electric-snow-shovel-w-56v-2-5ah-battery-charger-at-amazon",
    "at": 1798112309917
@@ -66,19 +196,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/products/Ninja/Ninja-Dual-Brew-Pro-12-Cup-Specialty-Coffee-System/573960.html",
    "at": 1798112309917
-  },
-  {
-   "id": "web-bestbuy-powerbeats-pro2-20261224",
-   "item": "Beats Powerbeats Pro 2 Noise-Cancelling Wireless Earbuds (Quick Sand & Black)",
-   "store": "Best Buy",
-   "price": 149.99,
-   "was": 249.99,
-   "notes": "Best Buy Deal of the Day, $100 off. Today only.",
-   "at": 1798108785724,
-   "src": "Best Buy Deal of the Day",
-   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
-   "url": "https://www.bestbuy.com/product/beats-powerbeats-pro-2-true-wireless-active-noise-canceling-earbuds-quick-sand-black/JJGCQPT745/sku/6501056",
-   "expires": 1798178340000
   },
   {
    "id": "web-target-lg-oled55b3-20261224",
@@ -175,6 +292,17 @@
    "url": "https://www.samsclub.com/ip/american-girl-power-wheels-12v-ride-on-pink-sports-car/20052359237"
   },
   {
+   "id": "web-costco-slumber-sheets-20261224",
+   "item": "Slumber Chill 6-Piece Cooling Sheet Set (Queen, White)",
+   "store": "Costco",
+   "price": 9.97,
+   "was": 35,
+   "notes": "Costco members, online with free shipping.",
+   "at": 1798077420000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20585115-slumber-cooling-sheets-white-queen-only-9-97"
+  },
+  {
    "id": "web-sony-wh-ch730n-20261223",
    "item": "Sony WH-CH730N Wireless Noise-Cancelling Headphones",
    "store": "Amazon",
@@ -197,6 +325,17 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/sony-headphones/",
    "url": "https://www.amazon.com/dp/B0CXKV7WMJ"
+  },
+  {
+   "id": "web-macys-artcook-bowls-20261224",
+   "item": "Art & Cook 5-Piece Nesting Stainless Steel Mixing Bowl Set",
+   "store": "Macy's",
+   "price": 19.99,
+   "was": 100,
+   "notes": "Free store pickup, or free shipping on $39+.",
+   "at": 1798074900000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20584941-art-cook-5-piece-nesting-stainless-steel-mixing-bowl-set-19-99-free-store-pickup-at-macy-s-or-free-shipping-on-39"
   },
   {
    "id": "web-kind-breakfast-bars-36-20261223",
@@ -256,6 +395,17 @@
    "src": "Hip2Save",
    "srcUrl": "https://hip2save.com/deals/32-degrees-jacket/",
    "url": "https://www.32degrees.com/products/mens-outdoor-sherpa-full-zip-jacket"
+  },
+  {
+   "id": "web-swell-bottle-17oz-20261223",
+   "item": "S'well 17 oz Stainless Steel Water Bottle (Ocean Marble)",
+   "store": "Amazon",
+   "price": 10,
+   "was": 35,
+   "notes": "Insulated bottle at about 70% off.",
+   "at": 1798040760000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582895-10-s-well-stainless-steel-water-bottle-17-oz-ocean-marble-at-amazon"
   },
   {
    "id": "web-bose-qc-headphones-20261223",
@@ -318,7 +468,7 @@
    "store": "Amazon",
    "price": 249.99,
    "was": 450,
-   "notes": "$249.99 with free shipping. Solar charging, built-in flashlight, 10 ATM water rating \u2014 the outdoorsy watch that basically never needs charging lol.",
+   "notes": "$249.99 with free shipping. Solar charging, built-in flashlight, 10 ATM water rating — the outdoorsy watch that basically never needs charging lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping",
    "at": 1798025929036
@@ -340,7 +490,7 @@
    "store": "Best Buy",
    "price": 24.97,
    "was": 50,
-   "notes": "Half off the co-op hit from the It Takes Two folks \u2014 split-screen, and a friend plays free with the Friend's Pass. Free shipping for My Best Buy members or free store pickup.",
+   "notes": "Half off the co-op hit from the It Takes Two folks — split-screen, and a friend plays free with the Friend's Pass. Free shipping for My Best Buy members or free store pickup.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20574048-split-fiction-ps5-24-97-free-store-pickup-at-best-buy",
    "at": 1798025809036
@@ -351,7 +501,7 @@
    "store": "Home Depot",
    "price": 89,
    "was": 238,
-   "notes": "$89 with free shipping. Two batteries, charger AND the impact wrench \u2014 a whole RYOBI starter setup for under $90 lol.",
+   "notes": "$89 with free shipping. Two batteries, charger AND the impact wrench — a whole RYOBI starter setup for under $90 lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20570913-ryobi-one-18v-lithium-starter-kit-w-1-2-0-ah-battery-1-4-0-ah-battery-charger-w-one-18v-1-2-in-impact-wrench-89-at-home-depot",
    "at": 1798025749036
@@ -377,337 +527,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20572404-sns-ac-6-30-or-5-46-3-pack-12-5-oz-mrs-meyer-s-clean-day-hand-soap-lavender-at-amazon-2-10-each",
    "at": 1798025569036
-  },
-  {
-   "id": "web-campbells-tomato-soup-20261223",
-   "item": "Campbell's Condensed Tomato Soup, 10.75 oz",
-   "store": "Amazon",
-   "price": 0.47,
-   "was": 1.83,
-   "notes": "Subscribe & Save price; free shipping with Prime or on $35+ orders.",
-   "at": 1798015055798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20577825"
-  },
-  {
-   "id": "web-minnie-inflatable-hd-20261223",
-   "item": "Home Accents Holiday 3.5 ft LED Minnie Mouse Christmas Inflatable",
-   "store": "Home Depot",
-   "price": 8.98,
-   "was": 35,
-   "notes": "Last-minute yard decor; pickup availability varies by store.",
-   "at": 1798015055798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20577783",
-   "url": "https://www.homedepot.com/p/340506809"
-  },
-  {
-   "id": "web-animal-crossing-lunchbox-20261222",
-   "item": "Nintendo Animal Crossing Kids Insulated Lunch Box",
-   "store": "Amazon",
-   "price": 2.04,
-   "was": 3.4,
-   "notes": "Popular Slickdeals pick (+13).",
-   "at": 1798007855798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20577516",
-   "url": "https://www.amazon.com/dp/B0B784W8TK"
-  },
-  {
-   "id": "web-bella-pro-espresso-20261222",
-   "item": "bella PRO Barista Elite Espresso Drink Station+ (Stainless Steel)",
-   "store": "Best Buy",
-   "price": 49.99,
-   "was": 230,
-   "notes": "Some shoppers report store pickup only. Check reviews before buying.",
-   "at": 1798007855798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20577870",
-   "url": "https://www.bestbuy.com/site/6633568.p"
-  },
-  {
-   "id": "web-tcl-55-qm8-20261222",
-   "item": "TCL 55\" QM8CG 4K Mini LED Smart Google TV (2026)",
-   "store": "Best Buy",
-   "price": 599.99,
-   "was": 2000,
-   "notes": "Free shipping or store pickup where available.",
-   "at": 1798007855798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20577510"
-  },
-  {
-   "id": "web-listerine-freshburst-20261222",
-   "item": "Listerine Freshburst Antiseptic Mouthwash, 33.8 oz",
-   "store": "Amazon",
-   "price": 3.84,
-   "was": 9.37,
-   "notes": "Clip the 40% off coupon and check out with Subscribe & Save (cancel anytime) to get this price.",
-   "at": 1797993000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/listerine-mouthwash/",
-   "url": "https://www.amazon.com/dp/B005IHSKYS"
-  },
-  {
-   "id": "web-fab-brighten-cleanser-20261222",
-   "item": "First Aid Beauty Brighten & Glow Exfoliating Gel Facial Cleanser, 6 oz",
-   "store": "Amazon",
-   "price": 9,
-   "was": 29,
-   "notes": "Clip the 35% off coupon plus Subscribe & Save. Nice stocking stuffer.",
-   "at": 1797990000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/first-aid-beauty-face-cleanser/",
-   "url": "https://www.amazon.com/dp/B0H9BYVTHZ"
-  },
-  {
-   "id": "web-lucky-tale-switch-20261222",
-   "item": "New Super Lucky's Tale (Nintendo Switch, digital)",
-   "store": "Nintendo eShop",
-   "price": 2.99,
-   "was": 30,
-   "notes": "Kid-friendly 3D platformer, 90% off as a digital download from the Nintendo eShop. Sale ends Jan 3.",
-   "at": 1797986580000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20579274-new-super-lucky-s-tale-nintendo-switch-digital-2-99",
-   "expires": 1799049540000
-  },
-  {
-   "id": "web-bliss-marshmallow-duo-20261222",
-   "item": "Bliss Mighty Marshmallow Duo Gift Set",
-   "store": "Amazon",
-   "price": 18,
-   "was": 45,
-   "notes": "Ships free; Subscribe & Save can knock off another 5%.",
-   "at": 1797985200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/bliss-gift-set/",
-   "url": "https://www.amazon.com/dp/B0H7YNNJRY"
-  },
-  {
-   "id": "web-neutrogena-wipes-7ct-20261222",
-   "item": "Neutrogena Makeup Remover Wipes, 7-Count",
-   "store": "Amazon",
-   "price": 1.1,
-   "was": 3.29,
-   "notes": "Clip the 40% off coupon and use Subscribe & Save. Coupon may not show for every account.",
-   "at": 1797982800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/neutrogena-makeup-remover/",
-   "url": "https://www.amazon.com/dp/B01EMYW7BY"
-  },
-  {
-   "id": "web-macys-cardinal-comforter-20261222",
-   "item": "Macy's Cardinal Patch 8-Piece Comforter Set (Twin to King)",
-   "store": "Macy's",
-   "price": 19.99,
-   "was": 100,
-   "notes": "Free shipping at $39+ for Star Rewards members, or free store pickup.",
-   "at": 1797982655798,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20575851"
-  },
-  {
-   "id": "web-natures-bounty-biotin-20261222",
-   "item": "Nature's Bounty Hair, Skin & Nails Biotin & Collagen Gummies, 80-Count",
-   "store": "Amazon",
-   "price": 3.68,
-   "was": 6.7,
-   "notes": "Clip the 40% off coupon and use Subscribe & Save; coupon usually one per account.",
-   "at": 1797982020000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20575902"
-  },
-  {
-   "id": "web-scrubbing-bubbles-dropins-20261222",
-   "item": "Scrubbing Bubbles Toilet Drop-Ins, 5-Pack",
-   "store": "Amazon",
-   "price": 3.68,
-   "was": 5.99,
-   "notes": "Clip the 25% off coupon plus Subscribe & Save.",
-   "at": 1797979800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/scrubbing-bubbles-drop-ins/",
-   "url": "https://www.amazon.com/dp/B015VBOE1S"
-  },
-  {
-   "id": "web-highlights-puzzle-20261222",
-   "item": "Highlights Ultimate Puzzle Challenge Book",
-   "store": "Amazon",
-   "price": 6.13,
-   "was": 12.99,
-   "notes": "Good screen-free activity for kids over the holiday break.",
-   "at": 1797976200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/highlights-ultimate-puzzle-challenge/",
-   "url": "https://www.amazon.com/dp/1684372615"
-  },
-  {
-   "id": "web-bluey-little-library-20261222",
-   "item": "Bluey: Little Library 4-Book Box Set",
-   "store": "Amazon",
-   "price": 7.05,
-   "was": 12.99,
-   "notes": "While supplies last.",
-   "at": 1797975000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/bluey-books/",
-   "url": "https://www.amazon.com/dp/0593752252"
-  },
-  {
-   "id": "web-walmart-terra-sky-sweater-20261222",
-   "item": "Terra & Sky Women's Plus Size Henley Sweater (5 colors)",
-   "store": "Walmart",
-   "price": 5,
-   "was": 19.98,
-   "notes": "Walmart.com clearance; prices vary by size and color.",
-   "at": 1797973800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-womens-sweaters/"
-  },
-  {
-   "id": "web-walmart-free-assembly-sweater-20261222",
-   "item": "Free Assembly Women's Crewneck Sweater (select colors)",
-   "store": "Walmart",
-   "price": 8,
-   "was": 21,
-   "notes": "Walmart.com clearance; select colors only.",
-   "at": 1797973800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-womens-sweaters/"
-  },
-  {
-   "id": "web-one-reeses-bars-20261222",
-   "item": "ONE Reese's Peanut Butter Chocolate Protein Bars, 12-Count",
-   "store": "Amazon",
-   "price": 13.74,
-   "was": 24.99,
-   "notes": "Clip the 15% off coupon; an extra $7.50 comes off at checkout.",
-   "at": 1797972600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/one-protein-bars/",
-   "url": "https://www.amazon.com/dp/B0GXLHV15Q"
-  },
-  {
-   "id": "web-nike-air-max-excee-amazon-20261222",
-   "item": "Nike Men's Air Max Excee Shoes (Sail / Picante Red / Light Khaki / Linen)",
-   "store": "Amazon",
-   "price": 44.78,
-   "was": 100,
-   "notes": "From $44.78 when you clip the coupon on the product page, free shipping. Sizes 8-10.5 at that low price, others a little more lol.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20570037-nike-men-s-air-max-excee-shoes-sail-picante-red-light-khaki-linen-from-44-80-free-s-h?src=frontpage",
-   "at": 1797939548104
-  },
-  {
-   "id": "web-bose-qc-ultra2-amazon-20261222",
-   "item": "Bose QuietComfort Ultra 2nd Gen Bluetooth Headphones (Black)",
-   "store": "Amazon",
-   "price": 299,
-   "was": 449,
-   "notes": "$349 minus $50 clipped coupon = $299, free shipping. Bose's best noise cancelling, up to 30 hours play time.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-headphones-2nd-gen-black-299-00-w-coupon?src=frontpage",
-   "at": 1797939488104
-  },
-  {
-   "id": "web-shark-navigator-walmart-20261222",
-   "item": "Shark Navigator Lift-Away Upright Vacuum Cleaner",
-   "store": "Walmart",
-   "price": 71.34,
-   "was": 199.99,
-   "notes": "As low as $71.34 shipped, regularly $199.99. Pricing may vary by location, so check yours fast lol.",
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/shark-navigator-lift-away/",
-   "at": 1797939428104
-  },
-  {
-   "id": "web-milwaukee-m12-screwdriver-homedepot-20261222",
-   "item": "Milwaukee M12 12V Cordless 1/4\" Hex Screwdriver Kit w/ Battery & Charger",
-   "store": "Home Depot",
-   "price": 64.97,
-   "was": 99,
-   "notes": "$64.97 with free shipping. Kit includes the screwdriver, a compact battery and charger. Also $64.97 at Ace Hardware.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20570562-64-97-fs-hd-milwaukee-m12-12v-lithium-ion-cordless-1-4-in-hex-screwdriver-kit?src=frontpage",
-   "at": 1797939368104
-  },
-  {
-   "id": "web-samsonite-omni2-woot-20261222",
-   "item": "Samsonite 24\" Omni 2 Hardside Expandable Spinner Wheel Luggage (Nova Teal)",
-   "store": "Woot",
-   "price": 64.99,
-   "was": 200,
-   "notes": "$64.99 with free shipping for Prime members ($6 otherwise). More Samsonite pieces on sale too, starting at that checked-medium size.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20520090-samsonite-24-omni-2-hardside-expandable-spinner-wheel-luggage-teal-65-more-free-s-h-w-prime?src=frontpage",
-   "at": 1797939308104
-  },
-  {
-   "id": "web-cotopaxi-repleto-nordstromrack-20261222",
-   "item": "Cotopaxi Men's Repleto 650 Fill Power Down Puffer Jacket (2 Colors)",
-   "store": "Nordstrom Rack",
-   "price": 52.47,
-   "was": 185,
-   "notes": "71% off at $52.47, final sale so check your size first. Free pickup where available, free shipping on $89+.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?src=frontpage",
-   "at": 1797939248104
-  },
-  {
-   "id": "web-baseus-w1-camera-amazon-20261222",
-   "item": "Baseus W1 4K Indoor Window Security Camera w/ 130\u00b0 View & Night Vision",
-   "store": "Amazon",
-   "price": 39.99,
-   "was": 69.99,
-   "notes": "$69.99 minus $30 with code W1EDMXMAS at checkout = $39.99, free shipping. No-drill magnetic mount, watches through glass.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20560350-baseus-security-primesentinel-w1-window-4k-camera-60-off-w-code-w1edmxmas-39-99?src=frontpage",
-   "at": 1797939188104
-  },
-  {
-   "id": "web-tapo-doorbell-amazon-20261222",
-   "item": "Tapo 2K D205 Wireless Smart Video Doorbell, 160\u00b0 Ultra-Wide View",
-   "store": "Amazon",
-   "price": 37.98,
-   "was": 50,
-   "notes": "$37.98 with free shipping with Prime or on $35+ orders. Battery-powered, person detection, no hub needed for the basics.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20561367-tp-link-tapo-kasa-smart-home-sale-tapo-2k-wireless-smart-video-doorbell-38-more-free-shipping-w-prime-or-on-35?src=frontpage",
-   "at": 1797939128104
-  },
-  {
-   "id": "web-hyleory-heated-throw-amazon-20261222",
-   "item": "HYLEORY Heated Electric Throw Blanket 50\" x 60\" w/ 9 Heat Levels (5 Colors)",
-   "store": "Amazon",
-   "price": 29.99,
-   "was": 49.98,
-   "notes": "Throw size $29.99 with code 54UEIXQC at checkout, free shipping. Flannel on one side, sherpa on the other, auto shut-off timers lol cozy.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20555442-50-x-60-hyleory-heated-electric-throw-blanket-w-9-heat-levels-5-colors-30-more-free-s-h?src=frontpage",
-   "at": 1797939068104
-  },
-  {
-   "id": "web-crayola-glow-board-amazon-20261222",
-   "item": "Crayola Animated Dual-Screen LED Drawing Glow Board",
-   "store": "Amazon",
-   "price": 9.99,
-   "was": 22,
-   "notes": "$9.99 with free shipping with Prime or on $35+ orders. Dual panels light up in sequence for a little animation effect, 6 markers included.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20566938-crayola-animated-glow-board-dual-screen-led-drawing-set-w-6-glowreveal-markers-9-99-free-shipping-w-prime-or-on-35?src=frontpage",
-   "at": 1797939008104
-  },
-  {
-   "id": "web-all-free-clear-sheets-amazon-20261222",
-   "item": "all Free Clear Fabric Softener Dryer Sheets for Sensitive Skin, 195-Count",
-   "store": "Amazon",
-   "price": 5.52,
-   "was": 9.99,
-   "notes": "$5.52 with clipped coupon plus Subscribe & Save, free shipping with Prime or on $35+. Fragrance free, no perfumes or dyes.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20564853-195-count-all-free-clear-fabric-softener-dryer-sheets-for-sensitive-skin-5-52-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage",
-   "at": 1797938888104
   }
  ]
 }
