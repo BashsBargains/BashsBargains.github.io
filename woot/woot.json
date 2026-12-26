@@ -1,6 +1,155 @@
 {
- "updated": 1798197945592,
+ "updated": 1798284420295,
  "offers": [
+  {
+   "id": "woot-ugg-hunter-boots-sale-20261225",
+   "title": "Woot UGG, Hunter & More Boots Sale (up to 76% off)",
+   "price": 29.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/UGG-Hunter-More-Boots-Deals-at-Woot-Up-to-76-off-free-shipping-w-Prime/22537684.html",
+   "start": "2026-12-25T08:45:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/UGG-Hunter-More-Boots-Deals-at-Woot-Up-to-76-off-free-shipping-w-Prime/22537684.html",
+   "notes": "Cat men's shoes from $29.99. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-hunter-original-tall-20261225",
+   "title": "Hunter Women's Original Tall Boots",
+   "price": 66.99,
+   "was": 190,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/UGG-Hunter-More-Boots-Deals-at-Woot-Up-to-76-off-free-shipping-w-Prime/22537684.html",
+   "start": "2026-12-25T08:45:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/UGG-Hunter-More-Boots-Deals-at-Woot-Up-to-76-off-free-shipping-w-Prime/22537684.html",
+   "notes": "Part of the UGG & Hunter boots sale. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-fragrance-sale-20261222",
+   "title": "Woot Fragrance Sale (up to 62% off: Armani, Creed & more)",
+   "price": 27,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Woot-Fragrance-Sale-Up-to-62-off-free-shipping-w-Prime/22529842.html",
+   "start": "2026-12-22T06:30:00-05:00",
+   "end": "2026-12-28T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Fragrance-Sale-Up-to-62-off-free-shipping-w-Prime/22529842.html",
+   "notes": "Armani Acqua di Gio 2-piece gift set $27. Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-bargain-bin-20261223",
+   "title": "Woot Bargain Bin Clearance (deals under $5)",
+   "price": 0,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Bargain-Bin-Clearance-Sale-for-Deals-from-under-5-free-shipping-w-Prime/22532633.html",
+   "start": "2026-12-23T06:55:00-05:00",
+   "end": "2027-01-04T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Bargain-Bin-Clearance-Sale-for-Deals-from-under-5-free-shipping-w-Prime/22532633.html",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-samsung-g90xf-3d-20261222",
+   "title": "Samsung 27\" Odyssey 3D G90XF 4K Gaming Monitor",
+   "price": 897.99,
+   "was": 1699.99,
+   "cond": "New",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/new-samsung-27-3d-4k-uhd-odyssey-gaming-monitor-8",
+   "start": "2026-12-22T10:25:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-samsung-g55c-20261222",
+   "title": "Samsung Odyssey G55C Curved Gaming Monitor",
+   "price": 199.99,
+   "was": 349.99,
+   "cond": "New",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/new-samsung-curved-odyssey-monitor-4",
+   "start": "2026-12-22T10:25:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-pelsee-s3-ultra-20261222",
+   "title": "Pelsee S3 Ultra 4K + 2.5K Front & Rear Dash Cam",
+   "price": 200.99,
+   "was": 349.99,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://tools.woot.com/offers/pelsee-s3-ultra-4k2-5k-dash-cam",
+   "start": "2026-12-22T10:25:00-05:00",
+   "end": "2026-12-27T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-apple-sport-band-40-20261222",
+   "title": "Apple Watch Sport Band, 40mm (MTPH2AM/A)",
+   "price": 14.99,
+   "was": 49,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://computers.woot.com/offers/apple-watch-sport-band-40mm-10",
+   "start": "2026-12-22T10:25:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
+  {
+   "id": "woot-apple-usbc-vga-20261222",
+   "title": "Apple USB-C VGA Multiport Adapter",
+   "price": 14.99,
+   "was": 49,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/apple-usb-c-vga-multiport-adapter-18",
+   "start": "2026-12-22T10:25:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
+   "notes": "Free shipping with Prime (otherwise $6)."
+  },
   {
    "id": "woot-ariat-yellowstone-sweater-20261224",
    "title": "Ariat Women's Yellowstone Crinkle Sweater (Moss)",
@@ -432,22 +581,6 @@
    "notes": "Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-sorel-pac-nylon-boot-20261222",
-   "title": "Sorel Men's Pac Nylon Waterproof Boot (sizes 10+)",
-   "price": 39.99,
-   "was": 180,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://slickdeals.net/f/20572866-sorel-mens-pac-nylon-waterproof-boot-size-10-and-up-40",
-   "start": "2026-12-22T03:45:00-05:00",
-   "soldout": false,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20572866-sorel-mens-pac-nylon-waterproof-boot-size-10-and-up-40",
-   "notes": "Various colors. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-harry-potter-spell-wizard-20261222",
    "title": "Harry Potter 8\" Spell Casting Wizard Figure",
    "price": 9.99,
@@ -724,23 +857,6 @@
    "notes": "Part of the Tools Clearance Corner sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-seasons-best-flavors-20261221",
-   "title": "Woot Season's Best Flavors Grocery Sale (from $1.91)",
-   "price": 1.91,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Grocery"
-   ],
-   "url": "https://www.dealnews.com/Woot-Seasons-Best-Flavors-Sale-for-Deals-from-1-91-free-shipping-w-Prime/22526062.html",
-   "start": "2026-12-21T05:35:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Seasons-Best-Flavors-Sale-for-Deals-from-1-91-free-shipping-w-Prime/22526062.html",
-   "notes": "Snacks, gift sets and Manuka honey. Some items already sold out. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-bags-sunnies-20261221",
    "title": "Woot Bags & Sunnies Sale (up to 79% off)",
    "price": 15,
@@ -773,40 +889,6 @@
    "src": "Deal Tikka",
    "srcUrl": "https://dealtikka.com/woot-bags-sunnies-sale-up-to-79-off",
    "notes": "Part of the Bags & Sunnies sale. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-dealmageddon-20261221",
-   "title": "Woot Dealmageddon Clearance Sale (up to 77% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Woot-Dealmageddon-Clearance-Sale-Up-to-77-off-free-shipping-w-Prime/22522717.html",
-   "start": "2026-12-20T10:59:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Dealmageddon-Clearance-Sale-Up-to-77-off-free-shipping-w-Prime/22522717.html",
-   "notes": "Electronics, apparel, toys, car parts and more. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-jbl-flip-7-20261221",
-   "title": "JBL Flip 7 Portable Bluetooth Speaker",
-   "price": 70,
-   "was": 100,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://www.dealnews.com/Woot-Dealmageddon-Clearance-Sale-Up-to-77-off-free-shipping-w-Prime/22522717.html",
-   "start": "2026-12-20T10:59:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Dealmageddon-Clearance-Sale-Up-to-77-off-free-shipping-w-Prime/22522717.html",
-   "notes": "Part of the Dealmageddon sale. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-tools-auto-20261221",
@@ -926,23 +1008,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Christmas-Clearance-Corner-Sale-Up-to-70-off-free-shipping-w-Prime/22522716.html",
    "notes": "Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-ae-packable-puffer-20261221",
-   "title": "Amazon Essentials Men's Packable Water-Resistant Puffer Jacket (size M only)",
-   "price": 8.66,
-   "was": 33,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Amazon-Essentials-Mens-Packable-Water-Resistant-Puffer-Jacket-M-only-for-9-free-shipping-w-Prime/22522733.html",
-   "start": "2026-12-20T11:02:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Amazon-Essentials-Mens-Packable-Water-Resistant-Puffer-Jacket-M-only-for-9-free-shipping-w-Prime/22522733.html",
-   "notes": "Size M only. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-sports-gear-20261221",
@@ -1115,41 +1180,6 @@
    "notes": "Part of the Audio & Musical Instrument Sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-outdoor-apparel-20261218",
-   "title": "Mountain Hardwear, Mammut & More Outdoor Apparel (up to 80% off)",
-   "price": 15,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing",
-    "Sports & Outdoors"
-   ],
-   "url": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
-   "start": "2026-12-17T08:35:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
-   "notes": "Mammut tees $15, Mountain Hardwear pants from $50. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-columbia-arctic-crest-20261218",
-   "title": "Columbia Men's Arctic Crest Down Jacket",
-   "price": 53,
-   "was": 260,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
-   "start": "2026-12-17T08:35:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Mountain-Hardwear-Mammut-More-Outdoor-Apparel-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22512371.html",
-   "notes": "Part of the outdoor apparel sale. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-echo-alexa-sale-20261217",
    "title": "Amazon Echo & Alexa Device Sale at Woot (from $4.99)",
    "price": 4.99,
@@ -1268,24 +1298,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/December-Prime-Exclusive-Deals-at-Woot-Up-to-73-off-free-shipping-w-Prime/22472655.html",
    "notes": "Prime members only (log in with Amazon); e.g. Razer Viper V3 Pro mouse $114, Brickell 3-pc luggage $170. Free shipping with Prime."
-  },
-  {
-   "id": "woot-wild-card-clearance-20261207",
-   "title": "Woot Wild Card Clearance (up to 78% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Electronics",
-    "Other"
-   ],
-   "url": "https://www.dealnews.com/Wild-Card-Clearance-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22472720.html",
-   "start": "2026-12-07T12:00:00-05:00",
-   "end": "2026-12-25T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Wild-Card-Clearance-Deals-at-Woot-Up-to-78-off-free-shipping-w-Prime/22472720.html",
-   "notes": "Includes Samsung The Frame 4K QLED TV (2024) for $1,998 (was $4,298) and a Ryzen 7 gaming PC for $616; some items under $10. Free shipping with Prime (otherwise $6)."
   },
   {
    "id": "woot-vevor-20261208",
