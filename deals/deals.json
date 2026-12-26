@@ -1,6 +1,43 @@
 {
- "updated": 1798281441487,
+ "updated": 1798281496640,
  "deals": [
+  {
+   "id": "web-bestbuy-odyssey-g4-20261226",
+   "item": "Samsung 27\" Odyssey G4 300Hz FHD Gaming Monitor",
+   "store": "Best Buy",
+   "price": 169.99,
+   "was": 299.99,
+   "notes": "Best Buy Deal of the Day; ends tonight.",
+   "at": 1798281496640,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/samsung-27-odyssey-g4-g40h-fast-ips-fhd-300hz-1ms-amd-freesync-prem-gaming-monitor-with-hdr-10-displayport-hdmi-black/JJGRF3QVV2/sku/6668943",
+   "expires": 1798350976640
+  },
+  {
+   "id": "web-ikea-strala-star-20261226",
+   "item": "IKEA STRÅLA Battery LED Star Decorative Light, Silver (10 5/8\")",
+   "store": "IKEA",
+   "price": 7.99,
+   "was": 15.99,
+   "notes": "Half off on IKEA's Last Chance page while supplies last.",
+   "at": 1798281496640,
+   "src": "IKEA",
+   "srcUrl": "https://www.ikea.com/us/en/cat/last-chance/",
+   "url": "https://www.ikea.com/us/en/p/strala-led-decorative-light-battery-operated-star-shaped-silver-color-60633269/"
+  },
+  {
+   "id": "web-ikea-strala-table-red-20261226",
+   "item": "IKEA STRÅLA LED Table Decoration, Red",
+   "store": "IKEA",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Half off on IKEA's Last Chance page while supplies last.",
+   "at": 1798281496640,
+   "src": "IKEA",
+   "srcUrl": "https://www.ikea.com/us/en/cat/last-chance/",
+   "url": "https://www.ikea.com/us/en/p/strala-led-table-decoration-red-80638567/"
+  },
   {
    "id": "web-degree-men-4pk-20261226",
    "item": "Degree Men Ultra Fresh Cool Rush Antiperspirant, 4-Pack",
