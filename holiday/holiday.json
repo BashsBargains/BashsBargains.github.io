@@ -1,9 +1,9 @@
 {
- "updated": 1798197565964,
+ "updated": 1798284218331,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
- "sub": "Gift deals, shipping deadlines and after-Christmas sales from the big stores, updated every day through New Year's.",
- "dealsHeading": "Best holiday deals right now",
+ "sub": "After-Christmas clearance, year-end sales and gift card deals from the big stores, updated every day through New Year's.",
+ "dealsHeading": "After-Christmas sales",
  "emptyText": "No standout deals right this minute. Check back tomorrow, we update every morning!",
  "storesNote": "Each store card shows its last day to ship for Christmas, its current holiday sale, and after-Christmas sale dates once they're announced.",
  "labels": {
@@ -62,30 +62,30 @@
    "id": "amazon",
    "name": "Amazon",
    "status": "live",
-   "early": "Christmas shipping cutoffs have passed; digital gift cards still deliver instantly",
-   "main": "Winter Sale is still running: up to 40% off (household supplies up to 75%), AirPods Pro 3 $149, AirPods 5 $89, Echo Dot $50, M5 MacBook Air from $999; Amazon is now shifting to New Year offers",
-   "ad": "Winter Sale running now (started Dec 23, no end date posted)",
-   "src": "9to5Toys (Dec 25, 2026)",
-   "srcUrl": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/"
+   "early": "Christmas shipping is over; digital gift cards still deliver instantly",
+   "main": "Winter Sale running into January: up to 40% off (household supplies up to 75%), AirPods Pro 3 $149, AirPods Max 2 $399, Echo Dot $50, M5 MacBook Air from $999",
+   "ad": "Winter Sale started Dec 23 and runs into January",
+   "src": "Totally The Bomb (Dec 26, 2026)",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
   },
   {
    "id": "walmart",
    "name": "Walmart",
    "status": "live",
    "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Walmart.com is open",
-   "main": "Holiday rollbacks continue online; code HOLIDAY10 takes $10 off your first three pickup or delivery orders of $35+ (exclusions apply, may end anytime)",
-   "ad": "Christmas clearance expected Dec 26 at 50% off, about 75% from Dec 29 and up to 90% around Jan 2–4 (KCL forecast)",
-   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+   "main": "Christmas decor already about half off on Walmart.com (Holiday Time C9 lights $13.61, Treetopia 6-ft tree $29, 7.5-ft Greenwich Fir $119.50); in-store clearance expected to start today",
+   "ad": "In-store Christmas clearance expected from Dec 26 at 50% off, about 75% from Dec 29 and up to 90% around Jan 2–4 (KCL forecast)",
+   "src": "Totally The Bomb (Dec 26, 2026)",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
   },
   {
    "id": "target",
    "name": "Target",
    "status": "live",
    "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Target.com is open",
-   "main": "Wondershop holiday items already up to 30% off; LEGO deals up to 40% off online",
+   "main": "Wondershop holiday items were up to 30% off in stores before Christmas; LEGO deals up to 40% off online",
    "ad": "Christmas clearance expected Dec 26 at 50% off (holiday food 30%), 70% from Jan 4, up to 90% from Jan 7; toy clearance ran Dec 26–Jan 11 last year (KCL forecast)",
-   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "src": "Hip2Save (Dec 21, 2026) & The Krazy Coupon Lady (Dec 23, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   },
   {
@@ -93,16 +93,16 @@
    "name": "Best Buy",
    "status": "live",
    "early": "Christmas shipping and pickup cutoffs have passed; e-gift cards are available in the app and online",
-   "main": "Year-End Sale Dec 25–31: use holiday gift cards on TVs, computers, phones and appliances, with new deals under $100 every day; trade in old tech for a Best Buy e-gift card",
+   "main": "Year-End Sale Dec 25–31: up to 50% off select TVs, up to $500 off select MacBooks, up to $800 off select Windows laptops, up to $140 off select Beats; monitors from $79.99. Use holiday gift cards or trade in old tech",
    "ad": "Year-End Sale Dec 25–31",
-   "src": "Best Buy (Dec 4, 2026)",
-   "srcUrl": "https://corporate.bestbuy.com/2026/holiday-deals/"
+   "src": "Totally The Bomb (Dec 26, 2026)",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
   },
   {
    "id": "home-depot",
    "name": "Home Depot",
    "status": "live",
-   "early": "Shipping cutoffs have passed. Stores are closed Dec 25",
+   "early": "Shipping cutoffs have passed",
    "main": "Select Christmas merchandise 75% off (trees from $22.50, inflatables from $8.98, most ship free); up to 35% off furniture and mattresses through Dec 30; select free tools with purchase through Jan 31",
    "ad": "Christmas decor 50%–75% off from Dec 26 into January (KCL forecast)",
    "src": "The Krazy Coupon Lady (Dec 23, 2026)",
@@ -112,7 +112,7 @@
    "id": "lowes",
    "name": "Lowe's",
    "status": "live",
-   "early": "Shipping cutoffs have passed. Stores are closed Christmas Day; online orders can be picked up when stores reopen",
+   "early": "Shipping cutoffs have passed; online orders can be picked up in store",
    "main": "Christmas decor 75% off on Lowes.com (lights, home and outdoor decor) with free store pickup where in stock or free shipping on $25+; many items selling out",
    "ad": "75%–90% off remaining holiday items from Dec 24 into January at select stores (KCL forecast)",
    "src": "Slickdeals (Dec 24, 2026)",
@@ -123,7 +123,7 @@
    "name": "Costco",
    "status": "live",
    "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
-   "main": "Holiday Savings Event wraps up online Dec 25 (ended in warehouses Dec 24). The coupon book running Dec 21 – Jan 18 has $230–$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
+   "main": "Holiday Savings Event has ended. The coupon book running Dec 21 – Jan 18 has $230–$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
    "ad": "New coupon book Dec 21 – Jan 18",
    "src": "Costco97 (Dec 2026)",
    "srcUrl": "https://costco97.com/coupon-book/january-2027/"
@@ -177,9 +177,227 @@
    "ad": "After-Christmas sale usually starts online Christmas Day and in stores Dec 26 (holiday beauty sets often half off)",
    "src": "The Krazy Coupon Lady (Dec 23, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+  },
+  {
+   "id": "walgreens",
+   "name": "Walgreens",
+   "status": "live",
+   "early": "Christmas shipping is over; stores are open for last-minute pickups",
+   "main": "Holiday clearance up to 50% off",
+   "ad": "Holiday clearance 50% off from Dec 26, up to 80% around Jan 6, possibly 90% late January (KCL forecast)",
+   "src": "Slickdeals (Dec 26, 2026)",
+   "srcUrl": "https://slickdeals.net/deals/christmas/"
+  },
+  {
+   "id": "michaels",
+   "name": "Michaels",
+   "status": "live",
+   "early": "Christmas shipping is over",
+   "main": "Christmas decor and crafts 60% off since Dec 18",
+   "ad": "Expected 70% off from Dec 26; 80% off is rare but possible in February (KCL forecast)",
+   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   }
  ],
  "deals": [
+  {
+   "id": "hol-walmart-stitch-tree-inflatable",
+   "item": "Disney 5-ft Light-Up Stitch in Christmas Tree Costume Inflatable",
+   "store": "Walmart",
+   "price": 14.98,
+   "was": 29.97,
+   "notes": "Half off. Free shipping with Walmart+ or on $35+",
+   "at": 1798241018331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589117-disney-5-light-up-stitch-in-christmas-tree-costume-airblown-yard-inflatable-14-98-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-10ft-snowman-inflatable",
+   "item": "Holiday Time 10-ft Light-Up Snowman or Santa Inflatable",
+   "store": "Walmart",
+   "price": 29.83,
+   "was": 59.67,
+   "notes": "Half off. Free shipping with Walmart+ or on $35+",
+   "at": 1798241018331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589102-holiday-time-10-light-up-snowman-airblown-yard-inflatable-29-83-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-santa-balloon-inflatable",
+   "item": "Crtynell 9-ft Santa in Hot Air Balloon Inflatable with LED Lights",
+   "store": "Walmart",
+   "price": 27.99,
+   "was": 66.99,
+   "notes": "Free shipping with Walmart+ or on $35+",
+   "at": 1798255418331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589729-crtynell-9-inflatable-santa-claus-in-hot-air-balloon-christmas-yard-decoration-w-led-lights-27-99-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-gift-wrap-4pk",
+   "item": "Holiday Gift Wrap Set, 4 Rolls (25 sq ft each)",
+   "store": "Walmart",
+   "price": 3.48,
+   "was": 12.97,
+   "notes": "Stock up for next year. Free shipping with Walmart+ or on $35+",
+   "at": 1798255418331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589705-4-pack-25-sq-ft-holiday-multicolor-christmas-gift-wrap-set-3-48-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-boys-christmas-sweater",
+   "item": "Holiday Time Big Boys Pullover Christmas Sweater",
+   "store": "Walmart",
+   "price": 2.43,
+   "was": 16.98,
+   "notes": "Sizes may be limited",
+   "at": 1798197818331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586840-holiday-time-big-boys-pullover-christmas-sweater-2-43"
+  },
+  {
+   "id": "hol-walmart-beaded-tabletop-tree",
+   "item": "My Texas House Light-Up Beaded Tabletop Christmas Tree (gold)",
+   "store": "Walmart",
+   "price": 13.93,
+   "was": 27.87,
+   "notes": "Half off. Free shipping with Walmart+ or on $35+",
+   "at": 1798241018331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589072-my-texas-house-light-up-beaded-christmas-tree-tabletop-decoration-gold-13-93-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-walmart-cypress-tree-4ft",
+   "item": "My Texas House 4-ft Pre-Lit Cypress Tree with Basket Base",
+   "store": "Walmart",
+   "price": 24,
+   "was": 64,
+   "notes": "100 warm white twinkle LEDs",
+   "at": 1798212218331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20587392-my-texas-house-4ft-pre-lit-cypress-artificial-christmas-tree-with-100-warm-white-twinkle-led-lights-and-basket-style-base-24"
+  },
+  {
+   "id": "hol-walmart-gingerbread-pillow",
+   "item": "My Texas House Gingerbread Christmas Pillow (15 x 14 in)",
+   "store": "Walmart",
+   "price": 7.21,
+   "was": 14.43,
+   "notes": "Half off",
+   "at": 1798241018331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589042-my-texas-house-gingerbread-christmas-pillow-15in-x-14in-brown-white-decorative-seasonal-7-21"
+  },
+  {
+   "id": "hol-walmart-grinch-pillow",
+   "item": "Dr. Seuss The Grinch 16-in Character Pillow",
+   "store": "Walmart",
+   "price": 7.44,
+   "was": 19.96,
+   "notes": "",
+   "at": 1798208618331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20587317-dr-seuss-the-grinch-figural-character-16-inch-pillow-7-44"
+  },
+  {
+   "id": "hol-walmart-hedgehog-dog-toy",
+   "item": "Vibrant Life 9-in Holiday Hedgehog Squeaky Dog Toy",
+   "store": "Walmart",
+   "price": 2.5,
+   "was": 5,
+   "notes": "Half off. Free shipping with Walmart+ or on $35+",
+   "at": 1798241018331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589096-vibrant-life-9-holiday-hedgehog-plush-dog-toy-w-squeaker-candy-cane-rope-2-50-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "hol-amazon-ntc-north-valley-6",
+   "item": "National Tree Company 6-ft Pre-Lit North Valley Spruce Tree",
+   "store": "Amazon",
+   "price": 35,
+   "was": 87.13,
+   "notes": "Free shipping",
+   "at": 1798197818331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20585259-6-national-tree-company-pre-lit-north-valley-spruce-christmas-tree-35-more-free-s-h"
+  },
+  {
+   "id": "hol-amazon-ntc-dunhill-6",
+   "item": "National Tree Company 6-ft Dunhill Fir Tree (unlit)",
+   "store": "Amazon",
+   "price": 51.33,
+   "was": 142.36,
+   "notes": "Free shipping",
+   "at": 1798197818331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20585523-6-national-tree-company-unlit-dunhill-fir-artificial-christmas-tree-51-33-free-shipping"
+  },
+  {
+   "id": "hol-kohls-nbc-glow-puzzle",
+   "item": "Buffalo Games Nightmare Before Christmas Glow-in-the-Dark Puzzle (750 pieces)",
+   "store": "Kohl's",
+   "price": 5.19,
+   "was": 12.99,
+   "notes": "Free store pickup or free shipping on $49+",
+   "at": 1798244618331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589354-750-piece-buffalo-games-disney-the-nightmare-before-christmas-glow-in-the-dark-jigsaw-puzzle-5-19-free-store-pickup-at-kohl-s-or-free-shipping-on-49"
+  },
+  {
+   "id": "hol-lowes-led-net-lights-150",
+   "item": "Holiday Living 150-Count LED Net Lights (6 x 4 ft, warm white or multicolor)",
+   "store": "Lowe's",
+   "price": 4.75,
+   "was": 18.98,
+   "notes": "75% off Christmas clearance. Free store pickup or free shipping on $35+",
+   "at": 1798111418331,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20582742-150-count-holiday-living-6-x-4-led-christmas-net-lights-warm-white-or-multicolor-4-75-more-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
+  },
+  {
+   "id": "hol-walmart-holiday-time-c9-lights",
+   "item": "Holiday Time 100-Count LED C9 String Lights",
+   "store": "Walmart",
+   "price": 13.61,
+   "was": 27.23,
+   "notes": "Walmart.com Christmas decor savings; prices can change",
+   "at": 1798280618331,
+   "src": "Totally The Bomb",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
+  },
+  {
+   "id": "hol-walmart-treetopia-6ft",
+   "item": "Treetopia 6-ft Grand Evergreen Fir Tree",
+   "store": "Walmart",
+   "price": 29,
+   "was": 119,
+   "notes": "Walmart.com Christmas decor savings; prices can change",
+   "at": 1798280618331,
+   "src": "Totally The Bomb",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
+  },
+  {
+   "id": "hol-walmart-greenwich-fir-75",
+   "item": "7.5-ft Pre-Lit Greenwich Fir Tree",
+   "store": "Walmart",
+   "price": 119.5,
+   "was": 239,
+   "notes": "Half off on Walmart.com; prices can change",
+   "at": 1798280618331,
+   "src": "Totally The Bomb",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
+  },
+  {
+   "id": "hol-amazon-airpods-max-2",
+   "item": "Apple AirPods Max 2",
+   "store": "Amazon",
+   "price": 399,
+   "was": 549,
+   "notes": "Amazon Winter Sale; check the listing before buying",
+   "at": 1798280618331,
+   "src": "Totally The Bomb",
+   "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
+  },
   {
    "id": "hol-wellbots-togopower-600w",
    "item": "Togopower Infinity 600W Portable Power Station (560Wh LiFePO4)",
@@ -1114,7 +1332,7 @@
    "store": "Amazon",
    "price": 85,
    "was": 329.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797786000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20562486-national-tree-company-7-5-dunhill-fir-unlit-artificial-christmas-tree-w-stand-85-free-shipping"
@@ -1125,7 +1343,7 @@
    "store": "Amazon",
    "price": 39.41,
    "was": 209.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797786000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20561682-6-national-tree-company-pre-lit-flocked-acacia-slim-artificial-christmas-tree-w-250-clear-lights-39-41-free-shipping"
@@ -1136,7 +1354,7 @@
    "store": "Amazon",
    "price": 38.82,
    "was": 177.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797786000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20562318-national-tree-company-4-5-pre-lit-dunhill-fir-artificial-christmas-tree-w-450-multicolor-lights-stand-38-82-free-shipping"
@@ -1147,7 +1365,7 @@
    "store": "Amazon",
    "price": 41.17,
    "was": 169.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797786000000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20562477-national-tree-company-6-5-kingswood-fir-slim-pre-lit-artificial-christmas-tree-w-250-multicolor-lights-stand-41-17-free-shipping"
@@ -1400,7 +1618,7 @@
    "store": "Amazon",
    "price": 65,
    "was": 329.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797699600000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20561040-7-national-tree-company-dunhill-fir-unlit-artificial-christmas-tree-w-stand-65-free-s-h"
@@ -1411,7 +1629,7 @@
    "store": "Amazon",
    "price": 49.99,
    "was": 219.99,
-   "notes": "Free shipping. Check the arrival date if you need it by Christmas",
+   "notes": "Free shipping",
    "at": 1797699600000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20561235-4-piece-national-tree-company-pre-lit-christmas-decoration-set-w-2-trees-wreath-garland-49-99-free-shipping"
@@ -1536,50 +1754,6 @@
    "at": 1797684780000,
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html"
-  },
-  {
-   "id": "hol-amazon-dtiafu-wrapping-paper",
-   "item": "Dtiafu Christmas Wrapping Paper (6 sheets)",
-   "store": "Amazon",
-   "price": 2.99,
-   "was": 7.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797613200000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20555745-6-sheet-dtiafu-christmas-wrapping-paper-roll-various-2-99-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "hol-amazon-magnetic-blocks",
-   "item": "Kids' Magnetic Blocks Set",
-   "store": "Amazon",
-   "price": 9.9,
-   "was": 23,
-   "notes": "Price may change",
-   "at": 1797613200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/apluses-magnetic-blocks-sets/"
-  },
-  {
-   "id": "hol-amazon-pottery-wheel",
-   "item": "Kids' Pottery Wheel Activity Set",
-   "store": "Amazon",
-   "price": 14.84,
-   "was": 27,
-   "notes": "Price may change",
-   "at": 1797613200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/kids-activity-sets/"
-  },
-  {
-   "id": "hol-amazon-victorinox-super-tinker",
-   "item": "Victorinox Swiss Army Super Tinker Pocket Knife (red)",
-   "store": "Amazon",
-   "price": 24.87,
-   "was": 45,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797613200000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20552538-victorinox-swiss-army-super-tinker-14-tool-pocket-knife-red-24-87-free-shipping-w-prime-or-on-35"
   },
   {
    "id": "hol-woot-collins-luggage-set",
