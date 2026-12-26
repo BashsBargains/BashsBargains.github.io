@@ -1,6 +1,93 @@
 {
- "updated": 1798281496640,
+ "updated": 1798285133659,
  "deals": [
+  {
+   "id": "web-insignia-car-charger-bestbuy-20261226",
+   "item": "Insignia 20W Car Charger Kit w/ 4' USB-C to Lightning Cable (Black)",
+   "store": "Best Buy",
+   "price": 2.99,
+   "was": 12,
+   "notes": "$2.99 clearance with free shipping for My Best Buy members (free to join) or free store pickup where available. Open-box units $1.99 at select stores lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589909-insignia-20w-car-charger-kit-w-4-usb-c-to-lightning-cable-2-99-free-store-pickup-at-best-buy?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-panasonic-cr2032-10pk-amazon-20261226",
+   "item": "Panasonic CR2032 3V Lithium Coin Cell Batteries, 10-Pack",
+   "store": "Amazon",
+   "price": 6.49,
+   "notes": "$6.49 with free shipping with Prime or on $35+ orders. The little coin batteries everything takes — stock up while they're cheap.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20581002-6-49-or-6-17-10-pk-panasonic-cr2032-3v-lithium-coin-cell-batteries-at-amazon-64-9-each?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-quaker-chewy-58ct-amazon-20261226",
+   "item": "Quaker Chewy Granola Bars 3-Flavor Variety Pack, 58-Count",
+   "store": "Amazon",
+   "price": 8.99,
+   "was": 29,
+   "notes": "$8.99 with free shipping with Prime or on $35+ orders. 58 bars — lunchboxes handled for a while lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20587113-8-99-quaker-chewy-granola-bars-3-flavor-variety-pack-58-pack-at-amazon?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-anchor-hocking-16pc-costco-20261226",
+   "item": "Anchor Hocking TrueSeal Glass Food Storage Set, 16-Piece",
+   "store": "Costco",
+   "price": 22.99,
+   "was": 30,
+   "notes": "$22.99 with free shipping for Costco members. Glass containers with leak-proof lids, plus a dry-erase marker for labeling.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586810-anchor-hocking-trueseal-16-piece-glass-food-storage-set-22-99-free-shipping-costco-com?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-bentgo-glass-12pc-costco-20261226",
+   "item": "Bentgo Glass Food Storage Container Set w/ Lids, 12-Piece",
+   "store": "Costco",
+   "price": 29.99,
+   "was": 40,
+   "notes": "$29.99 with free shipping for Costco members, while supplies last. Leak-proof glass meal-prep containers, limit 5 per member.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586816-costco-members-12-pc-bentgo-glass-food-storage-container-set-w-lids-30-free-s-h?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-wyze-solar-cam-pan-2pk-homedepot-20261226",
+   "item": "Wyze Solar Cam Pan 2K HD Solar Smart Security Camera, 2-Pack",
+   "store": "Home Depot",
+   "price": 99.98,
+   "was": 149.98,
+   "notes": "$99.98 with free shipping. Solar charging, pan/tilt, color night vision, spotlight and siren — no wiring, no battery swaps.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20588223-99-98-fs-hd-wyze-solar-cam-pan-2k-hd-2-pack-smart-security-camera-solar-charging-pan-tilt-color-night-vision-spotlight-siren-2026?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-hoka-arahi8-zappos-20261226",
+   "item": "HOKA Men's Arahi 8 Road Running Shoes (2 Colors)",
+   "store": "Zappos",
+   "price": 97.5,
+   "was": 150,
+   "notes": "$97.50 with free shipping. Stability running shoes; sizes vary by color.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589516-hoka-men-s-arahi-8-shoe-2-colors-97-50-free-shipping?src=frontpage",
+   "at": 1798285133659
+  },
+  {
+   "id": "web-nespresso-100ct-amazon-20261226",
+   "item": "Nespresso Original Dark Roast Variety Pack Espresso Pods, 100-Count",
+   "store": "Amazon",
+   "price": 33.37,
+   "was": 91,
+   "notes": "Select accounts: $33.37 after the 35% clipped coupon plus Subscribe & Save. Free shipping with Prime or on $35+ orders. Check your account — not everybody sees the coupon.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586831-sns-48-46-10-pack-10-count-nespresso-originalline-capsules-dark-roast-variety-at-amazon?src=frontpage",
+   "at": 1798285133659
+  },
   {
    "id": "web-bestbuy-odyssey-g4-20261226",
    "item": "Samsung 27\" Odyssey G4 300Hz FHD Gaming Monitor",
@@ -455,17 +542,6 @@
    "notes": "$149 with free shipping — $100 off and $50 under the next best price I could find. The good earbuds, finally at the good price lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20569707-apple-airpods-pro-3-wireless-earbuds-w-anc-149-00-free-shipping?src=frontpage",
-   "at": 1798112309917
-  },
-  {
-   "id": "web-blink-outdoor4-1cam-amazon-20261224",
-   "item": "Blink Outdoor 4 Wireless Smart Security Camera w/ Sync Module Core (1-Camera System)",
-   "store": "Amazon",
-   "price": 19.99,
-   "was": 79.99,
-   "notes": "$19.99 with free shipping with Prime or on $35+ orders. 1080p, two-year battery life, two-way talk. 2-camera system is $29.99 if you want the porch AND the driveway.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20496036-19-99-blink-outdoor-4-wireless-smart-security-camera-two-year-battery-life-1080p-hd-sync-module-core-included-1-camera-system-at-amazon?attrsrc=Personalization%3AInterspersed%3ATrue&src=frontpage_disco",
    "at": 1798112309917
   },
   {
