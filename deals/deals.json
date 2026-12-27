@@ -1,6 +1,104 @@
 {
- "updated": 1798367933935,
+ "updated": 1798371537731,
  "deals": [
+  {
+   "id": "web-nike-af1-lx-vibram-20261227",
+   "item": "Nike Men's Air Force 1 '07 LX Vibram Shoes (Volt/Black/Speed Yellow/Black)",
+   "store": "Nike",
+   "price": 57.97,
+   "was": 140,
+   "notes": "$57.97 with free shipping for Nike Members (free to join), otherwise $5 shipping. Air Force 1s with a Vibram sole for way under half price lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593971-nike-men-s-air-force-1-07-lx-vibram-shoes-volt-black-speed-yellow-black-57-97-free-s-h?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-nike-airmax-dn8-20261227",
+   "item": "Nike Men's Air Max Dn8 Shoes (2 Colors)",
+   "store": "Nike",
+   "price": 79.48,
+   "was": 200,
+   "notes": "$79.48 after code FINISH takes an extra 25% off at checkout. Free shipping for Nike Members (free to join). Sizes limited.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589210-nike-men-s-air-max-dn8-shoes-dark-grey-orange-frost-black-79-48-free-shipping?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-hoka-restore-tc-zappos-20261227",
+   "item": "HOKA Unisex Restore TC Slip-On Shoes (2 Colors)",
+   "store": "Zappos",
+   "price": 88,
+   "was": 110,
+   "notes": "$88 with free shipping. Slip-on recovery shoes — easy on, easy off.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-milwaukee-m12-kit-homedepot-20261227",
+   "item": "Milwaukee M12 12V Battery & Charger Starter Kit w/ M12 Screwdriver",
+   "store": "Home Depot",
+   "price": 99,
+   "was": 229,
+   "notes": "$99 with free shipping. Battery, charger and the M12 screwdriver in one kit — $130 under the next best price.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20566362-milwaukee-m12-12-volt-lithium-ion-compact-battery-pack-2-0ah-and-charger-starter-kit-w-m12-screwdriver-99?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-milwaukee-fastback-3pk-homedepot-20261227",
+   "item": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Pack",
+   "store": "Home Depot",
+   "price": 14.97,
+   "was": 28,
+   "notes": "$14.97 with free shipping. Three flip-open utility knives — one for the truck, one for the junk drawer, one you'll lose anyway lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20592945-fastback-compact-folding-utility-knife-set-3-piece-14-97?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-coleman-65qt-cooler-amazon-20261227",
+   "item": "Coleman 316 Classic Series 65-Qt Wheeled Cooler (Rock Grey)",
+   "store": "Amazon",
+   "price": 40.99,
+   "was": 85,
+   "notes": "$40.99 with free shipping. Keeps ice up to 5 days, holds 101 cans, lid doubles as a seat.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20580633-65-qt-coleman-316-classic-series-insulated-portable-wheeled-cooler-rock-grey-41-free-s-h?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-madden-nyc-boots-walmart-20261227",
+   "item": "Madden NYC Men's Crown Combat Boots (Black or Brown, 7.5-13)",
+   "store": "Walmart",
+   "price": 17.99,
+   "was": 65,
+   "notes": "$17.99 at Walmart.com. Free shipping with Walmart+ or on $35+, or free store pickup where available.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20565045-madden-nyc-men-s-crown-combat-boots-black-or-brown-sizes-7-5-13-18?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-otterbox-20w-3pk-woot-20261227",
+   "item": "OtterBox 20W USB-C Wall Chargers, 3-Pack",
+   "store": "Woot",
+   "price": 11.99,
+   "notes": "$11.99 for three 20W USB-C chargers ($4 each). Free shipping for Prime members, otherwise $6 per order. 1-pack $5.99 and 2-pack $9.99 too.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20565741-20w-otterbox-usb-c-wall-charger-value-packs-3-pack-20w-charger-4-00-each-11-99-more-free-shipping-w-prime-or-6-fee-per-order-5-99?src=frontpage",
+   "at": 1798371537731
+  },
+  {
+   "id": "web-duke-cannon-soap-jcpenney-20261227",
+   "item": "Duke Cannon Big Brick of Soap, 10 oz (Various Scents)",
+   "store": "JCPenney",
+   "price": 1.79,
+   "was": 9.99,
+   "notes": "$1.79 after code BIGFLASH in cart. Free store pickup where available. The big 10 oz bars for under two bucks lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593167-duke-cannon-big-ass-brick-of-soap-10oz-white-elephant-pine-lump-of-coal-at-jcpenney-1-79-ac-8-95-shipping-3-95-ship-to-store-free-store-pickup?src=frontpage",
+   "at": 1798371537731
+  },
   {
    "id": "web-lg-range-bestbuy-dotd-20261227",
    "item": "LG 30\" 6.3 Cu. Ft. Freestanding Electric Convection Smart Range w/ Air Fry (Stainless)",
