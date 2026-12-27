@@ -1,6 +1,73 @@
 {
- "updated": 1798285133659,
+ "updated": 1798367849854,
  "deals": [
+  {
+   "id": "web-campbells-cream-chicken-226oz-20261226",
+   "item": "Campbell's Condensed Cream of Chicken Soup, 22.6 oz Family Size",
+   "store": "Amazon",
+   "price": 1.03,
+   "was": 2.56,
+   "notes": "Needs Subscribe & Save; free shipping with Prime or on $35+.",
+   "at": 1798344420000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20592627-22-6-oz-campbell-s-condensed-cream-of-chicken-soup-cream-of-chicken-1-03-w-s-s"
+  },
+  {
+   "id": "web-target-wondershop-stockings-20261226",
+   "item": "Wondershop Christmas Stockings (Target clearance)",
+   "store": "Target",
+   "price": 8.25,
+   "was": 15,
+   "notes": "Target's Christmas clearance; gift bags, tags and tissue from 41 cents too. Stock varies by store.",
+   "at": 1798344000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/target-christmas-clearance/"
+  },
+  {
+   "id": "web-nyx-butter-gloss-bling-20261226",
+   "item": "NYX Butter Gloss Bling Lip Gloss",
+   "store": "Amazon",
+   "price": 2.84,
+   "was": 6,
+   "notes": "Lowest with Subscribe & Save (5% shown; 15% brings it near $2.54). Cancel S&S anytime after it ships.",
+   "at": 1798326900000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/nyx-butter-lip-gloss/",
+   "url": "https://www.amazon.com/dp/B0CX74X16K"
+  },
+  {
+   "id": "web-kohls-xmas-stockings-20261226",
+   "item": "Kohl's Christmas Stockings & Holders (clearance)",
+   "store": "Kohl's",
+   "price": 3.99,
+   "was": 9.99,
+   "notes": "After-Christmas clearance up to 65% off; text-signup code SAVE02 takes 15% off select items.",
+   "at": 1798305960000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-christmas-clearance/"
+  },
+  {
+   "id": "web-old-spice-cologne-set-walmart-20261226",
+   "item": "Old Spice Signature Cologne 2-Piece Gift Set for Men",
+   "store": "Walmart",
+   "price": 17.5,
+   "was": 35,
+   "notes": "Part of Walmart's 50% off beauty and personal care gift sets.",
+   "at": 1798304460000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-gift-sets/"
+  },
+  {
+   "id": "web-olive-june-mani-calendar-walmart-20261226",
+   "item": "Olive & June 12 Days of Mani Magic Manicure Set",
+   "store": "Walmart",
+   "price": 20,
+   "was": 40,
+   "notes": "Half off in Walmart's gift set markdowns; nice to stash as a future gift.",
+   "at": 1798304460000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-gift-sets/"
+  },
   {
    "id": "web-insignia-car-charger-bestbuy-20261226",
    "item": "Insignia 20W Car Charger Kit w/ 4' USB-C to Lightning Cable (Black)",
@@ -89,19 +156,6 @@
    "at": 1798285133659
   },
   {
-   "id": "web-bestbuy-odyssey-g4-20261226",
-   "item": "Samsung 27\" Odyssey G4 300Hz FHD Gaming Monitor",
-   "store": "Best Buy",
-   "price": 169.99,
-   "was": 299.99,
-   "notes": "Best Buy Deal of the Day; ends tonight.",
-   "at": 1798281496640,
-   "src": "Best Buy",
-   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
-   "url": "https://www.bestbuy.com/product/samsung-27-odyssey-g4-g40h-fast-ips-fhd-300hz-1ms-amd-freesync-prem-gaming-monitor-with-hdr-10-displayport-hdmi-black/JJGRF3QVV2/sku/6668943",
-   "expires": 1798350976640
-  },
-  {
    "id": "web-ikea-strala-star-20261226",
    "item": "IKEA STRÅLA Battery LED Star Decorative Light, Silver (10 5/8\")",
    "store": "IKEA",
@@ -146,6 +200,18 @@
    "at": 1798276020000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20590134-campbell-s-condensed-tomato-soup-10-75-oz-can-0-47-with-s-s-amazon"
+  },
+  {
+   "id": "web-milwaukee-25ft-tape-2pk-homedepot-20261226",
+   "item": "Milwaukee 25 ft Compact Magnetic Tape Measure, 2-Pack (48-22-1025MG)",
+   "store": "Home Depot",
+   "price": 19.97,
+   "was": 46,
+   "notes": "Two tapes for about $10 each. Sale listed through Jan 31.",
+   "at": 1798275600000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593350-milwaukee-25-ft-compact-magnetic-tape-measure-2-pack-19-97",
+   "expires": 1801458000000
   },
   {
    "id": "web-typhur-sync-gold-lite-20261226",
@@ -214,6 +280,17 @@
    "srcUrl": "https://slickdeals.net/f/20589687-6-5-holiday-time-madison-pine-pre-lit-artificial-christmas-tree-w-color-changing-led-lights-stand-white-or-black-19-50-free-shipping"
   },
   {
+   "id": "web-mlb-jerseys-walmart-20261226",
+   "item": "MLB Men's Primary Color Full Button Team Jersey (various teams)",
+   "store": "Walmart",
+   "price": 11.95,
+   "was": 47,
+   "notes": "Price varies by team and size (Reds about $11.94, Red Sox about $13.67); check the size chart before ordering.",
+   "at": 1798265520000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20592921-mlb-men-s-primary-color-full-button-jersey-various-from-11-94"
+  },
+  {
    "id": "web-holiday-time-10ft-inflatable-20261226",
    "item": "Holiday Time 10 ft Light-Up Snowman or Santa Inflatable",
    "store": "Walmart",
@@ -223,6 +300,17 @@
    "at": 1798263840000,
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20589102-holiday-time-10-light-up-snowman-airblown-yard-inflatable-29-83-free-shipping-w-walmart-or-on-35"
+  },
+  {
+   "id": "web-jbl-tune-530bt-20261226",
+   "item": "JBL Tune 530BT Wireless On-Ear Headphones (4 colors)",
+   "store": "Amazon",
+   "price": 29.95,
+   "was": 60,
+   "notes": "Half price in several colors; free shipping with Prime or on $35+.",
+   "at": 1798262580000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20592819-jbl-tune-530bt-wireless-on-ear-headphones-4-colors-29-95-free-shipping-w-prime-or-on-35"
   },
   {
    "id": "web-vibrant-life-pet-bed-20261226",
@@ -280,6 +368,17 @@
    "srcUrl": "https://slickdeals.net/f/20589333-nike-men-s-gato-lv8-shoes-3-colors-51-73-free-shipping"
   },
   {
+   "id": "web-craftsman-20v-shopvac-lowes-20261225",
+   "item": "CRAFTSMAN 20V 1.8-Gallon Cordless Wet/Dry Shop Vacuum (Tool Only, CMXEVXA8001541B)",
+   "store": "Lowe's",
+   "price": 49.98,
+   "was": 100,
+   "notes": "Half off; battery and charger sold separately. Free shipping or store pickup.",
+   "at": 1798204920000,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20586609-craftsman-20-volt-plastic-1-8-gallon-1-hp-wet-dry-shop-vacuum-with-accessories-included-tool-only-49-98"
+  },
+  {
    "id": "web-airpods5-amazon-20261225",
    "item": "Apple AirPods 5 Wireless Earbuds",
    "store": "Amazon",
@@ -323,250 +422,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20580702-10-99-wm-workpro-3-piece-adjustable-wrench-set-6in-8in-10in-wrenches-with-ergonomic-grip",
    "at": 1798200000000
-  },
-  {
-   "id": "web-ntc-north-valley-spruce-20261225",
-   "item": "National Tree Company 6 ft Pre-Lit North Valley Spruce Christmas Tree",
-   "store": "Amazon",
-   "price": 35,
-   "was": 87.13,
-   "notes": "After-Christmas low price from a well-known tree brand.",
-   "at": 1798192800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20585259-6-national-tree-company-pre-lit-north-valley-spruce-christmas-tree-35-more-free-s-h"
-  },
-  {
-   "id": "web-ntc-dunhill-fir-20261225",
-   "item": "National Tree Company 6 ft Unlit Dunhill Fir Christmas Tree",
-   "store": "Amazon",
-   "price": 51.33,
-   "was": 142.36,
-   "notes": "About 64% off list; free shipping.",
-   "at": 1798192800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20585523-6-national-tree-company-unlit-dunhill-fir-artificial-christmas-tree-51-33-free-shipping"
-  },
-  {
-   "id": "web-lowes-holiday-tees-20261225",
-   "item": "Holiday Graphic T-Shirts, Men's & Women's (various)",
-   "store": "Lowe's",
-   "price": 2.5,
-   "was": 9.98,
-   "notes": "Christmas clearance; free store pickup.",
-   "at": 1798192800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20584347-holiday-men-s-women-s-graphic-t-shirt-various-2-50-free-pickup"
-  },
-  {
-   "id": "web-chaps-fairisle-fleece-20261225",
-   "item": "Chaps Men's Summit Fair Isle Quarter-Zip Fleece Jacket",
-   "store": "Walmart",
-   "price": 10,
-   "was": 25,
-   "notes": "Sizes and colors are limited. Free shipping with Walmart+ or on $35+.",
-   "at": 1798177980000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20586288-chaps-men-s-summit-fair-isle-quarter-zip-fleece-jacket-limited-sizes-various-colors-10-free-shipping-w-walmart-or-on-35"
-  },
-  {
-   "id": "web-dawn-powerwash-4pk-20261224",
-   "item": "Dawn Powerwash Dish Spray, 4-Pack",
-   "store": "Amazon",
-   "price": 11.03,
-   "was": 17.5,
-   "notes": "Clip the 25% off coupon and check out with Subscribe & Save; about $9.46 with 15% S&S.",
-   "at": 1798149060000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/dawn-powerwash-dish-spray/",
-   "url": "https://www.amazon.com/dp/B07YD3KQ5S"
-  },
-  {
-   "id": "web-jack-links-half-pounder-20261224",
-   "item": "Jack Link's Original Beef Jerky Half Pounder (8 oz)",
-   "store": "Amazon",
-   "price": 6,
-   "was": 10.49,
-   "notes": "Clip the 35% off coupon and use Subscribe & Save; drops to about $5 with 15% S&S. Teriyaki works too.",
-   "at": 1798149000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/jack-links/",
-   "url": "https://www.amazon.com/dp/B00PO9IEEG"
-  },
-  {
-   "id": "web-yankee-woodwick-renew-20261224",
-   "item": "WoodWick ReNew Large Candle (Ginger & Turmeric)",
-   "store": "Yankee Candle",
-   "price": 6.89,
-   "was": 27.5,
-   "notes": "Yankee Candle semi-annual clearance, up to 75% off candles and gift sets.",
-   "at": 1798148400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/yankee-candle-semi-annual-sale/",
-   "url": "https://www.yankeecandle.com/large-renew-candles/ginger-turmeric/SAP_1726348.html"
-  },
-  {
-   "id": "web-yankee-car-jar-3pk-20261224",
-   "item": "Yankee Candle Car Air Freshener 3-Pack",
-   "store": "Yankee Candle",
-   "price": 3,
-   "was": 12,
-   "notes": "Semi-annual clearance; 3-wick candles also drop to $10 at checkout.",
-   "at": 1798148400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/yankee-candle-semi-annual-sale/",
-   "url": "https://www.yankeecandle.com/yankee-candle/car/car-air-freshener-styles/ultimate-hanging-jars/ultimate-car-jar-3-packs/midsummers-night-leather-sage-citrus/SAP_2674177.html"
-  },
-  {
-   "id": "web-ancestrydna-kit-20261224",
-   "item": "AncestryDNA Origins DNA Test Kit",
-   "store": "Amazon",
-   "price": 29,
-   "was": 99,
-   "notes": "Price is for Prime members; ships free.",
-   "at": 1798145400000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/ancestry-dna-test/",
-   "url": "https://www.amazon.com/dp/B00TRLVKW0"
-  },
-  {
-   "id": "web-lowes-xmas-trees-75-20261224",
-   "item": "Lowe's Christmas Clearance: Artificial Christmas Trees (75% off)",
-   "store": "Lowe's",
-   "price": 27.25,
-   "was": 109,
-   "notes": "75% off holiday clearance online: trees from $27.25, wreaths from $8.75, lights from $1. Prices vary by item and store.",
-   "at": 1798144800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
-  },
-  {
-   "id": "web-active-mold-remover-20261224",
-   "item": "Active Mold & Mildew Stain Remover Spray",
-   "store": "Amazon",
-   "price": 9.25,
-   "was": 21.95,
-   "notes": "Clip 35% off coupon and use code HIP2SAVEACT2 at checkout; Subscribe & Save drops it a bit more.",
-   "at": 1798141800000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/active-mold-stain-remover/",
-   "url": "https://www.amazon.com/dp/B0CTS8VQ85"
-  },
-  {
-   "id": "web-kindle-colorsoft-20261224",
-   "item": "Amazon Kindle Colorsoft E-Reader (color display, weeks-long battery)",
-   "store": "Amazon",
-   "price": 169.99,
-   "was": 289.99,
-   "notes": "About $120 off; ships free.",
-   "at": 1798140600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-kindle-colorsoft/",
-   "url": "https://www.amazon.com/dp/B0CGVSKR1G"
-  },
-  {
-   "id": "web-holiday-living-100ct-lights-20261224",
-   "item": "Holiday Living 100-Count LED Christmas String Lights, 24.75 ft (various colors)",
-   "store": "Lowe's",
-   "price": 2.25,
-   "was": 8.98,
-   "notes": "Christmas clearance; free store pickup or free shipping on $35+.",
-   "at": 1798135200000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20582817-holiday-living-100-count-24-75-led-christmas-string-lights-red-blue-green-purple-white-or-yellow-2-25-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
-  },
-  {
-   "id": "web-bodyarmor-zero-12pk-20261224",
-   "item": "BODYARMOR Zero Sugar Sports Drink, Fruit Punch, 16 oz 12-Pack",
-   "store": "Amazon",
-   "price": 5.69,
-   "was": 16,
-   "notes": "Clip the 35% off coupon and choose Subscribe & Save (5%); about $4.74 at 10% S&S.",
-   "at": 1798134000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/bodyarmor/",
-   "url": "https://www.amazon.com/dp/B0CP2Z28JN"
-  },
-  {
-   "id": "web-finish-quantum-70ct-20261224",
-   "item": "Finish Ultimate Quantum Dishwasher Pods, 70-Count",
-   "store": "Amazon",
-   "price": 10.6,
-   "was": 22.99,
-   "notes": "Clip both the $1.69 and 35% off coupons and choose Subscribe & Save.",
-   "at": 1798130100000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/finish-dishwasher-detergent/",
-   "url": "https://www.amazon.com/dp/B0G3C95X54"
-  },
-  {
-   "id": "web-campbells-mushroom-12pk-20261224",
-   "item": "Campbell's Condensed Cream of Mushroom Soup, 10.5 oz 12-Pack",
-   "store": "Amazon",
-   "price": 5.7,
-   "was": 11,
-   "notes": "Price with Subscribe & Save; sold and shipped by Amazon.",
-   "at": 1798119780000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20586660-12-pack-10-5-oz-campbell-s-condensed-cream-of-mushroom-soup-5-70-w-s-s-free-shipping-w-prime-or-on-35"
-  },
-  {
-   "id": "web-ae-womens-heavy-puffer-woot-20261224",
-   "item": "Amazon Essentials Women's Heavyweight Puffer Jacket",
-   "store": "Woot",
-   "price": 10.99,
-   "was": 54.9,
-   "notes": "Part of an Amazon Essentials outerwear sale on Woot (men's and women's from $6.99) through Jan 3 or while supplies last; free shipping for Prime.",
-   "at": 1798117920000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-essentials-outerwear/",
-   "url": "https://sport.woot.com/offers/amazon-essentials-women-heavyweight-puffer-jacket-10"
-  },
-  {
-   "id": "web-ae-mens-hooded-puffer-woot-20261224",
-   "item": "Amazon Essentials Men's Mid-Length Hooded Puffer Jacket",
-   "store": "Woot",
-   "price": 13.99,
-   "was": 59.9,
-   "notes": "Amazon Essentials outerwear sale on Woot through Jan 3 or while supplies last; free shipping for Prime.",
-   "at": 1798117920000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/amazon-essentials-outerwear/",
-   "url": "https://sport.woot.com/offers/amazon-essentials-men-mid-length-hooded-puffer-8"
-  },
-  {
-   "id": "web-airpods-pro3-amazon-20261224",
-   "item": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation",
-   "store": "Amazon",
-   "price": 149,
-   "was": 249,
-   "notes": "$149 with free shipping — $100 off and $50 under the next best price I could find. The good earbuds, finally at the good price lol.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20569707-apple-airpods-pro-3-wireless-earbuds-w-anc-149-00-free-shipping?src=frontpage",
-   "at": 1798112309917
-  },
-  {
-   "id": "web-target-lg-oled55b3-20261224",
-   "item": "LG 55\" Class B3 4K OLED Smart TV (OLED55B3)",
-   "store": "Target",
-   "price": 714.99,
-   "was": 1299.99,
-   "notes": "Clearance price on Target.com, about 45% off. Older 2023 model.",
-   "at": 1798108785724,
-   "src": "Target.com",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/lg-55-34-class-4k-oled-uhd-tv-oled55b3/-/A-88752591"
-  },
-  {
-   "id": "web-target-rubbermaid-30pc-20261224",
-   "item": "Rubbermaid 30-Piece Easy Store Food Storage Container Set (Moss Green)",
-   "store": "Target",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "Half off on Target's clearance page; online stock can change quickly.",
-   "at": 1798108785724,
-   "src": "Target.com",
-   "srcUrl": "https://www.target.com/c/clearance/-/N-5q0ga",
-   "url": "https://www.target.com/p/rubbermaid-30pc-easy-store-food-storage-container-set-moss-green/-/A-1011280320"
   }
  ]
 }
