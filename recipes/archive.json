@@ -2,6 +2,494 @@
  "note": "Every weekly meal idea, kept after its sale week ends. The grocery refresh adds each week's meals here.",
  "recipes": [
   {
+   "id": "meal-chipotle-honey-lime-chicken-butternut-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Chipotle-honey lime chicken with cumin-roasted butternut squash",
+   "serves": 4,
+   "total": 7,
+   "cal": 510,
+   "protein": 56,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Fresh family-pack boneless chicken breasts",
+     "store": "Aldi",
+     "price": 1.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Butternut or spaghetti squash",
+     "store": "Aldi",
+     "price": 0.79,
+     "unit": "/lb"
+    },
+    {
+     "item": "2 limes"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "honey",
+    "chili powder",
+    "smoked paprika",
+    "ground cumin",
+    "garlic powder",
+    "dried oregano",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Peel, seed and cube 2\u00bd lb butternut squash. Toss on a sheet pan with 2 Tbsp olive oil, 1 tsp cumin, \u00bd tsp smoked paprika and \u00be tsp salt. Roast at 425\u00b0F for 25\u201330 minutes, stirring once, until browned at the edges.",
+    "Pound 2 lb chicken breasts to an even \u00be inch. Rub with 2 tsp chili powder, 1 tsp smoked paprika, 1 tsp garlic powder, 1 tsp oregano, 1 tsp salt and \u00bd tsp pepper.",
+    "Sear the chicken in 1 Tbsp oil in a large skillet over medium-high heat, 5\u20136 minutes per side, until it reaches 165\u00b0F. Move to a board to rest.",
+    "Off the heat, whisk 2 Tbsp honey, the zest and juice of 1 lime and 2 Tbsp water into the skillet drippings. Slice the chicken, spoon the glaze over it and serve with the squash and lime wedges."
+   ]
+  },
+  {
+   "id": "meal-smoky-beef-black-bean-tacos-avocado-crema-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky beef & black bean tacos with avocado-lime crema",
+   "serves": 5,
+   "total": 15,
+   "cal": 760,
+   "protein": 34,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "80% lean ground beef",
+     "store": "ShopRite",
+     "price": 3.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Goya black or red kidney beans, 15.5 oz",
+     "store": "Acme",
+     "price": 1.0
+    },
+    {
+     "item": "Mission soft flour tortillas, 17.5 oz",
+     "store": "Acme",
+     "price": 2.99
+    },
+    {
+     "item": "Signature Select avocados, 5 ct bag",
+     "store": "Acme",
+     "price": 1.99
+    },
+    {
+     "item": "Tillamook chunk, shredded or sliced cheese, 6\u20138 oz",
+     "store": "Acme",
+     "price": 3.0
+    },
+    {
+     "item": "Crystal hot sauce, 6 oz",
+     "store": "Acme",
+     "price": 0.79
+    },
+    {
+     "item": "8 oz sour cream"
+    },
+    {
+     "item": "1 lime"
+    },
+    {
+     "item": "cilantro (optional)"
+    }
+   ],
+   "pantry": [
+    "onion",
+    "garlic",
+    "chili powder",
+    "ground cumin",
+    "smoked paprika",
+    "dried oregano",
+    "tomato paste",
+    "salt"
+   ],
+   "steps": [
+    "Brown 1 lb ground beef with 1 diced onion in a skillet over medium-high heat, breaking it up, 7\u20138 minutes until no pink remains (160\u00b0F). Spoon off extra fat.",
+    "Stir in 3 minced garlic cloves, 1 Tbsp chili powder, 2 tsp cumin, 1 tsp smoked paprika, 1 tsp oregano and 1 Tbsp tomato paste; cook 1 minute. Add 1 drained can black beans, \u2153 cup water, \u00be tsp salt and a few dashes of hot sauce; simmer 5 minutes until saucy.",
+    "Mash 2 avocados with \u00bc cup sour cream, the juice of 1 lime and a pinch of salt for the crema.",
+    "Warm 10 flour tortillas in a dry skillet. Fill with the beef and beans, 3 oz shredded cheese, the avocado crema, more hot sauce and cilantro."
+   ]
+  },
+  {
+   "id": "meal-sesame-ginger-pork-tenderloin-broccoli-rice-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sesame-ginger glazed pork tenderloin with garlicky broccoli & rice",
+   "serves": 4,
+   "total": 10,
+   "cal": 620,
+   "protein": 56,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Whole pork tenderloin",
+     "store": "Acme",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Organic broccoli",
+     "store": "ShopRite",
+     "price": 1.99
+    },
+    {
+     "item": "Ben\u2019s Original family-size Ready Rice, basmati or jasmine, 17.3 oz",
+     "store": "Aldi",
+     "price": 3.98
+    },
+    {
+     "item": "green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "honey",
+    "sesame oil",
+    "rice vinegar",
+    "garlic",
+    "ground ginger or fresh ginger",
+    "red pepper flakes",
+    "vegetable oil"
+   ],
+   "steps": [
+    "Whisk 3 Tbsp soy sauce, 2 Tbsp honey, 1 Tbsp rice vinegar, 2 tsp sesame oil, 3 minced garlic cloves, 1 tsp ground ginger (or 1 Tbsp grated fresh) and a pinch of red pepper flakes. Pour half over 2 lb pork tenderloin and marinate 20 minutes.",
+    "Sear the tenderloin in 1 Tbsp oil in an oven-safe skillet over medium-high heat until browned on all sides, about 6 minutes. Roast at 425\u00b0F for 12\u201315 minutes until it reaches 145\u00b0F, brushing with the remaining sauce in the last 5 minutes. Rest 5 minutes.",
+    "Meanwhile cut the broccoli into florets and stir-fry in 1 tsp oil with 2 sliced garlic cloves for 4\u20135 minutes, adding 2 Tbsp water to steam. Finish with a splash of soy sauce and sesame oil.",
+    "Heat the ready rice as the package directs. Slice the pork, drizzle with the pan juices and top with sliced green onions."
+   ]
+  },
+  {
+   "id": "meal-porchetta-pork-loin-roast-potatoes-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Porchetta-style garlic-herb pork loin with crispy roasted potatoes",
+   "serves": 6,
+   "total": 10,
+   "cal": 540,
+   "protein": 53,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Boneless pork loin roast",
+     "store": "Acme",
+     "price": 1.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Bite-size yellow potatoes, 24 oz bag",
+     "store": "Aldi",
+     "price": 2.49
+    },
+    {
+     "item": "Signature Select lemons, 2 lb bag",
+     "store": "Acme",
+     "price": 3.99
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "garlic",
+    "fennel seed (optional)",
+    "dried rosemary",
+    "dried thyme",
+    "red pepper flakes",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Mash 6 garlic cloves with 2 Tbsp olive oil, the zest of 1 lemon, 2 tsp dried rosemary, 1 tsp thyme, 1 tsp crushed fennel seed, \u00bd tsp red pepper flakes, 2 tsp salt and 1 tsp pepper. Rub all over a 3 lb boneless pork loin (overnight in the fridge is even better).",
+    "Toss 3 lb bite-size potatoes (two 24 oz bags) with 2 Tbsp olive oil, \u00be tsp salt and \u00bd tsp rosemary and spread around the pork in a roasting pan.",
+    "Roast at 425\u00b0F for 20 minutes, then lower to 375\u00b0F and roast 35\u201345 minutes more, stirring the potatoes once, until the pork reaches 145\u00b0F. Rest 10 minutes.",
+    "Slice the pork thin, squeeze the lemon over the meat and potatoes and spoon the pan juices on top."
+   ]
+  },
+  {
+   "id": "meal-lemon-garlic-shrimp-scampi-linguine-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Lemony garlic-butter shrimp scampi linguine",
+   "serves": 4,
+   "total": 14,
+   "cal": 730,
+   "protein": 50,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Extra-large raw shrimp, 26\u201330 ct",
+     "store": "Acme",
+     "price": 4.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Preferred Selection bronze-cut spaghetti or linguine, 16 oz",
+     "store": "Lidl",
+     "price": 1.49
+    },
+    {
+     "item": "Signature Select lemons, 2 lb bag",
+     "store": "Acme",
+     "price": 3.99
+    },
+    {
+     "item": "parsley"
+    }
+   ],
+   "pantry": [
+    "butter",
+    "olive oil",
+    "garlic",
+    "red pepper flakes",
+    "chicken broth or bouillon",
+    "grated Parmesan",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Cook 1 lb linguine in well-salted water until al dente; save 1 cup pasta water and drain.",
+    "Meanwhile peel 1\u00bd lb shrimp, pat dry and season with \u00bd tsp salt and \u00bc tsp pepper. Sear in 2 Tbsp olive oil in a large skillet over medium-high heat, 1\u20132 minutes per side, until pink and opaque (145\u00b0F). Move to a plate.",
+    "Lower the heat to medium. Add 3 Tbsp butter, 6 sliced garlic cloves and \u00bd tsp red pepper flakes; cook 1 minute. Add \u00bd cup broth, the zest of 1 lemon and the juice of 2 lemons; simmer 2 minutes.",
+    "Toss in the pasta, the shrimp, 1 more Tbsp butter and splashes of pasta water until glossy. Finish with \u00bc cup Parmesan and chopped parsley."
+   ]
+  },
+  {
+   "id": "meal-pierogies-caramelized-onions-garlic-veg-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Buttery pierogies with caramelized onions, garlicky veggies & dill sour cream (meatless)",
+   "serves": 4,
+   "total": 10,
+   "cal": 620,
+   "protein": 14,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Mrs. T\u2019s pierogies",
+     "store": "ShopRite",
+     "price": 2.0
+    },
+    {
+     "item": "Birds Eye Steamfresh cut vegetables",
+     "store": "ShopRite",
+     "price": 0.99
+    },
+    {
+     "item": "Friendly Farms sour cream, 16 oz",
+     "store": "Aldi",
+     "price": 1.75
+    },
+    {
+     "item": "Yellow onions, 3 lb, or russet potatoes, 5 lb",
+     "store": "Food Lion",
+     "price": 1.99
+    }
+   ],
+   "pantry": [
+    "butter",
+    "vegetable oil",
+    "brown sugar",
+    "garlic powder",
+    "dried dill",
+    "smoked paprika",
+    "apple cider vinegar",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Slice 2 large onions and cook in 1 Tbsp butter and 1 Tbsp oil over medium-low heat, stirring now and then, 20\u201325 minutes until deep golden. Add 1 tsp brown sugar, \u00bd tsp salt and 1 tsp cider vinegar in the last 5 minutes.",
+    "Meanwhile boil 2 boxes of pierogies for 3\u20134 minutes, until they float; drain.",
+    "Push the onions aside, add 2 Tbsp butter and pan-fry the pierogies 2\u20133 minutes per side until crisp, dusting with \u00bd tsp smoked paprika and \u00bd tsp garlic powder.",
+    "Steam 2 bags of Steamfresh vegetables and toss with a pat of butter, garlic powder and pepper. Stir \u00bd cup sour cream with 1 tsp dried dill and a pinch of salt, and serve everything piled with the onions."
+   ]
+  },
+  {
+   "id": "meal-honey-mustard-thyme-drumsticks-glazed-carrots-dec27",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Crispy honey-mustard thyme drumsticks with brown-butter glazed carrots",
+   "serves": 4,
+   "total": 6,
+   "cal": 630,
+   "protein": 47,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Butcher\u2019s Specialty chicken drumsticks",
+     "store": "Lidl",
+     "price": 1.29,
+     "unit": "/lb"
+    },
+    {
+     "item": "Baby peeled carrots, 16 oz bag",
+     "store": "Aldi",
+     "price": 0.89
+    }
+   ],
+   "pantry": [
+    "Dijon or yellow mustard",
+    "honey",
+    "butter",
+    "olive oil",
+    "dried thyme",
+    "garlic powder",
+    "smoked paprika",
+    "apple cider vinegar",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Pat 3 lb drumsticks dry and toss with 1 Tbsp olive oil, 1 tsp each garlic powder, smoked paprika and thyme, 1\u00bc tsp salt and \u00bd tsp pepper. Roast on a rack or sheet pan at 425\u00b0F for 35 minutes.",
+    "Whisk 3 Tbsp mustard, 3 Tbsp honey, 1 tsp cider vinegar and \u00bd tsp thyme. Brush over the drumsticks and roast 8\u201310 minutes more, until sticky and 165\u00b0F.",
+    "Meanwhile cook 2 Tbsp butter in a skillet over medium heat until nutty and brown. Add 2 lb baby carrots, \u00bc cup water and \u00bd tsp salt; cover and cook 6 minutes, then uncover and cook 5\u20136 minutes more until tender and glazed. Finish with a drizzle of honey and pepper."
+   ]
+  },
+  {
+   "id": "meal-chimichurri-london-broil-sweet-potato-fries-dec30b",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Garlicky chimichurri London broil with crispy sweet potato fries",
+   "serves": 4,
+   "total": 17,
+   "cal": 590,
+   "protein": 52,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Boneless beef top round London broil",
+     "store": "Lidl",
+     "price": 5.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Frozen sweet potato fries, 20 oz",
+     "store": "Lidl",
+     "price": 3.15
+    },
+    {
+     "item": "1 bunch parsley"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "red wine vinegar",
+    "garlic",
+    "dried oregano",
+    "red pepper flakes",
+    "soy sauce",
+    "smoked paprika",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Make chimichurri: stir 1 cup finely chopped parsley, 4 minced garlic cloves, \u2153 cup olive oil, 3 Tbsp red wine vinegar, 1 tsp oregano, \u00bd tsp red pepper flakes and \u00bd tsp salt.",
+    "Rub a 2 lb London broil with 1 Tbsp soy sauce, 1 tsp smoked paprika and pepper; spoon 3 Tbsp of the chimichurri over it and let sit 30 minutes (or overnight).",
+    "Bake the sweet potato fries on a sheet pan at 425\u00b0F per the bag, about 20 minutes.",
+    "Broil the steak 4 inches from the heat 6\u20138 minutes per side until 135\u00b0F for medium-rare or 145\u00b0F for medium. Rest 10 minutes, slice thinly across the grain and serve with the remaining chimichurri and the fries."
+   ]
+  },
+  {
+   "id": "meal-smoky-cumin-pork-tenderloin-cauliflower-chickpeas-dec30b",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Smoky cumin pork tenderloin with roasted cauliflower, crispy chickpeas & lemon yogurt",
+   "serves": 4,
+   "total": 10,
+   "cal": 530,
+   "protein": 58,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Smithfield fresh pork tenderloin, twin pack",
+     "store": "Lidl",
+     "price": 2.49,
+     "unit": "/lb"
+    },
+    {
+     "item": "Cauliflower",
+     "store": "Lidl",
+     "price": 2.49
+    },
+    {
+     "item": "Organic garbanzo beans, 15.5 oz can",
+     "store": "Lidl",
+     "price": 0.79
+    },
+    {
+     "item": "1 lemon"
+    },
+    {
+     "item": "\u00bd cup plain yogurt"
+    }
+   ],
+   "pantry": [
+    "olive oil",
+    "smoked paprika",
+    "ground cumin",
+    "garlic powder",
+    "dried oregano",
+    "honey",
+    "salt",
+    "black pepper"
+   ],
+   "steps": [
+    "Mix 2 tsp smoked paprika, 2 tsp cumin, 1 tsp garlic powder, 1 tsp oregano, 1\u00bd tsp salt and \u00bd tsp pepper. Rub half over 2 lb pork tenderloin with 1 tsp honey.",
+    "Toss 1 head cauliflower florets and 1 drained, dried can chickpeas with 2 Tbsp olive oil and the rest of the spice mix. Spread on a sheet pan.",
+    "Sear the pork in 1 Tbsp oil over medium-high heat until browned, then set it on the pan with the vegetables. Roast at 425\u00b0F for 18\u201322 minutes, until the pork reaches 145\u00b0F and the chickpeas are crisp. Rest the pork 5 minutes.",
+    "Stir \u00bd cup yogurt with the zest and juice of \u00bd lemon, a pinch of salt and a pinch of garlic powder. Slice the pork and serve over the cauliflower and chickpeas with the lemon yogurt and remaining lemon wedges."
+   ]
+  },
+  {
+   "id": "meal-honey-soy-garlic-wings-jasmine-rice-cucumbers-dec30b",
+   "kind": "meal",
+   "type": "Dinner",
+   "name": "Sticky honey-soy garlic wings with jasmine rice & smashed sesame cucumbers",
+   "serves": 4,
+   "total": 12,
+   "cal": 760,
+   "protein": 37,
+   "week": "2026-12-27",
+   "ingredients": [
+    {
+     "item": "Butcher\u2019s Specialty antibiotic-free party wings",
+     "store": "Lidl",
+     "price": 2.99,
+     "unit": "/lb"
+    },
+    {
+     "item": "Organic jasmine rice, 30 oz",
+     "store": "Lidl",
+     "price": 3.99
+    },
+    {
+     "item": "2 cucumbers"
+    },
+    {
+     "item": "green onions"
+    }
+   ],
+   "pantry": [
+    "soy sauce",
+    "honey",
+    "garlic",
+    "butter",
+    "rice vinegar",
+    "sesame oil",
+    "red pepper flakes",
+    "baking powder",
+    "salt"
+   ],
+   "steps": [
+    "Pat 2\u00bd lb party wings very dry and toss with 2 tsp baking powder and 1 tsp salt. Bake on a rack over a sheet pan at 425\u00b0F for 45\u201350 minutes, flipping once, until crisp and 165\u00b0F.",
+    "Cook 1\u00bd cups jasmine rice with 2\u00bc cups water: boil, cover and simmer on low 15 minutes, then rest 10 minutes.",
+    "Smash 2 cucumbers with a rolling pin, cut into chunks and toss with 1 Tbsp rice vinegar, 1 tsp sesame oil, \u00bd tsp salt and a pinch of red pepper flakes.",
+    "In a large skillet, simmer \u00bc cup honey, 3 Tbsp soy sauce, 2 Tbsp butter and 4 minced garlic cloves 2\u20133 minutes until syrupy. Toss in the hot wings and top with sliced green onions."
+   ]
+  },
+  {
    "id": "meal-lemon-oregano-drumsticks-smashed-potatoes-dec23w",
    "kind": "meal",
    "type": "Dinner",
