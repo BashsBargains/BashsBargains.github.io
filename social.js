@@ -49,6 +49,9 @@
     var follow=document.createElement("div");follow.className="row";box.appendChild(follow);
     SOCIAL.forEach(function(s){link(follow,s[0],s[1])});
 
+    var visits=document.createElement("p");visits.className="ok";visits.id="bb-visits";box.appendChild(visits);
+    if(window.fetch)fetch("https://abacus.jasoncameron.dev/hit/bashsbargains/visits").then(function(r){return r.json()}).then(function(d){if(d&&typeof d.value==="number")visits.textContent="\uD83D\uDC40 "+d.value.toLocaleString("en-US")+" visits and counting \u2014 thanks for stopping by!"}).catch(function(){});
+
     if(foot)wrap.insertBefore(box,foot);else wrap.appendChild(box);
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
