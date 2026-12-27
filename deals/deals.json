@@ -1,6 +1,19 @@
 {
- "updated": 1798367849854,
+ "updated": 1798367933935,
  "deals": [
+  {
+   "id": "web-lg-range-bestbuy-dotd-20261227",
+   "item": "LG 30\" 6.3 Cu. Ft. Freestanding Electric Convection Smart Range w/ Air Fry (Stainless)",
+   "store": "Best Buy",
+   "price": 599.99,
+   "was": 999.99,
+   "notes": "Best Buy Deal of the Day, $400 off; ends tonight.",
+   "at": 1798367933935,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/lg-30-in-wide-6-3-cu-ft-freestanding-electric-convection-smart-range-with-4-elements-air-fry-and-wideview-window-stainless-steel/J7G5658SVV/sku/6670413",
+   "expires": 1798437233935
+  },
   {
    "id": "web-campbells-cream-chicken-226oz-20261226",
    "item": "Campbell's Condensed Cream of Chicken Soup, 22.6 oz Family Size",
