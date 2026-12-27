@@ -1,6 +1,273 @@
 {
- "updated": 1798284420295,
+ "updated": 1798370803798,
  "offers": [
+  {
+   "id": "woot-dell-latitude-5440-20261226",
+   "title": "Dell Latitude 5440 14\" Laptop (i7-1365U, 32GB RAM, 256GB SSD)",
+   "price": 569.99,
+   "was": 2499.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/dell-latitude-5440-14-i7-1365u-32gb-256gb-laptop",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Grade A refurbished. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-orbi-960-3pk-20261226",
+   "title": "Netgear Orbi 960 AXE11000 Quad-Band Wi-Fi 6E Mesh System (3-Pack)",
+   "price": 499.99,
+   "was": 1499.99,
+   "cond": "Refurbished",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://computers.woot.com/offers/netgear-orbi-960-axe11000-quad-band-3z",
+   "start": "2026-12-26T10:40:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-laresar-robot-vac-20261226",
+   "title": "Laresar Robot Vacuum & Mop Combo with 3.5L Self-Emptying Station",
+   "price": 99.99,
+   "was": 355.03,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://sellout.woot.com/offers/laresar-robot-vacuum-and-mop-combo-4",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-meridian-vanity-mirror-20261226",
+   "title": "Meridian Hollywood Chrome Lighted Vanity Mirror",
+   "price": 199.99,
+   "was": 662.5,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen",
+    "Beauty"
+   ],
+   "url": "https://sellout.woot.com/offers/meridian-hollywood-lighted-mirror",
+   "start": "2026-12-26T10:40:00-05:00",
+   "end": "2026-12-29T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-sky-blue-rug-9x12-20261226",
+   "title": "Traditional Sky Blue Area Rug (9x12 ft)",
+   "price": 119.99,
+   "was": 450,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/traditional-area-rug-93x12-sky-blue-1",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-olee-bed-frame-20261226",
+   "title": "Olee Sleep 18\" Heavy Duty Steel Platform Bed Frame",
+   "price": 44.99,
+   "was": 138.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/olee-sleep-18-steel-slat-bed-frame-1",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-lakumu-fairy-lights-20261226",
+   "title": "Lakumu Battery-Operated Waterproof Fairy Lights with Remote & Timer",
+   "price": 10.99,
+   "was": 59.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen",
+    "Holiday"
+   ],
+   "url": "https://tools.woot.com/offers/lakumu-fairy-lights-battery-operated-with-timer-remote-7",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-43pc-screwdriver-set-20261226",
+   "title": "43-Piece Screwdriver Set",
+   "price": 29.99,
+   "was": 99.99,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://tools.woot.com/offers/generic-43pc-screw-driver-set-14",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-1947kitchen-splash-guard-20261226",
+   "title": "1947KITCHEN Kitchen Sink Faucet Splash Guard",
+   "price": 12.99,
+   "was": 49.99,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://home.woot.com/offers/kitchen-sink-faucet-splash-guard-9",
+   "start": "2026-12-26T10:40:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-26-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-refurb-sharkninja-20261227",
+   "title": "Woot Refurb SharkNinja Sale (vacuums, steam mop, fans from $64)",
+   "price": 64,
+   "was": 0,
+   "cond": "Refurbished",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Refurb-Shark-Ninja-Deals-at-Woot-for-From-64-free-shipping-w-Prime/22542131.html",
+   "start": "2026-12-27T04:26:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Refurb-Shark-Ninja-Deals-at-Woot-for-From-64-free-shipping-w-Prime/22542131.html",
+   "notes": "Factory reconditioned. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-sharkninja-scratch-dent-20261227",
+   "title": "Woot SharkNinja Scratch & Dent Sale (from $55)",
+   "price": 55,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Shark-Ninja-Scratch-Dent-Deals-at-Woot-for-From-55-free-shipping-w-Prime/22542139.html",
+   "start": "2026-12-27T04:36:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Shark-Ninja-Scratch-Dent-Deals-at-Woot-for-From-55-free-shipping-w-Prime/22542139.html",
+   "notes": "Scratch & dent units, e.g. Shark UV580 DuoClean stick vac from $55, Ninja Luxe Café espresso machine $199. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-sporting-goods-sale-20261227",
+   "title": "Woot Sporting Goods Sale (up to 80% off)",
+   "price": 40,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/Sporting-Goods-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542151.html",
+   "start": "2026-12-27T04:51:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Sporting-Goods-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542151.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-wilson-blaze-pro-paddle-20261227",
+   "title": "Wilson Blaze Pro 13mm Pickleball Paddle",
+   "price": 40,
+   "was": 199,
+   "cond": "",
+   "cats": [
+    "Sports & Outdoors"
+   ],
+   "url": "https://www.dealnews.com/Sporting-Goods-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542151.html",
+   "start": "2026-12-27T04:51:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Sporting-Goods-Deals-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542151.html",
+   "notes": "Part of the Sporting Goods sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-top-kitchen-sale-20261227",
+   "title": "Woot Top Kitchen Sale (up to 80% off: HexClad, Vitamix, KitchenAid)",
+   "price": 8,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Top-Kitchen-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542130.html",
+   "start": "2026-12-27T04:25:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Top-Kitchen-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542130.html",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-anova-mini-sous-vide-20261227",
+   "title": "Anova Mini Culinary Sous Vide Cooker",
+   "price": 19,
+   "was": 100,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Top-Kitchen-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542130.html",
+   "start": "2026-12-27T04:25:00-05:00",
+   "end": "2027-01-02T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Top-Kitchen-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22542130.html",
+   "notes": "Part of the Top Kitchen sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-personal-care-58-20261227",
+   "title": "Woot Personal Care Sale (up to 58% off, from $1)",
+   "price": 1,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Beauty"
+   ],
+   "url": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-58-off-free-shipping-w-Prime/22542152.html",
+   "start": "2026-12-27T04:57:00-05:00",
+   "end": "2026-12-27T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-58-off-free-shipping-w-Prime/22542152.html",
+   "notes": "Ends today. Olay, Old Spice, Aveeno, Colgate and more. Free shipping with Prime, otherwise $6."
+  },
   {
    "id": "woot-ugg-hunter-boots-sale-20261225",
    "title": "Woot UGG, Hunter & More Boots Sale (up to 76% off)",
@@ -70,38 +337,6 @@
    "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
-   "id": "woot-samsung-g90xf-3d-20261222",
-   "title": "Samsung 27\" Odyssey 3D G90XF 4K Gaming Monitor",
-   "price": 897.99,
-   "was": 1699.99,
-   "cond": "New",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://computers.woot.com/offers/new-samsung-27-3d-4k-uhd-odyssey-gaming-monitor-8",
-   "start": "2026-12-22T10:25:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-samsung-g55c-20261222",
-   "title": "Samsung Odyssey G55C Curved Gaming Monitor",
-   "price": 199.99,
-   "was": 349.99,
-   "cond": "New",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://computers.woot.com/offers/new-samsung-curved-odyssey-monitor-4",
-   "start": "2026-12-22T10:25:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-pelsee-s3-ultra-20261222",
    "title": "Pelsee S3 Ultra 4K + 2.5K Front & Rear Dash Cam",
    "price": 200.99,
@@ -113,38 +348,6 @@
    "url": "https://tools.woot.com/offers/pelsee-s3-ultra-4k2-5k-dash-cam",
    "start": "2026-12-22T10:25:00-05:00",
    "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-apple-sport-band-40-20261222",
-   "title": "Apple Watch Sport Band, 40mm (MTPH2AM/A)",
-   "price": 14.99,
-   "was": 49,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://computers.woot.com/offers/apple-watch-sport-band-40mm-10",
-   "start": "2026-12-22T10:25:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-apple-usbc-vga-20261222",
-   "title": "Apple USB-C VGA Multiport Adapter",
-   "price": 14.99,
-   "was": 49,
-   "cond": "",
-   "cats": [
-    "Computers"
-   ],
-   "url": "https://computers.woot.com/offers/apple-usb-c-vga-multiport-adapter-18",
-   "start": "2026-12-22T10:25:00-05:00",
    "soldout": false,
    "src": "Koupon",
    "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
@@ -511,40 +714,6 @@
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/Computers-Clearance-Corner-Sale-at-Woot-Up-to-69-off-free-shipping-w-Prime/22529905.html",
    "notes": "Example: Masterliquid CPU cooler $37 (list $118). Free shipping with Prime."
-  },
-  {
-   "id": "woot-home-refresh-20261222",
-   "title": "Woot Home Refresh Sale (up to 63% off)",
-   "price": 11,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Home-Refresh-Sale-at-Woot-Up-to-63-off-free-shipping-w-Prime/22529857.html",
-   "start": "2026-12-22T06:35:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Home-Refresh-Sale-at-Woot-Up-to-63-off-free-shipping-w-Prime/22529857.html",
-   "notes": "Seekoo vacuum storage bags $11 (list $40). Free shipping with Prime."
-  },
-  {
-   "id": "woot-niqooia-hybrid-queen-20261222",
-   "title": "Niqooia Hybrid Queen Mattress",
-   "price": 159,
-   "was": 300,
-   "cond": "",
-   "cats": [
-    "Home & Kitchen"
-   ],
-   "url": "https://www.dealnews.com/Home-Refresh-Sale-at-Woot-Up-to-63-off-free-shipping-w-Prime/22529857.html",
-   "start": "2026-12-22T06:35:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Home-Refresh-Sale-at-Woot-Up-to-63-off-free-shipping-w-Prime/22529857.html",
-   "notes": "Part of the Home Refresh sale. Free shipping with Prime."
   },
   {
    "id": "woot-tactical-equipment-20261222",
@@ -925,23 +1094,6 @@
    "notes": "Part of the Tools & Auto sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-toymania-20261221",
-   "title": "Woot Toymania Clearance (up to 72% off + extra 20% off)",
-   "price": 6.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Toys & Games"
-   ],
-   "url": "https://www.dealnews.com/Woot-Toymania-Clearance-Up-to-72-off-extra-20-off-free-shipping-w-Prime/22519101.html",
-   "start": "2026-12-19T04:23:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Toymania-Clearance-Up-to-72-off-extra-20-off-free-shipping-w-Prime/22519101.html",
-   "notes": "Code PLAY takes an extra 20% off; $6.99 starting price is before the code. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-couch-cushions-20261221",
    "title": "Woot Under the Couch Cushions Clearance (up to 72% off)",
    "price": 0,
@@ -1076,40 +1228,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html",
    "notes": "Part of the Little One sale. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-multipack-apparel-20261220",
-   "title": "Woot Multi-Pack Apparel Finds (from $5.99)",
-   "price": 5.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://dealnews.com/Multi-Pack-Apparel-Finds-at-Woot-for-From-5-99-free-shipping-w-Prime/22522390.html",
-   "start": "2026-12-20T05:24:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/Multi-Pack-Apparel-Finds-at-Woot-for-From-5-99-free-shipping-w-Prime/22522390.html",
-   "notes": "Includes a 6-pack of men's fleece joggers with zip pockets for $32.99. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-shoe-sale-20261220",
-   "title": "Woot Shoe Good to Be True Sale (up to 70% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://www.dealnews.com/Woot-Shoe-Good-to-Be-True-Sale-Up-to-70-off-free-shipping-w-Prime/22522360.html",
-   "start": "2026-12-20T04:54:00-05:00",
-   "end": "2026-12-26T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Shoe-Good-to-Be-True-Sale-Up-to-70-off-free-shipping-w-Prime/22522360.html",
-   "notes": "Men's, women's, kids' and unisex shoes sorted by size. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-personal-care-sale-20261218",
