@@ -1,6 +1,159 @@
 {
- "updated": 1798370803798,
+ "updated": 1798457200784,
  "offers": [
+  {
+   "id": "woot-gadget-gauntlet-20261225",
+   "title": "Woot Gadget Gauntlet Clearance (up to 90% off)",
+   "price": 8.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Gadget-Gauntlet-Clearance-Sale-Up-to-90-off-free-shipping-w-Prime/22537711.html",
+   "start": "2026-12-25T09:13:00-05:00",
+   "end": "2027-01-03T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Gadget-Gauntlet-Clearance-Sale-Up-to-90-off-free-shipping-w-Prime/22537711.html",
+   "notes": "Earbuds, power banks, CarPlay adapters, security cameras and projectors; laptop sleeves from $8.99. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-cleer-arc5-20261225",
+   "title": "Cleer ARC 5 Open-Ear Wireless Earbuds",
+   "price": 159,
+   "was": 300,
+   "cond": "",
+   "cats": [
+    "Electronics"
+   ],
+   "url": "https://www.dealnews.com/Woot-Gadget-Gauntlet-Clearance-Sale-Up-to-90-off-free-shipping-w-Prime/22537711.html",
+   "start": "2026-12-25T09:13:00-05:00",
+   "end": "2027-01-03T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Gadget-Gauntlet-Clearance-Sale-Up-to-90-off-free-shipping-w-Prime/22537711.html",
+   "notes": "Part of the Gadget Gauntlet clearance. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-logitech-sale-20261223",
+   "title": "Logitech Keyboards, Mice & Webcams Sale at Woot (up to 67% off)",
+   "price": 10,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Logitech-Peripherals-Accessories-Deals-at-Woot-Up-to-67-off-free-shipping-w-Prime/22532599.html",
+   "start": "2026-12-23T06:21:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Logitech-Peripherals-Accessories-Deals-at-Woot-Up-to-67-off-free-shipping-w-Prime/22532599.html",
+   "notes": "Many items refurbished; check each listing. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-logitech-mk470-20261223",
+   "title": "Logitech MK470 Slim Wireless Keyboard & Mouse Combo",
+   "price": 25,
+   "was": 50,
+   "cond": "",
+   "cats": [
+    "Computers"
+   ],
+   "url": "https://www.dealnews.com/Logitech-Peripherals-Accessories-Deals-at-Woot-Up-to-67-off-free-shipping-w-Prime/22532599.html",
+   "start": "2026-12-23T06:21:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Logitech-Peripherals-Accessories-Deals-at-Woot-Up-to-67-off-free-shipping-w-Prime/22532599.html",
+   "notes": "Part of the Logitech sale; condition may vary by listing. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-santas-home-haul-20261225",
+   "title": "Woot Santa's Home Haul Sale (from $13)",
+   "price": 13,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Santas-Home-Haul-Sale-for-From-14-free-shipping-w-Prime/22537671.html",
+   "start": "2026-12-25T08:32:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Santas-Home-Haul-Sale-for-From-14-free-shipping-w-Prime/22537671.html",
+   "notes": "Air purifiers, humidifiers, mattresses, pre-lit trees from $53, LED bath mirrors from $100. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-aroeve-air-purifier-20261225",
+   "title": "AROEVE Bedroom Air Purifier",
+   "price": 66,
+   "was": 160,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Woot-Santas-Home-Haul-Sale-for-From-14-free-shipping-w-Prime/22537671.html",
+   "start": "2026-12-25T08:32:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Santas-Home-Haul-Sale-for-From-14-free-shipping-w-Prime/22537671.html",
+   "notes": "Part of Santa's Home Haul sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-home-environment-decor-20261224",
+   "title": "Woot Home Environment & Decor Sale (up to 62% off)",
+   "price": 11,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Home-Environment-Decor-Sale-at-Woot-Up-to-62-off-free-shipping-w-Prime/22535242.html",
+   "start": "2026-12-24T07:37:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Home-Environment-Decor-Sale-at-Woot-Up-to-62-off-free-shipping-w-Prime/22535242.html",
+   "notes": "Dehumidifiers $11 to $120, space heaters from $23, fans, mirrors and furniture. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-vewior-air-purifier-20261224",
+   "title": "VEWIOR Air Purifier",
+   "price": 45,
+   "was": 100,
+   "cond": "",
+   "cats": [
+    "Home & Kitchen"
+   ],
+   "url": "https://www.dealnews.com/Home-Environment-Decor-Sale-at-Woot-Up-to-62-off-free-shipping-w-Prime/22535242.html",
+   "start": "2026-12-24T07:37:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Home-Environment-Decor-Sale-at-Woot-Up-to-62-off-free-shipping-w-Prime/22535242.html",
+   "notes": "Part of the Home Environment & Decor sale. Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-garage-storage-sale-20261227",
+   "title": "Woot Garage & Home Storage Sale (up to 72% off)",
+   "price": 9,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Tools & Garden"
+   ],
+   "url": "https://www.dealnews.com/Garage-Home-Storage-Solutions-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22542150.html",
+   "start": "2026-12-27T04:48:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Garage-Home-Storage-Solutions-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22542150.html",
+   "notes": "Organizers from $9, 3,000-lb 5-tier garage shelving $80, truck tool boxes from $80. Free shipping with Prime, otherwise $6."
+  },
   {
    "id": "woot-dell-latitude-5440-20261226",
    "title": "Dell Latitude 5440 14\" Laptop (i7-1365U, 32GB RAM, 256GB SSD)",
@@ -252,23 +405,6 @@
    "notes": "Part of the Top Kitchen sale. Free shipping with Prime, otherwise $6."
   },
   {
-   "id": "woot-personal-care-58-20261227",
-   "title": "Woot Personal Care Sale (up to 58% off, from $1)",
-   "price": 1,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Beauty"
-   ],
-   "url": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-58-off-free-shipping-w-Prime/22542152.html",
-   "start": "2026-12-27T04:57:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Personal-Care-Sale-at-Woot-Up-to-58-off-free-shipping-w-Prime/22542152.html",
-   "notes": "Ends today. Olay, Old Spice, Aveeno, Colgate and more. Free shipping with Prime, otherwise $6."
-  },
-  {
    "id": "woot-ugg-hunter-boots-sale-20261225",
    "title": "Woot UGG, Hunter & More Boots Sale (up to 76% off)",
    "price": 29.99,
@@ -334,23 +470,6 @@
    "soldout": false,
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Bargain-Bin-Clearance-Sale-for-Deals-from-under-5-free-shipping-w-Prime/22532633.html",
-   "notes": "Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-pelsee-s3-ultra-20261222",
-   "title": "Pelsee S3 Ultra 4K + 2.5K Front & Rear Dash Cam",
-   "price": 200.99,
-   "was": 349.99,
-   "cond": "",
-   "cats": [
-    "Electronics"
-   ],
-   "url": "https://tools.woot.com/offers/pelsee-s3-ultra-4k2-5k-dash-cam",
-   "start": "2026-12-22T10:25:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "Koupon",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-22-2026",
    "notes": "Free shipping with Prime (otherwise $6)."
   },
   {
@@ -543,24 +662,6 @@
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/Outdoor-Apparel-Sale-at-Woot-Up-to-80-off-free-shipping-w-Prime/22532631.html",
    "notes": "Part of the Outdoor Apparel Sale. Free shipping with Prime (otherwise $6)."
-  },
-  {
-   "id": "woot-merrell-speed-strike-20261222",
-   "title": "Merrell Men's Speed Strike Hiking Shoes (sizes 9.5 & under)",
-   "price": 29.99,
-   "was": 100,
-   "cond": "",
-   "cats": [
-    "Clothing",
-    "Sports & Outdoors"
-   ],
-   "url": "https://www.dealnews.com/Merrell-Mens-Speed-Strike-Hiking-Shoes-9-5-under-for-30-free-shipping-w-Prime/22530163.html",
-   "start": "2026-12-22T11:09:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Merrell-Mens-Speed-Strike-Hiking-Shoes-9-5-under-for-30-free-shipping-w-Prime/22530163.html",
-   "notes": "Men's sizes 9.5 and under, various colors. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-luggage-travel-sale-20261223",
@@ -1024,74 +1125,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/Woot-Tools-Clearance-Corner-Sale-Up-to-77-off-free-shipping-w-Prime/22526080.html",
    "notes": "Part of the Tools Clearance Corner sale. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-bags-sunnies-20261221",
-   "title": "Woot Bags & Sunnies Sale (up to 79% off)",
-   "price": 15,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://dealtikka.com/woot-bags-sunnies-sale-up-to-79-off",
-   "start": "2026-12-21T06:00:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "Deal Tikka",
-   "srcUrl": "https://dealtikka.com/woot-bags-sunnies-sale-up-to-79-off",
-   "notes": "Baggallini bags from $15, Maui Jim sunglasses $160. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-baggallini-securtex-20261221",
-   "title": "Baggallini Securtex Anti-Theft Crossbody Bag",
-   "price": 30,
-   "was": 130,
-   "cond": "",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://dealtikka.com/woot-bags-sunnies-sale-up-to-79-off",
-   "start": "2026-12-21T06:00:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "Deal Tikka",
-   "srcUrl": "https://dealtikka.com/woot-bags-sunnies-sale-up-to-79-off",
-   "notes": "Part of the Bags & Sunnies sale. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-tools-auto-20261221",
-   "title": "Woot All Things Tools & Auto Sale (up to 72% off)",
-   "price": 0,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://www.dealnews.com/Woot-All-Things-Tools-Auto-Sale-Up-to-72-off-free-shipping-w-Prime/22522715.html",
-   "start": "2026-12-20T10:49:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-All-Things-Tools-Auto-Sale-Up-to-72-off-free-shipping-w-Prime/22522715.html",
-   "notes": "Jump starters from $33, ratchet straps from $20, snow brushes from $25. Free shipping with Prime, otherwise $6."
-  },
-  {
-   "id": "woot-astroai-s8-20261221",
-   "title": "AstroAI S8 Jump Starter with Air Compressor",
-   "price": 55,
-   "was": 135,
-   "cond": "",
-   "cats": [
-    "Tools & Garden"
-   ],
-   "url": "https://www.dealnews.com/Woot-All-Things-Tools-Auto-Sale-Up-to-72-off-free-shipping-w-Prime/22522715.html",
-   "start": "2026-12-20T10:49:00-05:00",
-   "end": "2026-12-27T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-All-Things-Tools-Auto-Sale-Up-to-72-off-free-shipping-w-Prime/22522715.html",
-   "notes": "Part of the Tools & Auto sale. Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-couch-cushions-20261221",
