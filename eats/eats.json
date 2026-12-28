@@ -1,5 +1,5 @@
 {
- "updated": 1798110278765,
+ "updated": 1798455471918,
  "deals": [
   {
    "id": "bww-bogo-boneless-thursday",
@@ -19,7 +19,7 @@
    "link": "https://www.buffalowildwings.com/bogo-days/",
    "linkText": "See Buffalo Wild Wings' BOGO days",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "papa-johns-papa-pairings-699",
@@ -37,7 +37,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "mcdonalds-5-mcchicken-meal-deal",
@@ -55,7 +55,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "mcdonalds-2-breakfast-sandwich-weekly-2026",
@@ -75,7 +75,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "popeyes-monday-free-wings",
@@ -97,7 +97,7 @@
    "official": false,
    "src": "Sporked",
    "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wendys-wed-nuggets",
@@ -132,7 +132,7 @@
    "link": "https://www.bertuccis.com/specials",
    "linkText": "See Bertucci's specials",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "outback-kids-eat-free",
@@ -151,7 +151,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "outback-walkabout-wednesday",
@@ -168,7 +168,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "outback-tuesday-tails",
@@ -185,29 +185,7 @@
    "link": "https://www.outback.com/offers/weekday-value",
    "linkText": "See Outback specials",
    "official": true,
-   "checked": "2026-12-24"
-  },
-  {
-   "id": "shake-shack-shack-sundays-2026",
-   "chain": "Shake Shack",
-   "cat": "Burgers",
-   "offer": "Free ShackBurger, chicken sandwich or 6 chicken bites with a $10+ order on Sundays",
-   "how": "Every Sunday through Dec 27. Pick one free item (ShackBurger, Chicken Shack, West Coast Chicken Sandwich or 6-piece chicken bites) when you have at least $10 of other food or drinks. Kiosk orders in the Shack, or pickup and delivery in the Shake Shack app or website. One per order, max $9.99 off. Not at drive-thrus, airports or stadiums, or on third-party delivery apps.",
-   "where": [
-    "In store",
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "SHACKSUNDAY",
-   "repeat": "Every Sunday",
-   "ends": "2026-12-27",
-   "link": "https://shakeshack.com/national-regional-offers",
-   "linkText": "See Shake Shack's offers",
-   "official": false,
-   "src": "Sporked",
-   "srcUrl": "https://sporked.com/article/every-fast-food-deal-this-week-11/",
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   {
    "id": "applebees-nfl-wing-ticket-2026",
@@ -226,7 +204,7 @@
    "link": "https://investors.dinebrands.com/news-releases/news-release-details/applebeesr-introduces-nfl-season-wing-ticket-free-boneless-wings",
    "linkText": "See Applebee's wing deal",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wendys-799-daves-single-combo",
@@ -282,7 +260,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "dunkin-6-meal-deal-fall-2026",
@@ -300,7 +278,7 @@
    "link": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "linkText": "See Dunkin's deal",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "lansdale-tavern-wings-lansdale",
@@ -629,26 +607,6 @@
    "srcDate": "Oct 2026"
   },
   {
-   "id": "pizza-hut-triple-treat-box-holiday-2026",
-   "chain": "Pizza Hut",
-   "cat": "Pizza",
-   "offer": "Holiday Triple Treat Box from $21.99",
-   "how": "Through Dec 27: two medium 1-topping pizzas, 5 breadsticks with marinara and 10 cinnamon sticks in a holiday box, starting at $21.99. Feeds about 4–6. Price varies by location; crust upgrades, extra toppings and swaps cost more, and delivery fees are extra.",
-   "where": [
-    "Pickup",
-    "Delivery",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Pick the Triple Treat Box on Pizza Hut's website or app, or ask for it in store.",
-   "start": "2026-11-09",
-   "ends": "2026-12-27",
-   "link": "https://www.pizzahut.com/c/content/triple-treat-box",
-   "linkText": "See Pizza Hut's Triple Treat Box",
-   "official": true,
-   "checked": "2026-12-24"
-  },
-  {
    "id": "chick-fil-a-cow-calendar-2027",
    "chain": "Chick-fil-A",
    "cat": "Chicken",
@@ -664,7 +622,7 @@
    "link": "https://www.chick-fil-a.com/cow-calendar",
    "linkText": "See the Cow Calendar",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "outback-aussie-3-course-2026",
@@ -680,7 +638,7 @@
    "link": "https://www.outback.com/offers/aussie-aussie-aussie-oi-oi-oi-3-course-meal",
    "linkText": "See Outback's 3-Course Meal",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "papa-johns-899-large-carryout",
@@ -697,7 +655,7 @@
    "link": "https://www.papajohns.com/specials/",
    "linkText": "See Papa John's specials",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wendys-frosty-key-tag-2027",
@@ -714,7 +672,7 @@
    "link": "https://www.wendys.com/adoption/frosty-key-tags",
    "linkText": "See Frosty Key Tags",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wendys-biggie-bag-delivery-2-off-2026",
@@ -733,7 +691,7 @@
    "link": "https://www.wendys.com/delivery",
    "linkText": "See Wendy's delivery",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "dominos-799-carryout-special",
@@ -752,46 +710,7 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/dominos-pizza-coupons-specials-2/",
-   "checked": "2026-12-24"
-  },
-  {
-   "id": "burger-king-winter-whopper-land-2026",
-   "chain": "Burger King",
-   "cat": "Burgers",
-   "offer": "Two chocolate chip cookies for $1 on Christmas Eve",
-   "how": "Thursday, Dec 24 only, the last of Burger King's holiday daily deals. Royal Perks members (free to join) can order two chocolate chip cookies for $1 in the BK app or website. One offer a day, participating locations.",
-   "where": [
-    "Pickup",
-    "App"
-   ],
-   "code": "",
-   "ask": "No code. Log in to Royal Perks in the BK app or website on the day.",
-   "start": "2026-12-22",
-   "ends": "2026-12-24",
-   "link": "https://www.bk.com/",
-   "linkText": "Go to Burger King",
-   "official": false,
-   "src": "The Krazy Coupon Lady",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-   "checked": "2026-12-24"
-  },
-  {
-   "id": "royal-farms-12-days-of-rofo-2026",
-   "chain": "Royal Farms",
-   "cat": "Breakfast",
-   "offer": "200 bonus ROFO points with a purchase on Christmas Eve",
-   "how": "Thursday, Dec 24 only, the last day of Royal Farms' 12 Days of ROFO. ROFO Rewards members (free to join) get 200 bonus points with a qualifying non-fuel purchase. Daily limits apply.",
-   "where": [
-    "In store"
-   ],
-   "code": "",
-   "ask": "No code. Use your ROFO Rewards account. To join, get the app or text ROFO to 43751.",
-   "start": "2026-12-13",
-   "ends": "2026-12-24",
-   "link": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/",
-   "linkText": "See Royal Farms' 12 Days",
-   "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wingstop-30-for-30-thu-sun-2026",
@@ -813,7 +732,7 @@
    "official": false,
    "src": "Eat Drink Deals",
    "srcUrl": "https://www.eatdrinkdeals.com/wingstop-coupons-specials/",
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "subway-bogo50-happy-hour-2026",
@@ -833,7 +752,7 @@
    "official": false,
    "src": "The Krazy Coupon Lady",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/food-deals-near-me",
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "wendys-999-daves-double-combo",
@@ -869,7 +788,7 @@
    "link": "https://www.mcdonalds.com/us/en-us/deals.html",
    "linkText": "See McDonald's deals",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "red-robin-big-yummm-999",
@@ -885,23 +804,7 @@
    "link": "https://www.redrobin.com/deals-and-promos",
    "linkText": "See Red Robin's deals",
    "official": true,
-   "checked": "2026-12-24"
-  },
-  {
-   "id": "applebees-gift-card-bonus-2026",
-   "chain": "Applebee's",
-   "cat": "Gift cards",
-   "offer": "Two free $10 bonus cards with $50 in gift cards online",
-   "how": "Dec 22 to 26 only, on applebees.com. Buy $50 in Applebee's gift cards online and get two $10 digital bonus cards. You can't use a bonus card the day it's issued, and they expire Feb 28, 2027.",
-   "where": [],
-   "code": "",
-   "ask": "No code. The bonus comes with your $50 gift card purchase on applebees.com.",
-   "start": "2026-12-22",
-   "ends": "2026-12-26",
-   "link": "https://www.applebees.com/en/gift-cards/holiday",
-   "linkText": "See Applebee's gift cards",
-   "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "panera-gift-card-bonus-2026",
@@ -919,7 +822,7 @@
    "link": "https://www.panerabread.com/en-us/gift-cards.html",
    "linkText": "See Panera's gift cards",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "bertuccis-gift-card-bonus-2026",
@@ -937,7 +840,7 @@
    "link": "https://www.bertuccis.com/gift-cards/",
    "linkText": "See Bertucci's gift cards",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "taco-bell-venmo-free-quesarito-2026",
@@ -956,7 +859,7 @@
    "link": "https://www.tacobell.com/",
    "linkText": "Go to Taco Bell",
    "official": true,
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   {
    "id": "taco-bell-free-nacho-fries-challenge-2026",
@@ -976,14 +879,123 @@
    "linkText": "Go to Taco Bell",
    "official": true,
    "checked": "2026-12-24"
+  },
+  {
+   "id": "shake-shack-bogo-shackburger-ourtreat-2026",
+   "chain": "Shake Shack",
+   "cat": "Burgers",
+   "offer": "Buy one ShackBurger, get one free",
+   "how": "Order a single ShackBurger and enter code OURTREAT to get a second one free. Works in the Shake Shack app, on shakeshack.com and at in-shack kiosks. Through December 31. Participating Shacks.",
+   "where": [
+    "Pickup",
+    "App",
+    "In store"
+   ],
+   "code": "OURTREAT",
+   "start": "2026-12-01",
+   "ends": "2026-12-31",
+   "link": "https://shakeshack.com/",
+   "linkText": "Order from Shake Shack",
+   "official": false,
+   "src": "QSR Magazine",
+   "srcUrl": "https://www.qsrmagazine.com/news/shake-shack-offers-buy-one-get-one-free-shackburgers-through-december-31/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "red-robin-kids-eat-free-wednesday",
+   "chain": "Red Robin",
+   "cat": "Family",
+   "offer": "Kids eat free on Wednesdays",
+   "how": "Every Wednesday, all day. Kids under 11 get a free Kids Meal with each adult entrée purchased. Dine-in only, participating restaurants.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for Kids Eat Free Wednesday.",
+   "repeat": "Every Wednesday",
+   "link": "https://www.redrobin.com/deals-and-promos",
+   "linkText": "See Red Robin deals",
+   "official": true,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "dunkin-free-munchkins-jan-2027",
+   "chain": "Dunkin'",
+   "cat": "Breakfast",
+   "offer": "Free 3-count Munchkins for Rewards members",
+   "how": "January 8–14. Dunkin' Rewards members get a free 3-count of Munchkins donut holes. Order ahead in the Dunkin' app or scan your Rewards ID at checkout. One per member; can't be combined with other offers. Participating stores.",
+   "where": [
+    "In store",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Scan your Dunkin' Rewards ID or order ahead in the app.",
+   "start": "2027-01-08",
+   "ends": "2027-01-14",
+   "link": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
+   "linkText": "See Dunkin's January offers",
+   "official": true,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "wawa-value-menu-jan-2027",
+   "chain": "Wawa",
+   "cat": "Breakfast",
+   "offer": "New value menu: $2 sausage biscuit, $4 smoothie, $5 Italian Shorti",
+   "how": "Starting January 4, Wawa is launching a value menu with a $2 sausage biscuit sandwich, a $4 strawberry banana smoothie and a $5 Italian Shorti hoagie. Items will rotate during the year. Reported by local news; check your store for prices.",
+   "where": [
+    "In store",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just order the value menu items.",
+   "start": "2027-01-04",
+   "link": "https://www.wawa.com/",
+   "linkText": "Visit Wawa",
+   "official": false,
+   "src": "The Philadelphia Inquirer",
+   "srcUrl": "https://www.inquirer.com/consumer/wawa-value-menu-prices-new-ceo-stores-2027-20261222.html",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "applebees-gift-card-bonus-jan-2027",
+   "chain": "Applebee's",
+   "cat": "Family",
+   "offer": "Free $10 bonus card with $50 in gift cards",
+   "how": "Buy $50 in Applebee's gift cards online or in the restaurant and get a $10 bonus card. Through January 3. The bonus card can't be used the day you get it and expires February 28, 2027. Participating locations.",
+   "where": [
+    "In store"
+   ],
+   "code": "",
+   "ask": "No code. Just buy $50 in gift cards.",
+   "start": "2026-10-12",
+   "ends": "2027-01-03",
+   "link": "https://www.applebees.com/en/gift-cards/holiday",
+   "linkText": "See Applebee's gift card deal",
+   "official": true,
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "mcdonalds-5-sausage-mcmuffin-egg-meal",
+   "chain": "McDonald's",
+   "cat": "Breakfast",
+   "offer": "$5 Sausage McMuffin with Egg Meal",
+   "how": "A Sausage McMuffin with Egg meal for $5 during breakfast hours. Limited time; prices and participation vary by restaurant.",
+   "where": [
+    "In store",
+    "Pickup",
+    "App"
+   ],
+   "code": "",
+   "ask": "No code. Just ask for the $5 Sausage McMuffin with Egg Meal.",
+   "link": "https://www.mcdonalds.com/us/en-us/deals.html",
+   "linkText": "See McDonald's deals",
+   "official": true,
+   "checked": "2026-12-28"
   }
  ],
  "apps": [],
  "holidays": [
-  {
-   "name": "National Fruitcake Day",
-   "date": "2026-12-27"
-  },
   {
    "name": "National Bacon Day",
    "date": "2026-12-30"
@@ -995,6 +1007,10 @@
   {
    "name": "National Hot Tea Day",
    "date": "2027-01-12"
+  },
+  {
+   "name": "National Popcorn Day",
+   "date": "2027-01-19"
   }
  ]
 }
