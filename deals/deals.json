@@ -1,6 +1,19 @@
 {
- "updated": 1798454260446,
+ "updated": 1798454345635,
  "deals": [
+  {
+   "id": "web-lenovo-ideapad-slim3-bestbuy-dotd-20261228",
+   "item": "Lenovo IdeaPad Slim 3 15.3\" 2K Touchscreen Laptop (Ryzen 7 8840HS, 16GB, 512GB)",
+   "store": "Best Buy",
+   "price": 599.99,
+   "was": 949.99,
+   "notes": "Best Buy Deal of the Day, $350 off; today only.",
+   "at": 1798454345635,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/dotdemail",
+   "url": "https://www.bestbuy.com/product/lenovo-ideapad-slim-3-15-3-2k-touchscreen-laptop-amd-ryzen-7-8840hs-2023-16gb-memory-512gb-storage-luna-grey/JJGH3FQ8X7/sku/6684928",
+   "expires": 1798524000000
+  },
   {
    "id": "web-pegasus42-womens-zappos-20261228",
    "item": "Nike Women's Air Zoom Pegasus 42 Running Shoes (Pale Ivory/Summit White)",
