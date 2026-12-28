@@ -1,6 +1,105 @@
 {
- "updated": 1798454345635,
+ "updated": 1798457932532,
  "deals": [
+  {
+   "id": "web-kindle-colorsoft-16gb-amazon-20261228",
+   "item": "Amazon Kindle Colorsoft eReader, 16GB (Black)",
+   "store": "Amazon",
+   "price": 169.99,
+   "was": 290,
+   "notes": "$169.99 with free shipping. 7-inch color display, waterproof, up to 8 weeks per charge. Extra 20% off with a qualifying trade-in lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20588007-169-99-16gb-amazon-kindle-colorsoft-ereader-black-at-amazon?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-apc-ups-550va-amazon-20261228",
+   "item": "APC UPS Battery Backup & Surge Protector, 550VA / 330W, 8 Outlets (BE550G)",
+   "store": "Amazon",
+   "price": 69.99,
+   "was": 120,
+   "notes": "$69.99 with free shipping. 4 battery-backup outlets + 4 surge-only \u2014 keeps your wifi and PC alive when the power blinks.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20597691-apc-be550g-uninterruptible-power-supply-69-99?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-anker-nano-neo-65w-amazon-20261228",
+   "item": "Anker Nano Charger Neo 65W USB-C Charger Block w/ Foldable Plug",
+   "store": "Amazon",
+   "price": 15.99,
+   "was": 26,
+   "notes": "$15.99, free shipping with Prime or on $35+. Tiny 65W fast charger for phones, tablets and laptops.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20597970-15-99-anker-nano-charger-neo-dynamic-45w-65w-usb-c-charger-block-with-65w-max-various-at-amazon?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-stanley-quencher-20oz-walmart-20261228",
+   "item": "Stanley Quencher 2.0 Insulated Tumbler, 20 oz (Various Colors)",
+   "store": "Walmart",
+   "price": 17.49,
+   "was": 35,
+   "notes": "$17.49 at Walmart.com \u2014 half price. Free shipping with Walmart+ or on $35+, or free store pickup.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20587350-stanley-20oz-quencher-2-0-17-49?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-nike-vomero18-zappos-20261228",
+   "item": "Nike Men's Vomero 18 Road Running Shoes (White/Black/Volt)",
+   "store": "Zappos",
+   "price": 73.67,
+   "was": 155,
+   "notes": "$73.67 after code TAKE25 takes 25% off at checkout, free shipping. Max-cushion runners for under half price lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20597037-nike-men-s-vomero-18-sneaker-white-black-volt-barely-volt-73-67-free-shipping?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-adidas-taekwondo-womens-20261228",
+   "item": "adidas Women's Taekwondo Shoes (Off White / Dark Brown / Gum)",
+   "store": "adidas",
+   "price": 44,
+   "was": 110,
+   "notes": "$44 with free shipping for adiClub members (free to join). Sizes vary.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20573751-adidas-women-s-taekwondo-shoes-44-free-shipping-w-adiclub-adidas?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-huggies-plus-costco-20261228",
+   "item": "Huggies Plus Baby Diapers, Sizes 3-7 (Costco Members)",
+   "store": "Costco",
+   "price": 39.99,
+   "was": 50,
+   "notes": "$39.99 with free shipping for Costco members. $10 manufacturer's savings through Jan 18, limit 3 per member.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20596821-huggies-plus-diapers-sizes-3-7-various-sizes-39-99-free-shipping-costco-com?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-ridgid-car-kit-homedepot-20261228",
+   "item": "RIDGID 7-Pc 1.25\" Car Cleaning Accessory Kit for Wet/Dry Vacs",
+   "store": "Home Depot",
+   "price": 29.98,
+   "was": 55,
+   "notes": "$29.98 with free shipping or free store pickup. 10 ft premium hose plus brushes and crevice tools for the car.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593266-ridgid-vt2534-7-piece-1-1-4-car-cleaning-kit-w-10-hose-for-wet-dry-vacs-29-98-free-shipping?src=frontpage",
+   "at": 1798457932532
+  },
+  {
+   "id": "web-dewalt-27pc-bitset-lowes-20261228",
+   "item": "DEWALT 27-Pc Tough Grip Screwdriver & Impact Drill Driver Bit Set",
+   "store": "Lowe's",
+   "price": 12.98,
+   "was": 20,
+   "notes": "$12.98, free shipping for MyLowe's Rewards members (free to join) or free store pickup.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20597538-27-piece-dewalt-tough-grip-screwdriver-bit-set-12-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?src=frontpage",
+   "at": 1798457932532
+  },
   {
    "id": "web-lenovo-ideapad-slim3-bestbuy-dotd-20261228",
    "item": "Lenovo IdeaPad Slim 3 15.3\" 2K Touchscreen Laptop (Ryzen 7 8840HS, 16GB, 512GB)",
@@ -213,7 +312,7 @@
   },
   {
    "id": "web-lamere-poulard-cookies-sams-20261227",
-   "item": "La Mère Poulard French Butter Cookies, 72-Count",
+   "item": "La M\u00e8re Poulard French Butter Cookies, 72-Count",
    "store": "Sam's Club",
    "price": 5,
    "was": 14.46,
@@ -261,7 +360,7 @@
   },
   {
    "id": "web-ikea-sotenas-armchair-20261227",
-   "item": "IKEA SOTENÄS Armchair, Hakebo Red",
+   "item": "IKEA SOTEN\u00c4S Armchair, Hakebo Red",
    "store": "IKEA",
    "price": 99,
    "was": 199,
@@ -273,7 +372,7 @@
   },
   {
    "id": "web-ikea-ronninge-cart-20261227",
-   "item": "IKEA RÖNNINGE Birch Utility Cart",
+   "item": "IKEA R\u00d6NNINGE Birch Utility Cart",
    "store": "IKEA",
    "price": 139.99,
    "was": 239.99,
@@ -285,7 +384,7 @@
   },
   {
    "id": "web-ikea-daggkapor-throw-20261227",
-   "item": "IKEA DAGGKÅPOR Throw, Green",
+   "item": "IKEA DAGGK\u00c5POR Throw, Green",
    "store": "IKEA",
    "price": 3.99,
    "was": 7.99,
@@ -323,7 +422,7 @@
    "store": "Zappos",
    "price": 88,
    "was": 110,
-   "notes": "$88 with free shipping. Slip-on recovery shoes — easy on, easy off.",
+   "notes": "$88 with free shipping. Slip-on recovery shoes \u2014 easy on, easy off.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping?src=frontpage",
    "at": 1798371537731
@@ -334,7 +433,7 @@
    "store": "Home Depot",
    "price": 99,
    "was": 229,
-   "notes": "$99 with free shipping. Battery, charger and the M12 screwdriver in one kit — $130 under the next best price.",
+   "notes": "$99 with free shipping. Battery, charger and the M12 screwdriver in one kit \u2014 $130 under the next best price.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20566362-milwaukee-m12-12-volt-lithium-ion-compact-battery-pack-2-0ah-and-charger-starter-kit-w-m12-screwdriver-99?src=frontpage",
    "at": 1798371537731
@@ -345,7 +444,7 @@
    "store": "Home Depot",
    "price": 14.97,
    "was": 28,
-   "notes": "$14.97 with free shipping. Three flip-open utility knives — one for the truck, one for the junk drawer, one you'll lose anyway lol.",
+   "notes": "$14.97 with free shipping. Three flip-open utility knives \u2014 one for the truck, one for the junk drawer, one you'll lose anyway lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20592945-fastback-compact-folding-utility-knife-set-3-piece-14-97?src=frontpage",
    "at": 1798371537731
@@ -476,7 +575,7 @@
    "item": "Panasonic CR2032 3V Lithium Coin Cell Batteries, 10-Pack",
    "store": "Amazon",
    "price": 6.49,
-   "notes": "$6.49 with free shipping with Prime or on $35+ orders. The little coin batteries everything takes — stock up while they're cheap.",
+   "notes": "$6.49 with free shipping with Prime or on $35+ orders. The little coin batteries everything takes \u2014 stock up while they're cheap.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20581002-6-49-or-6-17-10-pk-panasonic-cr2032-3v-lithium-coin-cell-batteries-at-amazon-64-9-each?src=frontpage",
    "at": 1798285133659
@@ -487,7 +586,7 @@
    "store": "Amazon",
    "price": 8.99,
    "was": 29,
-   "notes": "$8.99 with free shipping with Prime or on $35+ orders. 58 bars — lunchboxes handled for a while lol.",
+   "notes": "$8.99 with free shipping with Prime or on $35+ orders. 58 bars \u2014 lunchboxes handled for a while lol.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20587113-8-99-quaker-chewy-granola-bars-3-flavor-variety-pack-58-pack-at-amazon?src=frontpage",
    "at": 1798285133659
@@ -520,7 +619,7 @@
    "store": "Home Depot",
    "price": 99.98,
    "was": 149.98,
-   "notes": "$99.98 with free shipping. Solar charging, pan/tilt, color night vision, spotlight and siren — no wiring, no battery swaps.",
+   "notes": "$99.98 with free shipping. Solar charging, pan/tilt, color night vision, spotlight and siren \u2014 no wiring, no battery swaps.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20588223-99-98-fs-hd-wyze-solar-cam-pan-2k-hd-2-pack-smart-security-camera-solar-charging-pan-tilt-color-night-vision-spotlight-siren-2026?src=frontpage",
    "at": 1798285133659
@@ -542,14 +641,14 @@
    "store": "Amazon",
    "price": 33.37,
    "was": 91,
-   "notes": "Select accounts: $33.37 after the 35% clipped coupon plus Subscribe & Save. Free shipping with Prime or on $35+ orders. Check your account — not everybody sees the coupon.",
+   "notes": "Select accounts: $33.37 after the 35% clipped coupon plus Subscribe & Save. Free shipping with Prime or on $35+ orders. Check your account \u2014 not everybody sees the coupon.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20586831-sns-48-46-10-pack-10-count-nespresso-originalline-capsules-dark-roast-variety-at-amazon?src=frontpage",
    "at": 1798285133659
   },
   {
    "id": "web-ikea-strala-star-20261226",
-   "item": "IKEA STRÅLA Battery LED Star Decorative Light, Silver (10 5/8\")",
+   "item": "IKEA STR\u00c5LA Battery LED Star Decorative Light, Silver (10 5/8\")",
    "store": "IKEA",
    "price": 7.99,
    "was": 15.99,
@@ -561,7 +660,7 @@
   },
   {
    "id": "web-ikea-strala-table-red-20261226",
-   "item": "IKEA STRÅLA LED Table Decoration, Red",
+   "item": "IKEA STR\u00c5LA LED Table Decoration, Red",
    "store": "IKEA",
    "price": 9.99,
    "was": 19.99,
