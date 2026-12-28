@@ -1,5 +1,5 @@
 {
- "updated": 1798370379348,
+ "updated": 1798457051313,
  "mode": "holiday",
  "title": "Holiday Deals 2026",
  "sub": "After-Christmas clearance, year-end sales and gift card deals from the big stores, updated every day through New Year's.",
@@ -53,6 +53,14 @@
    "date": "2026-12-26"
   },
   {
+   "name": "Walmart Christmas clearance expected to hit 75% off",
+   "date": "2026-12-29"
+  },
+  {
+   "name": "Hobby Lobby Christmas items expected at 80% off",
+   "date": "2026-12-30"
+  },
+  {
    "name": "Best Buy Year-End Sale ends",
    "date": "2026-12-31"
   }
@@ -73,17 +81,17 @@
    "name": "Walmart",
    "status": "live",
    "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Walmart.com is open",
-   "main": "In-store Christmas clearance started at 50% off on Dec 26; Walmart.com decor about half off (inflatables, trees, gift wrap)",
+   "main": "Christmas clearance at 50% off in stores and online (inflatables from $8.44, trees from $21.50, gift wrap from $2.61); beauty gift sets 50% off",
    "ad": "About 75% off expected Dec 29 and up to 90% around Jan 4 (KCL forecast)",
-   "src": "The Krazy Coupon Lady (Dec 26, 2026)",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+   "src": "Hip2Save (Dec 27, 2026)",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
   },
   {
    "id": "target",
    "name": "Target",
    "status": "live",
    "early": "Christmas shipping cutoffs have passed. Stores are closed Dec 25; Target.com is open",
-   "main": "Christmas clearance hit 50% off on Dec 26 (holiday food 30%); LEGO deals up to 40% off online",
+   "main": "Christmas clearance at 50% off (holiday food 30%); beauty gift sets up to 50% off for pickup; LEGO deals up to 40% off online",
    "ad": "70% off expected around Jan 4, up to 90% from about Jan 7 (KCL forecast)",
    "src": "The Krazy Coupon Lady (Dec 26, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
@@ -93,8 +101,8 @@
    "name": "Best Buy",
    "status": "live",
    "early": "Christmas shipping and pickup cutoffs have passed; e-gift cards are available in the app and online",
-   "main": "Year-End Sale Dec 25–31: up to 50% off select TVs, up to $500 off select MacBooks, up to $800 off select Windows laptops, up to $140 off select Beats; monitors from $79.99. Use holiday gift cards or trade in old tech",
-   "ad": "Year-End Sale Dec 25–31",
+   "main": "Year-End Sale Dec 25\u201331: up to 50% off select TVs, up to $500 off select MacBooks, up to $800 off select Windows laptops, up to $140 off select Beats; monitors from $79.99. Use holiday gift cards or trade in old tech",
+   "ad": "Year-End Sale Dec 25\u201331",
    "src": "Totally The Bomb (Dec 26, 2026)",
    "srcUrl": "https://totallythebomb.com/after-christmas-sales-2026/"
   },
@@ -104,7 +112,7 @@
    "status": "live",
    "early": "Shipping cutoffs have passed",
    "main": "Select Christmas merchandise 75% off (trees from $22.50, inflatables from $8.98, most ship free); up to 35% off furniture and mattresses through Dec 30; select free tools with purchase through Jan 31",
-   "ad": "Christmas decor 50%–75% off from Dec 26 into January (KCL forecast)",
+   "ad": "Christmas decor 50%\u201375% off from Dec 26 into January (KCL forecast)",
    "src": "The Krazy Coupon Lady (Dec 23, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   },
@@ -113,18 +121,18 @@
    "name": "Lowe's",
    "status": "live",
    "early": "Shipping cutoffs have passed; online orders can be picked up in store",
-   "main": "Christmas decor 75% off on Lowes.com (lights, home and outdoor decor) with free store pickup where in stock or free shipping on $25+; many items selling out",
-   "ad": "75%–90% off remaining holiday items from Dec 24 into January at select stores (KCL forecast)",
-   "src": "Slickdeals (Dec 24, 2026)",
-   "srcUrl": "https://slickdeals.net/f/20583201-lowe-s-christmas-holiday-decoration-clearance-lights-home-decor-outdoor-decor-75-off-more-free-pickup"
+   "main": "Christmas clearance up to 75% off on Lowes.com: lights from $1, ornament sets from $1.50, wreaths from $8.75, trees from $27.25; free pickup where in stock",
+   "ad": "75%\u201390% off remaining holiday items from Dec 24 into January at select stores (KCL forecast)",
+   "src": "Hip2Save (Dec 23, 2026)",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
   },
   {
    "id": "costco",
    "name": "Costco",
    "status": "live",
    "early": "No order-by date posted; Costco expects small-parcel delays, so order early. Same-day delivery available in most areas",
-   "main": "Holiday Savings Event has ended. The coupon book running Dec 21 – Jan 18 has $230–$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
-   "ad": "New coupon book Dec 21 – Jan 18",
+   "main": "Holiday Savings Event has ended. The coupon book running Dec 21 \u2013 Jan 18 has $230\u2013$1,800 off Whirlpool appliances online, plus $400 off a Dell 16\" touchscreen laptop and $140 off a Dyson V10 in warehouses",
+   "ad": "New coupon book Dec 21 \u2013 Jan 18",
    "src": "Costco97 (Dec 2026)",
    "srcUrl": "https://costco97.com/coupon-book/january-2027/"
   },
@@ -133,20 +141,20 @@
    "name": "Sam's Club",
    "status": "live",
    "early": "No standard cutoff posted for 2026 (last year's was Dec 12, so order now); same-day delivery from your club until 1pm local time Dec 24",
-   "main": "December Instant Savings through Dec 29, taken off automatically at checkout; up to 70% off Christmas decorations while they last",
+   "main": "Club clearance up to 65% off (snacks, toys, kids' clothes, kitchen); December Instant Savings through Dec 29 come off automatically at checkout",
    "ad": "",
-   "src": "Hip2Save (Dec 16, 2026)",
-   "srcUrl": "https://hip2save.com/deals/sams-club-christmas-decorations/"
+   "src": "Hip2Save (Dec 27, 2026)",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/"
   },
   {
    "id": "kohls",
    "name": "Kohl's",
    "status": "live",
    "early": "Shipping and pickup cutoffs have passed",
-   "main": "End-of-year clearance up to 70% off (started Dec 26), Sephora at Kohl's items up to 80% off; spend earned Kohl’s Cash through Dec 30",
+   "main": "Christmas clearance up to 65% off online (trees from $19.99, stockings from $3.99), Sephora at Kohl's items up to 80% off; Kohl's Cash earned through Dec 27 can be spent Dec 28 \u2013 Jan 3",
    "ad": "70% off with a bigger selection expected from Jan 1 (KCL forecast)",
    "src": "Hip2Save (Dec 26, 2026)",
-   "srcUrl": "https://hip2save.com/sales-deals/"
+   "srcUrl": "https://hip2save.com/deals/kohls-christmas-clearance/"
   },
   {
    "id": "bjs",
@@ -193,10 +201,10 @@
    "name": "Michaels",
    "status": "live",
    "early": "Christmas shipping is over",
-   "main": "Christmas decor and crafts 60% off",
+   "main": "Christmas clearance up to 75% off: trees from $9.99, lights from $2.99, garlands from $2.40; free shipping over $49 or free store pickup",
    "ad": "70% off expected from Dec 28 (KCL forecast)",
-   "src": "The Krazy Coupon Lady (Dec 23, 2026)",
-   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+   "src": "Hip2Save (Dec 27, 2026)",
+   "srcUrl": "https://hip2save.com/deals/michaels-clearance/"
   },
   {
    "id": "bath-body-works",
@@ -213,13 +221,472 @@
    "name": "CVS",
    "status": "live",
    "early": "Christmas shipping is over",
-   "main": "Holiday clearance 50% off Dec 26–29 (holiday food buy one, get one 50% off)",
+   "main": "Holiday clearance 50% off Dec 26\u201329 (holiday food buy one, get one 50% off)",
    "ad": "About 75% off expected around Jan 7 (KCL forecast)",
+   "src": "The Krazy Coupon Lady (Dec 26, 2026)",
+   "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
+  },
+  {
+   "id": "hallmark",
+   "name": "Hallmark",
+   "status": "live",
+   "early": "Christmas shipping has passed",
+   "main": "Christmas clearance up to 50% off on Hallmark.com: ornaments from $4.74, cards from $4.99, plush from $9.49",
+   "ad": "Clearance running now, while supplies last",
+   "src": "Hip2Save (Dec 27, 2026)",
+   "srcUrl": "https://hip2save.com/deals/hallmark-clearance/"
+  },
+  {
+   "id": "world-market",
+   "name": "World Market",
+   "status": "live",
+   "early": "Christmas shipping has passed",
+   "main": "Christmas clearance up to 55% off (prices from $2.24); new rewards members get 10% off a first pickup order with code STORE10",
+   "ad": "Clearance running now",
+   "src": "Hip2Save (Dec 27, 2026)",
+   "srcUrl": "https://hip2save.com/deals/world-market-clearance/"
+  },
+  {
+   "id": "hobby-lobby",
+   "name": "Hobby Lobby",
+   "status": "live",
+   "early": "Christmas shipping has passed",
+   "main": "Christmas items 60% off (since Dec 13)",
+   "ad": "80% off expected Dec 30, then 90% around Jan 2 (KCL forecast)",
    "src": "The Krazy Coupon Lady (Dec 26, 2026)",
    "srcUrl": "https://thekrazycouponlady.com/tips/money/holiday-clearance-schedules"
   }
  ],
  "deals": [
+  {
+   "id": "hol-kohls-christmas-trees",
+   "item": "Kohl's Christmas Trees (select)",
+   "store": "Kohl's",
+   "price": 19.99,
+   "was": 49.99,
+   "notes": "Kohls.com Christmas clearance, prices start here; $16.99 with the 15% text-signup code",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-christmas-clearance/"
+  },
+  {
+   "id": "hol-kohls-stockings",
+   "item": "Christmas Stockings & Holders",
+   "store": "Kohl's",
+   "price": 3.99,
+   "was": 9.99,
+   "notes": "Kohls.com clearance, prices start here; about $3.39 with the 15% text-signup code",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kohls-christmas-clearance/"
+  },
+  {
+   "id": "hol-lowes-ornament-sets",
+   "item": "Christmas Ornament Sets",
+   "store": "Lowe's",
+   "price": 1.5,
+   "was": 5.98,
+   "notes": "Lowes.com Christmas clearance up to 75% off, prices start here; store prices vary",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "hol-lowes-wreaths",
+   "item": "Artificial Christmas Wreaths",
+   "store": "Lowe's",
+   "price": 8.75,
+   "was": 34.98,
+   "notes": "Lowes.com clearance, prices start here; free shipping on select items for rewards members",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "hol-lowes-blow-molds",
+   "item": "Blow Molds & Outdoor Christmas Decorations",
+   "store": "Lowe's",
+   "price": 13.75,
+   "was": 54.98,
+   "notes": "Lowes.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "hol-lowes-garland",
+   "item": "Holiday Living Artificial Garland",
+   "store": "Lowe's",
+   "price": 3.75,
+   "was": 14.98,
+   "notes": "Lowes.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-holiday-clearance/"
+  },
+  {
+   "id": "hol-michaels-christmas-trees",
+   "item": "Michaels Artificial Christmas Trees (select)",
+   "store": "Michaels",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Christmas clearance while supplies last; free shipping over $49 or free store pickup",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/michaels-clearance/"
+  },
+  {
+   "id": "hol-michaels-christmas-lights",
+   "item": "Christmas Lights",
+   "store": "Michaels",
+   "price": 2.99,
+   "was": 13.99,
+   "notes": "Clearance, prices start here; store prices vary",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/michaels-clearance/"
+  },
+  {
+   "id": "hol-michaels-garland",
+   "item": "Christmas Garlands",
+   "store": "Michaels",
+   "price": 2.4,
+   "was": 5.99,
+   "notes": "Clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/michaels-clearance/"
+  },
+  {
+   "id": "hol-hallmark-snoopy-plush",
+   "item": "Peanuts Snoopy Evergreen Floppy Plush",
+   "store": "Hallmark",
+   "price": 9.49,
+   "was": 18.99,
+   "notes": "Hallmark.com clearance while supplies last; free shipping on $30+ for Crown Rewards members",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hallmark-clearance/"
+  },
+  {
+   "id": "hol-hallmark-throw-blankets",
+   "item": "Hallmark Christmas Throw Blankets",
+   "store": "Hallmark",
+   "price": 11.49,
+   "was": 22.99,
+   "notes": "Hallmark.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/hallmark-clearance/"
+  },
+  {
+   "id": "hol-walmart-goose-creek-candles",
+   "item": "Goose Creek Christmas Candles",
+   "store": "Walmart",
+   "price": 7.44,
+   "was": 14.88,
+   "notes": "In-store only; prices vary by store, scan in the Walmart app",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
+  },
+  {
+   "id": "hol-walmart-inflatables",
+   "item": "Walmart Christmas Inflatables",
+   "store": "Walmart",
+   "price": 8.44,
+   "was": 16.88,
+   "notes": "Walmart.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
+  },
+  {
+   "id": "hol-walmart-christmas-trees",
+   "item": "Walmart Christmas Trees (select)",
+   "store": "Walmart",
+   "price": 21.5,
+   "was": 43,
+   "notes": "Walmart.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
+  },
+  {
+   "id": "hol-walmart-hallmark-ornaments",
+   "item": "Hallmark Ornaments",
+   "store": "Walmart",
+   "price": 3.99,
+   "was": 7.98,
+   "notes": "Walmart.com clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
+  },
+  {
+   "id": "hol-walmart-axe-remix-set",
+   "item": "AXE Remix Collection Body Gift Set",
+   "store": "Walmart",
+   "price": 6.23,
+   "was": 12.47,
+   "notes": "In-store only; prices vary by store",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-christmas-clearance/"
+  },
+  {
+   "id": "hol-sams-club-butter-cookies",
+   "item": "La M\u00e8re Poulard French Butter Cookies (72 ct)",
+   "store": "Sam's Club",
+   "price": 5,
+   "was": 14.46,
+   "notes": "Club clearance; prices vary by club",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/"
+  },
+  {
+   "id": "hol-sams-club-roasting-pan",
+   "item": "Member's Mark Tri-Ply Roasting Pan with Rack",
+   "store": "Sam's Club",
+   "price": 29.85,
+   "was": 59.98,
+   "notes": "Club clearance; prices vary by club",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/"
+  },
+  {
+   "id": "hol-sams-club-disney-zoom-ride-on",
+   "item": "Disney 2-in-1 Zoom Ride-On with Zoom Car",
+   "store": "Sam's Club",
+   "price": 15.71,
+   "was": 34.98,
+   "notes": "Club clearance; prices vary by club",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/"
+  },
+  {
+   "id": "hol-sams-club-hello-kitty-studio",
+   "item": "Hello Kitty and Friends 2-in-1 Sketch & Jewelry Studio",
+   "store": "Sam's Club",
+   "price": 11.91,
+   "was": 24.98,
+   "notes": "Club clearance; prices vary by club",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/"
+  },
+  {
+   "id": "hol-target-remedy-skin-kit",
+   "item": "Remedy Skin Holiday Skincare Gift Set",
+   "store": "Target",
+   "price": 9.99,
+   "was": 19.99,
+   "notes": "Beauty gift set clearance, pickup only; extra 5% with Target Circle Card",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/target-beauty-gift-sets/"
+  },
+  {
+   "id": "hol-target-ontu-body-care-set",
+   "item": "Ontu Mini Hydrating & Glow Body Care Gift Set",
+   "store": "Target",
+   "price": 15,
+   "was": 30,
+   "notes": "Pickup only; availability varies",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/target-beauty-gift-sets/"
+  },
+  {
+   "id": "hol-world-market-bonne-maman-advent",
+   "item": "Bonne Maman Fruit Spreads & Honey Advent Calendar",
+   "store": "World Market",
+   "price": 27.99,
+   "was": 55.99,
+   "notes": "Christmas clearance; $25.19 with code STORE10 for new rewards members choosing pickup",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/world-market-clearance/"
+  },
+  {
+   "id": "hol-world-market-nutcrackers",
+   "item": "Hand-Painted Wood Holiday Nutcrackers",
+   "store": "World Market",
+   "price": 12.49,
+   "was": 24.99,
+   "notes": "Clearance, prices start here",
+   "at": 1798457051313,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/world-market-clearance/"
+  },
+  {
+   "id": "hol-amazon-hisense-75-u6sf",
+   "item": "Hisense 75-in U6SF Pro Mini-LED TV",
+   "store": "Amazon",
+   "price": 749,
+   "was": 1399,
+   "notes": "After-Christmas TV deal",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-best-buy-hisense-65-canvas",
+   "item": "Hisense 65-in Canvas TV",
+   "store": "Best Buy",
+   "price": 999,
+   "was": 1999,
+   "notes": "Best Buy Year-End Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-walmart-lg-c6-65",
+   "item": "LG 65-in C6 OLED evo 4K TV (2026)",
+   "store": "Walmart",
+   "price": 1200,
+   "was": 2700,
+   "notes": "Slickdeals front page",
+   "at": 1798457051313,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/"
+  },
+  {
+   "id": "hol-best-buy-lg-75-qned-open-box",
+   "item": "LG 75-in B QNED Mini-LED 4K TV (2026, open box)",
+   "store": "Best Buy",
+   "price": 363,
+   "was": 1000,
+   "notes": "Open-box, price varies by condition and store",
+   "at": 1798457051313,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/"
+  },
+  {
+   "id": "hol-walmart-crock-pot-7qt",
+   "item": "Crock-Pot 7-Quart Slow Cooker",
+   "store": "Walmart",
+   "price": 34,
+   "was": 79,
+   "notes": "After-Christmas deal",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-amazon-nespresso-vertuo-pop-deluxe",
+   "item": "Nespresso Vertuo Pop+ Deluxe",
+   "store": "Amazon",
+   "price": 89,
+   "was": 159,
+   "notes": "After-Christmas deal",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-dell-xps-13",
+   "item": "Dell XPS 13 Laptop",
+   "store": "Dell",
+   "price": 899,
+   "was": 1599,
+   "notes": "Year-end laptop deal",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-best-buy-asus-v16-rtx5050",
+   "item": "Asus V16 Gaming Laptop (RTX 5050)",
+   "store": "Best Buy",
+   "price": 999,
+   "was": 1849,
+   "notes": "Best Buy Year-End Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-amazon-blink-outdoor-2k",
+   "item": "Blink Outdoor 2K+ Camera",
+   "store": "Amazon",
+   "price": 34,
+   "was": 99,
+   "notes": "Amazon Winter Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-amazon-asics-kayano-30",
+   "item": "Asics Gel-Kayano 30 Women's Running Shoes",
+   "store": "Amazon",
+   "price": 69,
+   "was": 160,
+   "notes": "Select sizes and colors",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-zappos-nike-pegasus-42",
+   "item": "Nike Men's Air Zoom Pegasus 42 Sneakers",
+   "store": "Zappos",
+   "price": 60.9,
+   "was": 145,
+   "notes": "Select colors",
+   "at": 1798457051313,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/"
+  },
+  {
+   "id": "hol-zappos-nike-vomero-18",
+   "item": "Nike Men's Vomero 18 Running Shoes",
+   "store": "Zappos",
+   "price": 74,
+   "was": 155,
+   "notes": "Select colors and sizes",
+   "at": 1798457051313,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/"
+  },
+  {
+   "id": "hol-amazon-ensure-max-12",
+   "item": "Ensure Max Protein Milk Chocolate Shakes, 12-Pack",
+   "store": "Amazon",
+   "price": 20,
+   "was": 47,
+   "notes": "Price with Subscribe & Save",
+   "at": 1798457051313,
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/"
+  },
+  {
+   "id": "hol-amazon-echo-spot",
+   "item": "Amazon Echo Spot",
+   "store": "Amazon",
+   "price": 44,
+   "was": 109,
+   "notes": "Amazon Winter Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
+  {
+   "id": "hol-amazon-echo-show-8",
+   "item": "Amazon Echo Show 8",
+   "store": "Amazon",
+   "price": 99,
+   "was": 199,
+   "notes": "Amazon Winter Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
+  },
   {
    "id": "hol-macys-christmas-ornaments",
    "item": "Macy's Christmas Ornaments",
@@ -950,12 +1417,12 @@
    "id": "hol-amazon-echo-time",
    "item": "Amazon Echo Time",
    "store": "Amazon",
-   "price": 100,
-   "was": 200,
-   "notes": "Half off; all-time low",
-   "at": 1798030800000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/23/amazon-launches-giant-winter-sale/"
+   "price": 99,
+   "was": 199,
+   "notes": "Amazon Winter Sale",
+   "at": 1798457051313,
+   "src": "Tom's Guide",
+   "srcUrl": "https://tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon"
   },
   {
    "id": "hol-amazon-alexa-photo-frame",
@@ -1212,17 +1679,6 @@
    "srcUrl": "https://hip2save.com/deals/union-suit/"
   },
   {
-   "id": "hol-amazon-bshapplus-tree-12",
-   "item": "BSHAPPLUS 12-ft Inflatable Christmas Tree with Santa and Penguin",
-   "store": "Amazon",
-   "price": 29.99,
-   "was": 59.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797850800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20566941-12-bshapplus-inflatable-christmas-tree-w-climbing-santa-penguin-led-lights-29-99-free-shipping-w-prime-or-on-35"
-  },
-  {
    "id": "hol-woot-pixel-watch-2",
    "item": "Google Pixel Watch 2 GPS, 41mm (watch only, no band)",
    "store": "Woot",
@@ -1235,260 +1691,6 @@
    "expires": 1798779540000
   },
   {
-   "id": "hol-amazon-kindle-paperwhite-16",
-   "item": "Kindle Paperwhite (16GB, Jade or Black)",
-   "store": "Amazon",
-   "price": 130,
-   "was": 200,
-   "notes": "Prime free shipping",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-fire-tv-stick-4k-2026",
-   "item": "Fire TV Stick 4K (2026)",
-   "store": "Amazon",
-   "price": 25,
-   "was": 60,
-   "notes": "Prime free shipping",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-21",
-   "item": "Amazon Echo Show 21",
-   "store": "Amazon",
-   "price": 350,
-   "was": 500,
-   "notes": "Prime free shipping",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-dot-kids",
-   "item": "Amazon Echo Dot Kids",
-   "store": "Amazon",
-   "price": 40,
-   "was": 90,
-   "notes": "Prime free shipping",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-5",
-   "item": "Amazon Echo Show 5",
-   "store": "Amazon",
-   "price": 65,
-   "was": 100,
-   "notes": "Prime free shipping",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-spot",
-   "item": "Amazon Echo Spot",
-   "store": "Amazon",
-   "price": 45,
-   "was": 110,
-   "notes": "60% off",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-8",
-   "item": "Amazon Echo Show 8",
-   "store": "Amazon",
-   "price": 100,
-   "was": 200,
-   "notes": "Half off in the Amazon Holiday Sale",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-fire-tv-stick-4k-select",
-   "item": "Fire TV Stick 4K Select",
-   "store": "Amazon",
-   "price": 22,
-   "was": 50,
-   "notes": "Amazon Holiday Sale; easy stocking stuffer",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-fire-tv-stick-hd",
-   "item": "Fire TV Stick HD",
-   "store": "Amazon",
-   "price": 18,
-   "was": 40,
-   "notes": "Amazon Holiday Sale",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-15",
-   "item": "Amazon Echo Show 15",
-   "store": "Amazon",
-   "price": 230,
-   "was": 350,
-   "notes": "",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-11",
-   "item": "Amazon Echo Show 11",
-   "store": "Amazon",
-   "price": 155,
-   "was": 250,
-   "notes": "",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-show-5-kids",
-   "item": "Amazon Echo Show 5 Kids (Galaxy)",
-   "store": "Amazon",
-   "price": 65,
-   "was": 110,
-   "notes": "",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-fire-tv-stick-4k-plus",
-   "item": "Fire TV Stick 4K Plus (Wi-Fi 6)",
-   "store": "Amazon",
-   "price": 40,
-   "was": 70,
-   "notes": "",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-echo-dot-max",
-   "item": "Amazon Echo Dot Max Smart Speaker",
-   "store": "Amazon",
-   "price": 49.99,
-   "was": 120,
-   "notes": "Matches the all-time low; ships free",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-kindle-colorsoft",
-   "item": "Kindle Colorsoft",
-   "store": "Amazon",
-   "price": 169.99,
-   "was": 290,
-   "notes": "Color-screen e-reader; ships free",
-   "at": 1797841740000,
-   "src": "9to5Toys",
-   "srcUrl": "https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/"
-  },
-  {
-   "id": "hol-amazon-acoustic-panels-12",
-   "item": "Self-Adhesive 3D Acoustic Wall Panels, 12-Pack",
-   "store": "Amazon",
-   "price": 40,
-   "was": 80,
-   "notes": "Free shipping; DealNews calls it an all-time low",
-   "at": 1797841200000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/s313/Amazon/22511021.html"
-  },
-  {
-   "id": "hol-amazon-travel-sewing-kit",
-   "item": "Artika Travel Sewing Kit",
-   "store": "Amazon",
-   "price": 4.75,
-   "was": 10,
-   "notes": "Handy stocking stuffer",
-   "at": 1797826200000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/artika-sewing-kit/"
-  },
-  {
-   "id": "hol-walmart-lego-moana",
-   "item": "LEGO Disney Moana Kakamora Building Set",
-   "store": "Walmart",
-   "price": 25,
-   "was": 39.99,
-   "notes": "May also earn Walmart Cash back",
-   "at": 1797825600000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-legos/"
-  },
-  {
-   "id": "hol-walmart-kids-christmas-pajamas",
-   "item": "Kids' Christmas Character Pajama Sets",
-   "store": "Walmart",
-   "price": 5,
-   "was": 10,
-   "notes": "Online at Walmart.com",
-   "at": 1797816300000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-kids-pajamas/"
-  },
-  {
-   "id": "hol-amazon-medicube-pdrn-spray",
-   "item": "medicube PDRN Leave-In Conditioner Spray",
-   "store": "Amazon",
-   "price": 11.47,
-   "was": 23,
-   "notes": "Shipped",
-   "at": 1797816000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/medicube-pdrn-leave-in-conditioner-spray/"
-  },
-  {
-   "id": "hol-amazon-woodwick-coastal",
-   "item": "WoodWick Coastal Sunset Candle (16 oz)",
-   "store": "Amazon",
-   "price": 11.03,
-   "was": 22.38,
-   "notes": "$10.45 with Subscribe & Save",
-   "at": 1797804000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20564826-sns-11-03-or-10-45-woodwick-coastal-sunset-scented-candle-crackling-wick-16oz-at-amazon"
-  },
-  {
-   "id": "hol-amazon-hallmark-bowser",
-   "item": "Hallmark Super Mario Bowser Ornament",
-   "store": "Amazon",
-   "price": 5.6,
-   "was": 11.49,
-   "notes": "Price may change",
-   "at": 1797796800000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20564493-5-60-hallmark-nintendo-christmas-ornament-super-mario-bowser-at-amazon"
-  },
-  {
-   "id": "hol-woot-astroai-jump-starter",
-   "item": "AstroAI S8 Car Jump Starter with Air Compressor",
-   "store": "Woot",
-   "price": 55,
-   "was": 135,
-   "notes": "Free shipping with Prime",
-   "at": 1797796800000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/",
-   "expires": 1798433940000
-  },
-  {
    "id": "hol-woot-britax-willow-brook",
    "item": "Britax Willow Brook S+ Travel System",
    "store": "Woot",
@@ -1499,116 +1701,6 @@
    "src": "DealNews",
    "srcUrl": "https://www.dealnews.com/",
    "expires": 1798693140000
-  },
-  {
-   "id": "hol-walmart-dg-light-blue",
-   "item": "Dolce & Gabbana Light Blue Perfume (6.7 oz)",
-   "store": "Walmart",
-   "price": 73,
-   "was": 198,
-   "notes": "Free shipping on $35+",
-   "at": 1797793200000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
-  },
-  {
-   "id": "hol-walmart-clinique-happy-heart",
-   "item": "Clinique Happy Heart Perfume (3.4 oz)",
-   "store": "Walmart",
-   "price": 35,
-   "was": 108,
-   "notes": "Free shipping on $35+",
-   "at": 1797793200000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/s321/Walmart/"
-  },
-  {
-   "id": "hol-amazon-ntc-dunhill-75",
-   "item": "National Tree Company 7.5-ft Dunhill Fir Tree (unlit, with stand)",
-   "store": "Amazon",
-   "price": 85,
-   "was": 329.99,
-   "notes": "Free shipping",
-   "at": 1797786000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20562486-national-tree-company-7-5-dunhill-fir-unlit-artificial-christmas-tree-w-stand-85-free-shipping"
-  },
-  {
-   "id": "hol-amazon-ntc-acacia-6",
-   "item": "National Tree Company 6-ft Pre-Lit Flocked Acacia Slim Tree (250 lights)",
-   "store": "Amazon",
-   "price": 39.41,
-   "was": 209.99,
-   "notes": "Free shipping",
-   "at": 1797786000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20561682-6-national-tree-company-pre-lit-flocked-acacia-slim-artificial-christmas-tree-w-250-clear-lights-39-41-free-shipping"
-  },
-  {
-   "id": "hol-amazon-ntc-dunhill-45",
-   "item": "National Tree Company 4.5-ft Pre-Lit Dunhill Fir Tree (450 multicolor lights)",
-   "store": "Amazon",
-   "price": 38.82,
-   "was": 177.99,
-   "notes": "Free shipping",
-   "at": 1797786000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20562318-national-tree-company-4-5-pre-lit-dunhill-fir-artificial-christmas-tree-w-450-multicolor-lights-stand-38-82-free-shipping"
-  },
-  {
-   "id": "hol-amazon-ntc-kingswood-65",
-   "item": "National Tree Company 6.5-ft Pre-Lit Kingswood Fir Slim Tree (250 multicolor lights)",
-   "store": "Amazon",
-   "price": 41.17,
-   "was": 169.99,
-   "notes": "Free shipping",
-   "at": 1797786000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20562477-national-tree-company-6-5-kingswood-fir-slim-pre-lit-artificial-christmas-tree-w-250-multicolor-lights-stand-41-17-free-shipping"
-  },
-  {
-   "id": "hol-lowes-300-led-lights",
-   "item": "Holiday Living 300-Count LED Mini String Lights (74.5 ft)",
-   "store": "Lowe's",
-   "price": 9.99,
-   "was": 19.98,
-   "notes": "Free store pickup, or free shipping on $35+",
-   "at": 1797786000000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20563866-74-5-ft-holiday-living-300-count-led-mini-christmas-string-lights-various-colors-indoor-outdoor-9-99-free-store-pickup-at-lowe-s-or-free-shipping-on-35"
-  },
-  {
-   "id": "hol-nike-ava-x",
-   "item": "Nike Men's Ava X Shoes",
-   "store": "Nike",
-   "price": 49,
-   "was": 125,
-   "notes": "With code FINISH",
-   "at": 1797786000000,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/"
-  },
-  {
-   "id": "hol-amazon-lego-table-decoration",
-   "item": "LEGO Christmas Table Decoration (433 pieces)",
-   "store": "Amazon",
-   "price": 19.59,
-   "was": 39.99,
-   "notes": "Free shipping with Prime or on $35+",
-   "at": 1797775200000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20563260-433-piece-lego-christmas-table-decoration-40743-19-59-free-shipping-w-prime-or-on-orders-over-35"
-  },
-  {
-   "id": "hol-walmart-hatchin-yoshi",
-   "item": "Super Mario Galaxy Movie Hatchin' Yoshi",
-   "store": "Walmart",
-   "price": 27.99,
-   "was": 59.99,
-   "notes": "Hip2Save also saw this price at Target. Delivery dates vary by ZIP",
-   "at": 1797775200000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20560233-super-mario-galaxy-movie-hatchin-yoshi-interactive-yoshi-figure-for-ages-4-and-up-27-99"
   },
   {
    "id": "hol-woot-collins-luggage-set",
