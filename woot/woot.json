@@ -1,6 +1,221 @@
 {
- "updated": 1798457200784,
+ "updated": 1798543561401,
  "offers": [
+  {
+   "id": "woot-hh-crew-jacket-20261228",
+   "title": "Helly Hansen Men's Crew Jacket 2.0",
+   "price": 35.99,
+   "was": 175,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/helly-hansen-men-crew-jacket",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-hh-crew-midlayer-20261228",
+   "title": "Helly Hansen Men's Crew Midlayer Fleece Jacket 2",
+   "price": 37.99,
+   "was": 185,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/helly-hansen-men-crew-midlayer-fleece-jacket",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-billabong-womens-sherpa-20261228",
+   "title": "Billabong Women's Oversized Sherpa-Lined Full-Zip Hoodie Jacket",
+   "price": 18.99,
+   "was": 89.95,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/billabong-women-full-zip-oversized-sherpa-jacket-4",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-billabong-mens-sherpa-20261228",
+   "title": "Billabong Men's Full-Zip Sherpa Hoodie Jacket",
+   "price": 22.99,
+   "was": 109.95,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/billabong-men-full-zip-sherpa-hoodie-jacket-4",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-smartwool-sparwood-20261228",
+   "title": "Smartwool Men's Sparwood Crew Sweater",
+   "price": 39.99,
+   "was": 115,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sport.woot.com/offers/smartwool-men-sparwood-crew-sweater-3",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-fs-cloud-cover-anorak-20261228",
+   "title": "Field & Stream Men's Cloud Cover Nylon Anorak",
+   "price": 29.99,
+   "was": 99,
+   "cond": "",
+   "cats": [
+    "Clothing",
+    "Sports & Outdoors"
+   ],
+   "url": "https://sport.woot.com/offers/field-stream-men-cloud-cover-nylon-anorak-jacket-1",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-rujo-mary-katherine-20261228",
+   "title": "RUJO Boots The Mary Katherine Women's Boots",
+   "price": 79.99,
+   "was": 395,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://sellout.woot.com/offers/rujo-boots-the-mary-katherine-10",
+   "start": "2026-12-28T10:45:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-samsonite-freeform-2pc-20261228",
+   "title": "Samsonite Freeform 2-Piece Hardside Luggage Set (Sky Blue)",
+   "price": 119.99,
+   "was": 479.99,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://home.woot.com/offers/samsonite-freeform-2-piece-luggage-set-sky-blue",
+   "start": "2026-12-28T10:45:00-05:00",
+   "end": "2026-12-31T23:59:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-at-moonlight-2pc-20261228",
+   "title": "American Tourister Moonlight II 2-Piece Hardside Luggage Set (Poppy)",
+   "price": 79.99,
+   "was": 259.99,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://home.woot.com/offers/american-tourister-hardside-luggage-poppy-pattern-2-piece-set",
+   "start": "2026-12-28T10:45:00-05:00",
+   "soldout": false,
+   "src": "Koupon",
+   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-28-2026",
+   "notes": "Free shipping with Prime, otherwise $6."
+  },
+  {
+   "id": "woot-surprise-steals-20261228",
+   "title": "Woot Surprise Steals (up to 80% off)",
+   "price": 2,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Other"
+   ],
+   "url": "https://www.dealnews.com/Woot-Surprise-Steals-Up-to-80-off-free-shipping-w-Prime/22545610.html",
+   "start": "2026-12-28T12:07:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Surprise-Steals-Up-to-80-off-free-shipping-w-Prime/22545610.html",
+   "notes": "Mixed grab bag: Outward Hound dog toys from $2, BCBG mini dress $40, JUOVI 20,000mAh power bank $35. Free shipping with Prime."
+  },
+  {
+   "id": "woot-bcbg-mini-dress-20261228",
+   "title": "BCBG Mini Dress (Woot Surprise Steals)",
+   "price": 40,
+   "was": 199,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Woot-Surprise-Steals-Up-to-80-off-free-shipping-w-Prime/22545610.html",
+   "start": "2026-12-28T12:07:00-05:00",
+   "end": "2026-12-30T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Surprise-Steals-Up-to-80-off-free-shipping-w-Prime/22545610.html",
+   "notes": "Part of the Surprise Steals sale. Free shipping with Prime."
+  },
+  {
+   "id": "woot-sweet-savory-20261228",
+   "title": "Woot Sweet & Savory Food Sale (up to 42% off)",
+   "price": 12.99,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Grocery"
+   ],
+   "url": "https://www.dealnews.com/Woot-Sweet-Savory-Sale-Up-to-42-off-free-shipping-w-Prime/22545584.html",
+   "start": "2026-12-28T11:58:00-05:00",
+   "end": "2027-01-03T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Woot-Sweet-Savory-Sale-Up-to-42-off-free-shipping-w-Prime/22545584.html",
+   "notes": "Candy (Hershey's, Reese's, Lindt) from $12.99, Yo Mama's marinara 6-packs $37.99, gift sets $24.99+. Free shipping with Prime."
+  },
+  {
+   "id": "woot-coats-parkas-20261224",
+   "title": "Woot Coats, Parkas & More Sale (up to 88% off)",
+   "price": 7,
+   "was": 0,
+   "cond": "",
+   "cats": [
+    "Clothing"
+   ],
+   "url": "https://www.dealnews.com/Coats-Parkas-More-Sale-at-Woot-Up-to-88-off-free-shipping-w-Prime/22535163.html",
+   "start": "2026-12-24T05:43:00-05:00",
+   "end": "2027-01-03T23:59:00-05:00",
+   "soldout": false,
+   "src": "DealNews",
+   "srcUrl": "https://www.dealnews.com/Coats-Parkas-More-Sale-at-Woot-Up-to-88-off-free-shipping-w-Prime/22535163.html",
+   "notes": "Amazon Essentials puffer vests from $7, Spyder Recon men's puffer $50. Free shipping with Prime."
+  },
   {
    "id": "woot-gadget-gauntlet-20261225",
    "title": "Woot Gadget Gauntlet Clearance (up to 90% off)",
@@ -439,23 +654,6 @@
    "notes": "Part of the UGG & Hunter boots sale. Free shipping with Prime (otherwise $6)."
   },
   {
-   "id": "woot-fragrance-sale-20261222",
-   "title": "Woot Fragrance Sale (up to 62% off: Armani, Creed & more)",
-   "price": 27,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Beauty"
-   ],
-   "url": "https://www.dealnews.com/Woot-Fragrance-Sale-Up-to-62-off-free-shipping-w-Prime/22529842.html",
-   "start": "2026-12-22T06:30:00-05:00",
-   "end": "2026-12-28T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://www.dealnews.com/Woot-Fragrance-Sale-Up-to-62-off-free-shipping-w-Prime/22529842.html",
-   "notes": "Armani Acqua di Gio 2-piece gift set $27. Free shipping with Prime (otherwise $6)."
-  },
-  {
    "id": "woot-bargain-bin-20261223",
    "title": "Woot Bargain Bin Clearance (deals under $5)",
    "price": 0,
@@ -571,23 +769,6 @@
    "url": "https://sellout.woot.com/offers/vince-camuto-women-cap-sleeve-u-neck-midi-dress",
    "start": "2026-12-24T06:00:00-05:00",
    "end": "2026-12-30T23:59:00-05:00",
-   "soldout": false,
-   "src": "Koupon.ai",
-   "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
-   "notes": "Free shipping with Prime (otherwise $6); limited stock."
-  },
-  {
-   "id": "woot-reef-all-day-pants-20261224",
-   "title": "Reef Women's All Day Pants",
-   "price": 21.99,
-   "was": 78,
-   "cond": "New",
-   "cats": [
-    "Clothing"
-   ],
-   "url": "https://sellout.woot.com/offers/reef-women-all-day-pant-1",
-   "start": "2026-12-24T06:00:00-05:00",
-   "end": "2026-12-28T23:59:00-05:00",
    "soldout": false,
    "src": "Koupon.ai",
    "srcUrl": "https://www.koupon.ai/articles/deal-news/woot-deals-today-december-24-2026",
@@ -815,40 +996,6 @@
    "src": "DealNews",
    "srcUrl": "https://dealnews.com/Computers-Clearance-Corner-Sale-at-Woot-Up-to-69-off-free-shipping-w-Prime/22529905.html",
    "notes": "Example: Masterliquid CPU cooler $37 (list $118). Free shipping with Prime."
-  },
-  {
-   "id": "woot-tactical-equipment-20261222",
-   "title": "Woot Tactical & Outdoor Gear Sale (up to 61% off)",
-   "price": 10.99,
-   "was": 0,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors"
-   ],
-   "url": "https://dealnews.com/Tactical-Equipment-Sale-at-Woot-Up-to-61-off-free-shipping-w-Prime/22529841.html",
-   "start": "2026-12-22T06:23:00-05:00",
-   "end": "2026-12-28T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/Tactical-Equipment-Sale-at-Woot-Up-to-61-off-free-shipping-w-Prime/22529841.html",
-   "notes": "Binoculars, optics, flashlights and knives from Benchmade, ZEISS, Vortex, Olight. Free shipping with Prime."
-  },
-  {
-   "id": "woot-morakniv-eldris-fire-kit-20261222",
-   "title": "Morakniv Eldris Knife with Fire Kit",
-   "price": 29,
-   "was": 75,
-   "cond": "",
-   "cats": [
-    "Sports & Outdoors"
-   ],
-   "url": "https://dealnews.com/Tactical-Equipment-Sale-at-Woot-Up-to-61-off-free-shipping-w-Prime/22529841.html",
-   "start": "2026-12-22T06:23:00-05:00",
-   "end": "2026-12-28T23:59:00-05:00",
-   "soldout": false,
-   "src": "DealNews",
-   "srcUrl": "https://dealnews.com/Tactical-Equipment-Sale-at-Woot-Up-to-61-off-free-shipping-w-Prime/22529841.html",
-   "notes": "Free shipping with Prime, otherwise $6."
   },
   {
    "id": "woot-harry-potter-spell-wizard-20261222",
