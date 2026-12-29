@@ -1,6 +1,105 @@
 {
- "updated": 1798540708532,
+ "updated": 1798544316327,
  "deals": [
+  {
+   "id": "web-bose-qc-earbuds-amazon-20261229",
+   "item": "Bose QuietComfort Wireless ANC Earbuds (Various Colors)",
+   "store": "Amazon",
+   "price": 79,
+   "was": 179,
+   "notes": "$79 at Amazon, discount auto applies at checkout, free shipping. Real noise cancelling for $100 off lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20600121-ac-79-bose-quietcomfort-wireless-anc-earbuds-at-amazon?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-sterilite-27gal-6pk-walmart-20261229",
+   "item": "Sterilite 27-Gallon Large Storage Bins, 6-Pack (Black/Yellow)",
+   "store": "Walmart",
+   "price": 48,
+   "was": 60,
+   "notes": "$48 for six heavy-duty 27-gal totes with lids, free shipping at Walmart.com. Garage and closet cleanout season.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20601777-6-pack-sterilite-27-gallon-industrial-garage-tote-plastic-storage-bin-with-snap-fit-lid-yellow-and-black-48-free-shipping-walmart?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-fanttik-x9pro-amazon-20261229",
+   "item": "Fanttik X9 Pro 150 PSI Portable Tire Inflator",
+   "store": "Amazon",
+   "price": 29.99,
+   "was": 63,
+   "notes": "$29.99 with code G3DLL6BZ at checkout, free shipping with Prime or on $35+. Fills a car tire in about a minute, auto-stop.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20596989-fanttik-x9-pro-portable-tire-inflator-black-or-clear-grey-29-99-free-shipping-w-prime-or-on-35?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-lululemon-mini-bag-20261229",
+   "item": "lululemon City Essentials Mini Shoulder Bag, 1L (Perfect Plumful/Silver)",
+   "store": "lululemon",
+   "price": 34,
+   "was": 68,
+   "notes": "$34 with free shipping — half off. Water-repellent, adjustable strap, zip main compartment.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20598855-lululemon-1l-city-essentials-mini-shoulder-bag-perfect-plumful-silver-34-free-shipping?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-nike-airmax-excee-amazon-20261229",
+   "item": "Nike Men's Air Max Excee Shoes (Black/White/Grey, Sizes 11-14)",
+   "store": "Amazon",
+   "price": 51.73,
+   "was": 100,
+   "notes": "$51.73 after clipping the coupon on the product page, free shipping. Sizes 11-14 only.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20601417-nike-men-s-air-max-excee-shoes-black-white-grey-sizes-11-14-51-73-w-coupon?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-stanley-protour-30oz-scheels-20261229",
+   "item": "Stanley Quencher ProTour Flip Straw Tumbler, 30 oz (Rose Quartz)",
+   "store": "Scheels",
+   "price": 14.99,
+   "was": 45,
+   "notes": "$14.99 at Scheels, free store pickup where available (shipping free on $75+). Leakproof flip straw lid.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20599542-30-oz-stanley-quencher-protour-flip-straw-tumbler-rose-quartz-14-99-free-store-pickup-at-scheels?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-aveeno-stress-relief-33oz-amazon-20261229",
+   "item": "Aveeno Stress Relief Moisturizing Body Lotion, 33 oz (Lavender)",
+   "store": "Amazon",
+   "price": 8.35,
+   "was": 23,
+   "notes": "$8.35 after clipping the 40% coupon and checking out with Subscribe & Save. Free shipping with Prime or on $35+.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593635-33-oz-aveeno-stress-relief-moisturizing-body-lotion-lavender-8-35-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-ua-waistbag-zappos-20261229",
+   "item": "Under Armour Unisex Sportstyle Waistbag Crossbody Bag (Clear)",
+   "store": "Zappos",
+   "price": 7.87,
+   "was": 35,
+   "notes": "$7.87 after code TAKE25 takes 25% off, free shipping. Clear stadium-friendly bag for under eight bucks lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20596779-under-armour-unisex-sportstyle-clear-waistbag-crossbody-bag-7-87-free-shipping?src=frontpage",
+   "at": 1798544316327
+  },
+  {
+   "id": "web-emergenc-30pk-amazon-20261229",
+   "item": "Emergen-C Immune Support Powder, 30-Pack (Pink Lemonade)",
+   "store": "Amazon",
+   "price": 5.14,
+   "was": 13,
+   "notes": "$5.14 after clipping both the $2 and 40% coupons and checking out with Subscribe & Save. Free shipping with Prime or on $35+.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20598417-30-count-emergen-c-vitamin-c-1000mg-powder-packets-pink-lemonade-5-14-w-coupon-s-s?src=frontpage",
+   "at": 1798544316327
+  },
   {
    "id": "web-hp-14-laptop-bestbuy-dotd-20261229",
    "item": "HP 14\" Laptop (Intel N150, 4GB RAM, 128GB Storage, Honey Lavender)",
