@@ -1,6 +1,19 @@
 {
- "updated": 1798540628499,
+ "updated": 1798540708532,
  "deals": [
+  {
+   "id": "web-hp-14-laptop-bestbuy-dotd-20261229",
+   "item": "HP 14\" Laptop (Intel N150, 4GB RAM, 128GB Storage, Honey Lavender)",
+   "store": "Best Buy",
+   "price": 199.99,
+   "was": 349.99,
+   "notes": "Best Buy Deal of the Day - today only. Basic everyday laptop for browsing, email and schoolwork.",
+   "at": 1798540708532,
+   "src": "Best Buy",
+   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
+   "url": "https://www.bestbuy.com/product/hp-14-laptop-intel-n150-processor-2025-4gb-memory-128gb-storage-honey-lavender/JJGW3FGFS9/sku/6667486",
+   "expires": 1798610400000
+  },
   {
    "id": "web-muk-luks-family-blanket-walmart-20261229",
    "item": "MUK LUKS Extra Large Family Throw Blanket with Pockets",
