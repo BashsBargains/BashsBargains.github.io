@@ -1,6 +1,178 @@
 {
- "updated": 1798457932532,
+ "updated": 1798540628499,
  "deals": [
+  {
+   "id": "web-muk-luks-family-blanket-walmart-20261229",
+   "item": "MUK LUKS Extra Large Family Throw Blanket with Pockets",
+   "store": "Walmart",
+   "price": 15,
+   "was": 39.97,
+   "notes": "Oversized cozy throw big enough for the whole couch. Walmart.com price.",
+   "at": 1798516800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/family-blanket/"
+  },
+  {
+   "id": "web-lowes-2gal-totes-4pk-20261229",
+   "item": "Holiday Living / Project Source 2-Gallon Stackable Storage Totes, 4 for $10",
+   "store": "Lowe's",
+   "price": 10,
+   "was": 15.92,
+   "notes": "Add four eligible totes and the discount applies at checkout. Free shipping for MyLowe's Rewards (free to join). Runs through Dec 30.",
+   "at": 1798514400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/lowes-storage-totes/",
+   "expires": 1798693200000
+  },
+  {
+   "id": "web-scott-comfortplus-36-amazon-20261229",
+   "item": "Scott ComfortPlus Toilet Paper, 36 Triple Rolls",
+   "store": "Amazon",
+   "price": 11.44,
+   "was": 16.99,
+   "notes": "Clip the 15% off coupon and use Subscribe & Save. About $10 with the 15% S&S tier. Coupon may vary by account.",
+   "at": 1798509000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/scott-toilet-paper/",
+   "url": "https://www.amazon.com/dp/B0DJWKTVSW"
+  },
+  {
+   "id": "web-no-boundaries-faux-fur-jacket-walmart-20261229",
+   "item": "No Boundaries Women's Heritage Faux Fur Jacket",
+   "store": "Walmart",
+   "price": 19.17,
+   "was": 29.98,
+   "notes": "Price varies by color and size; as low as shown.",
+   "at": 1798508700000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/no-boundaries-jacket/"
+  },
+  {
+   "id": "web-old-spice-nfl-saquon-walmart-20261229",
+   "item": "Old Spice x NFL 4-Piece Gift Set for Men (Saquon Barkley)",
+   "store": "Walmart",
+   "price": 75,
+   "was": 150,
+   "notes": "Half off online at Walmart.com - a fun one for Eagles fans.",
+   "at": 1798504800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/walmart-gift-sets/"
+  },
+  {
+   "id": "web-swiss-miss-50ct-amazon-20261229",
+   "item": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50-Count",
+   "store": "Amazon",
+   "price": 5.84,
+   "was": 8.99,
+   "notes": "Clip the 20% off coupon and check out with Subscribe & Save (15% S&S tier gets this price; ~$6.74 at 5%). Cancel anytime after it ships.",
+   "at": 1798504200000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/swiss-miss-hot-chocolate/",
+   "url": "https://www.amazon.com/dp/B07HFKB7D6"
+  },
+  {
+   "id": "web-ugg-enwrap-clogs-20261229",
+   "item": "UGG Women's Enwrap Clogs (3 Colors)",
+   "store": "UGG",
+   "price": 89.99,
+   "was": 175,
+   "notes": "UGG Rewards members (free) get an extra 10% off sale items at checkout (~$81) plus free shipping.",
+   "at": 1798502400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ugg-boots/"
+  },
+  {
+   "id": "web-ugg-classic-mini-enwrap-20261229",
+   "item": "UGG Women's Classic Mini Enwrap Boots (3 Colors)",
+   "store": "UGG",
+   "price": 99.99,
+   "was": 205,
+   "notes": "Extra 10% off for UGG Rewards members (~$90) and free shipping.",
+   "at": 1798502400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ugg-boots/"
+  },
+  {
+   "id": "web-ugg-loria-fur-slides-20261229",
+   "item": "UGG Women's Loria Fur Slides",
+   "store": "UGG",
+   "price": 54.99,
+   "was": 110,
+   "notes": "Extra 10% off for UGG Rewards members (~$49.49) and free shipping.",
+   "at": 1798502400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ugg-boots/"
+  },
+  {
+   "id": "web-ugg-toddler-cabelle-20261229",
+   "item": "UGG Toddler Classic Mini Cabelle Knit Boots",
+   "store": "UGG",
+   "price": 69.99,
+   "was": 135,
+   "notes": "Extra 10% off for UGG Rewards members (~$63) and free shipping.",
+   "at": 1798502400000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/ugg-boots/"
+  },
+  {
+   "id": "web-kind-breakfast-36pk-amazon-20261229",
+   "item": "KIND Breakfast Protein Bars Variety, 36-Pack",
+   "store": "Amazon",
+   "price": 14.8,
+   "was": 29.99,
+   "notes": "Clip the 40% off coupon and choose Subscribe & Save. About $12 with the 15% S&S tier.",
+   "at": 1798501800000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/kind-bars/",
+   "url": "https://www.amazon.com/dp/B0GF43FS9H"
+  },
+  {
+   "id": "web-charmin-forever-roll-kit-amazon-20261229",
+   "item": "Charmin Ultra Soft Forever Roll Starter Kit",
+   "store": "Amazon",
+   "price": 19.97,
+   "was": 37.99,
+   "notes": "Clip the $10 off coupon on the product page.",
+   "at": 1798491000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/product-reviews/charmin-forever-roll/",
+   "url": "https://www.amazon.com/dp/B0FJTLQQ8P"
+  },
+  {
+   "id": "web-centrum-men-gummies-amazon-20261229",
+   "item": "Centrum Men's Multivitamin Gummies, 100-Count",
+   "store": "Amazon",
+   "price": 1.95,
+   "was": 10.76,
+   "notes": "Clip both the $3.97 one-time coupon and the 40% Subscribe & Save coupon, then subscribe. Coupons vary by account.",
+   "at": 1798488600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/centrum-vitamins/",
+   "url": "https://www.amazon.com/dp/B09WYRDXFL"
+  },
+  {
+   "id": "web-centrum-silver-80ct-amazon-20261229",
+   "item": "Centrum Silver Multivitamin for Adults 50+, 80-Count",
+   "store": "Amazon",
+   "price": 3.59,
+   "was": 7.99,
+   "notes": "Clip the $4 off coupon and use Subscribe & Save. Good pick for older relatives.",
+   "at": 1798488600000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/centrum-vitamins/",
+   "url": "https://www.amazon.com/dp/B07MXG24MN"
+  },
+  {
+   "id": "web-gain-laundry-bundle-amazon-20261229",
+   "item": "Gain Laundry 4-Item Bundle (Detergent 99oz, Fabric Softener, Scent Booster, Dryer Sheets)",
+   "store": "Amazon",
+   "price": 18.47,
+   "was": 52.38,
+   "notes": "About $23.47 after 33% off + Subscribe & Save on all four; $18.47 after the P&G $5-back-on-$20 rebate (submit by Mar 14).",
+   "at": 1798487700000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/gain-laundry-detergent/"
+  },
   {
    "id": "web-kindle-colorsoft-16gb-amazon-20261228",
    "item": "Amazon Kindle Colorsoft eReader, 16GB (Black)",
@@ -18,7 +190,7 @@
    "store": "Amazon",
    "price": 69.99,
    "was": 120,
-   "notes": "$69.99 with free shipping. 4 battery-backup outlets + 4 surge-only \u2014 keeps your wifi and PC alive when the power blinks.",
+   "notes": "$69.99 with free shipping. 4 battery-backup outlets + 4 surge-only — keeps your wifi and PC alive when the power blinks.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20597691-apc-be550g-uninterruptible-power-supply-69-99?src=frontpage",
    "at": 1798457932532
@@ -40,7 +212,7 @@
    "store": "Walmart",
    "price": 17.49,
    "was": 35,
-   "notes": "$17.49 at Walmart.com \u2014 half price. Free shipping with Walmart+ or on $35+, or free store pickup.",
+   "notes": "$17.49 at Walmart.com — half price. Free shipping with Walmart+ or on $35+, or free store pickup.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20587350-stanley-20oz-quencher-2-0-17-49?src=frontpage",
    "at": 1798457932532
@@ -68,17 +240,6 @@
    "at": 1798457932532
   },
   {
-   "id": "web-huggies-plus-costco-20261228",
-   "item": "Huggies Plus Baby Diapers, Sizes 3-7 (Costco Members)",
-   "store": "Costco",
-   "price": 39.99,
-   "was": 50,
-   "notes": "$39.99 with free shipping for Costco members. $10 manufacturer's savings through Jan 18, limit 3 per member.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20596821-huggies-plus-diapers-sizes-3-7-various-sizes-39-99-free-shipping-costco-com?src=frontpage",
-   "at": 1798457932532
-  },
-  {
    "id": "web-ridgid-car-kit-homedepot-20261228",
    "item": "RIDGID 7-Pc 1.25\" Car Cleaning Accessory Kit for Wet/Dry Vacs",
    "store": "Home Depot",
@@ -99,19 +260,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20597538-27-piece-dewalt-tough-grip-screwdriver-bit-set-12-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?src=frontpage",
    "at": 1798457932532
-  },
-  {
-   "id": "web-lenovo-ideapad-slim3-bestbuy-dotd-20261228",
-   "item": "Lenovo IdeaPad Slim 3 15.3\" 2K Touchscreen Laptop (Ryzen 7 8840HS, 16GB, 512GB)",
-   "store": "Best Buy",
-   "price": 599.99,
-   "was": 949.99,
-   "notes": "Best Buy Deal of the Day, $350 off; today only.",
-   "at": 1798454345635,
-   "src": "Best Buy",
-   "srcUrl": "https://www.bestbuy.com/dotdemail",
-   "url": "https://www.bestbuy.com/product/lenovo-ideapad-slim-3-15-3-2k-touchscreen-laptop-amd-ryzen-7-8840hs-2023-16gb-memory-512gb-storage-luna-grey/JJGH3FQ8X7/sku/6684928",
-   "expires": 1798524000000
   },
   {
    "id": "web-pegasus42-womens-zappos-20261228",
@@ -312,7 +460,7 @@
   },
   {
    "id": "web-lamere-poulard-cookies-sams-20261227",
-   "item": "La M\u00e8re Poulard French Butter Cookies, 72-Count",
+   "item": "La Mère Poulard French Butter Cookies, 72-Count",
    "store": "Sam's Club",
    "price": 5,
    "was": 14.46,
@@ -359,8 +507,80 @@
    "url": "https://www.samsclub.com/ip/Hello-Kitty-and-Friends-2-in-1-Sketch-Jewelry-Studio/20457022332"
   },
   {
+   "id": "web-sams-decorative-canister-gift-20261227",
+   "item": "Decorative Canister Gift w/ Chocolate Tartelettes, 3-Pack",
+   "store": "Sam's Club",
+   "price": 11.91,
+   "was": 26.88,
+   "notes": "Sam's Club post-holiday clearance; prices vary by club.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/Decorative-Cannister-Gift-3-Pack/19957617251"
+  },
+  {
+   "id": "web-sams-simply-more-walnuts-20261227",
+   "item": "Simply More Cocoa Brownie Walnuts, 24 oz",
+   "store": "Sam's Club",
+   "price": 4.91,
+   "was": 8.98,
+   "notes": "Sam's Club clearance; prices vary by club.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/Simply-More-Cocoa-Brownie-Walnuts-24-oz/20803017189"
+  },
+  {
+   "id": "web-sams-counting-daisies-baby-girl-20261227",
+   "item": "Counting Daisies Baby Girl Holiday Outfit Set",
+   "store": "Sam's Club",
+   "price": 5.81,
+   "was": 12.98,
+   "notes": "Sam's Club clearance; baby boy set is the same price.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/Counting-Daisies-Baby-Girl-Holiday-Outfit-Set/20480354479"
+  },
+  {
+   "id": "web-sams-counting-daisies-baby-boy-20261227",
+   "item": "Counting Daisies Baby Boy Holiday Outfit Set",
+   "store": "Sam's Club",
+   "price": 5.81,
+   "was": 12.98,
+   "notes": "Sam's Club clearance; prices vary by club.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/Counting-Daisies-Baby-Boy-Holiday-Outfit-Set/20472453561"
+  },
+  {
+   "id": "web-sams-lego-kpop-demon-hunters-20261227",
+   "item": "LEGO KPop Demon Hunters Derpy Tiger & Sussie Bird Set (825 Pieces)",
+   "store": "Sam's Club",
+   "price": 39.81,
+   "was": 59.98,
+   "notes": "Sam's Club clearance price; availability varies by club.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/LEGO-Kpop-Demon-Hunters-Derpy-Tiger-and-Sussie-Bird-825-pc/20336413985"
+  },
+  {
+   "id": "web-sams-harry-potter-pet-pajamas-20261227",
+   "item": "Harry Potter Pet Pajamas & Bandana",
+   "store": "Sam's Club",
+   "price": 5.81,
+   "was": 14.98,
+   "notes": "Sam's Club clearance; prices vary by club.",
+   "at": 1798389000000,
+   "src": "Hip2Save",
+   "srcUrl": "https://hip2save.com/deals/sams-club-clearance/",
+   "url": "https://www.samsclub.com/ip/Harry-Potter-Pet-Family-Sleep/20420216999"
+  },
+  {
    "id": "web-ikea-sotenas-armchair-20261227",
-   "item": "IKEA SOTEN\u00c4S Armchair, Hakebo Red",
+   "item": "IKEA SOTENÄS Armchair, Hakebo Red",
    "store": "IKEA",
    "price": 99,
    "was": 199,
@@ -372,7 +592,7 @@
   },
   {
    "id": "web-ikea-ronninge-cart-20261227",
-   "item": "IKEA R\u00d6NNINGE Birch Utility Cart",
+   "item": "IKEA RÖNNINGE Birch Utility Cart",
    "store": "IKEA",
    "price": 139.99,
    "was": 239.99,
@@ -384,7 +604,7 @@
   },
   {
    "id": "web-ikea-daggkapor-throw-20261227",
-   "item": "IKEA DAGGK\u00c5POR Throw, Green",
+   "item": "IKEA DAGGKÅPOR Throw, Green",
    "store": "IKEA",
    "price": 3.99,
    "was": 7.99,
@@ -417,47 +637,14 @@
    "at": 1798371537731
   },
   {
-   "id": "web-hoka-restore-tc-zappos-20261227",
-   "item": "HOKA Unisex Restore TC Slip-On Shoes (2 Colors)",
-   "store": "Zappos",
-   "price": 88,
-   "was": 110,
-   "notes": "$88 with free shipping. Slip-on recovery shoes \u2014 easy on, easy off.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20589534-hoka-men-s-or-women-s-restore-tc-slip-on-shoe-2-colors-88-free-shipping?src=frontpage",
-   "at": 1798371537731
-  },
-  {
    "id": "web-milwaukee-m12-kit-homedepot-20261227",
    "item": "Milwaukee M12 12V Battery & Charger Starter Kit w/ M12 Screwdriver",
    "store": "Home Depot",
    "price": 99,
    "was": 229,
-   "notes": "$99 with free shipping. Battery, charger and the M12 screwdriver in one kit \u2014 $130 under the next best price.",
+   "notes": "$99 with free shipping. Battery, charger and the M12 screwdriver in one kit — $130 under the next best price.",
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20566362-milwaukee-m12-12-volt-lithium-ion-compact-battery-pack-2-0ah-and-charger-starter-kit-w-m12-screwdriver-99?src=frontpage",
-   "at": 1798371537731
-  },
-  {
-   "id": "web-milwaukee-fastback-3pk-homedepot-20261227",
-   "item": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Pack",
-   "store": "Home Depot",
-   "price": 14.97,
-   "was": 28,
-   "notes": "$14.97 with free shipping. Three flip-open utility knives \u2014 one for the truck, one for the junk drawer, one you'll lose anyway lol.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20592945-fastback-compact-folding-utility-knife-set-3-piece-14-97?src=frontpage",
-   "at": 1798371537731
-  },
-  {
-   "id": "web-coleman-65qt-cooler-amazon-20261227",
-   "item": "Coleman 316 Classic Series 65-Qt Wheeled Cooler (Rock Grey)",
-   "store": "Amazon",
-   "price": 40.99,
-   "was": 85,
-   "notes": "$40.99 with free shipping. Keeps ice up to 5 days, holds 101 cans, lid doubles as a seat.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20580633-65-qt-coleman-316-classic-series-insulated-portable-wheeled-cooler-rock-grey-41-free-s-h?src=frontpage",
    "at": 1798371537731
   },
   {
@@ -472,16 +659,6 @@
    "at": 1798371537731
   },
   {
-   "id": "web-otterbox-20w-3pk-woot-20261227",
-   "item": "OtterBox 20W USB-C Wall Chargers, 3-Pack",
-   "store": "Woot",
-   "price": 11.99,
-   "notes": "$11.99 for three 20W USB-C chargers ($4 each). Free shipping for Prime members, otherwise $6 per order. 1-pack $5.99 and 2-pack $9.99 too.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20565741-20w-otterbox-usb-c-wall-charger-value-packs-3-pack-20w-charger-4-00-each-11-99-more-free-shipping-w-prime-or-6-fee-per-order-5-99?src=frontpage",
-   "at": 1798371537731
-  },
-  {
    "id": "web-duke-cannon-soap-jcpenney-20261227",
    "item": "Duke Cannon Big Brick of Soap, 10 oz (Various Scents)",
    "store": "JCPenney",
@@ -491,184 +668,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20593167-duke-cannon-big-ass-brick-of-soap-10oz-white-elephant-pine-lump-of-coal-at-jcpenney-1-79-ac-8-95-shipping-3-95-ship-to-store-free-store-pickup?src=frontpage",
    "at": 1798371537731
-  },
-  {
-   "id": "web-campbells-cream-chicken-226oz-20261226",
-   "item": "Campbell's Condensed Cream of Chicken Soup, 22.6 oz Family Size",
-   "store": "Amazon",
-   "price": 1.03,
-   "was": 2.56,
-   "notes": "Needs Subscribe & Save; free shipping with Prime or on $35+.",
-   "at": 1798344420000,
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20592627-22-6-oz-campbell-s-condensed-cream-of-chicken-soup-cream-of-chicken-1-03-w-s-s"
-  },
-  {
-   "id": "web-target-wondershop-stockings-20261226",
-   "item": "Wondershop Christmas Stockings (Target clearance)",
-   "store": "Target",
-   "price": 8.25,
-   "was": 15,
-   "notes": "Target's Christmas clearance; gift bags, tags and tissue from 41 cents too. Stock varies by store.",
-   "at": 1798344000000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/target-christmas-clearance/"
-  },
-  {
-   "id": "web-nyx-butter-gloss-bling-20261226",
-   "item": "NYX Butter Gloss Bling Lip Gloss",
-   "store": "Amazon",
-   "price": 2.84,
-   "was": 6,
-   "notes": "Lowest with Subscribe & Save (5% shown; 15% brings it near $2.54). Cancel S&S anytime after it ships.",
-   "at": 1798326900000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/nyx-butter-lip-gloss/",
-   "url": "https://www.amazon.com/dp/B0CX74X16K"
-  },
-  {
-   "id": "web-kohls-xmas-stockings-20261226",
-   "item": "Kohl's Christmas Stockings & Holders (clearance)",
-   "store": "Kohl's",
-   "price": 3.99,
-   "was": 9.99,
-   "notes": "After-Christmas clearance up to 65% off; text-signup code SAVE02 takes 15% off select items.",
-   "at": 1798305960000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/kohls-christmas-clearance/"
-  },
-  {
-   "id": "web-old-spice-cologne-set-walmart-20261226",
-   "item": "Old Spice Signature Cologne 2-Piece Gift Set for Men",
-   "store": "Walmart",
-   "price": 17.5,
-   "was": 35,
-   "notes": "Part of Walmart's 50% off beauty and personal care gift sets.",
-   "at": 1798304460000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-gift-sets/"
-  },
-  {
-   "id": "web-olive-june-mani-calendar-walmart-20261226",
-   "item": "Olive & June 12 Days of Mani Magic Manicure Set",
-   "store": "Walmart",
-   "price": 20,
-   "was": 40,
-   "notes": "Half off in Walmart's gift set markdowns; nice to stash as a future gift.",
-   "at": 1798304460000,
-   "src": "Hip2Save",
-   "srcUrl": "https://hip2save.com/deals/walmart-gift-sets/"
-  },
-  {
-   "id": "web-insignia-car-charger-bestbuy-20261226",
-   "item": "Insignia 20W Car Charger Kit w/ 4' USB-C to Lightning Cable (Black)",
-   "store": "Best Buy",
-   "price": 2.99,
-   "was": 12,
-   "notes": "$2.99 clearance with free shipping for My Best Buy members (free to join) or free store pickup where available. Open-box units $1.99 at select stores lol.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20589909-insignia-20w-car-charger-kit-w-4-usb-c-to-lightning-cable-2-99-free-store-pickup-at-best-buy?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-panasonic-cr2032-10pk-amazon-20261226",
-   "item": "Panasonic CR2032 3V Lithium Coin Cell Batteries, 10-Pack",
-   "store": "Amazon",
-   "price": 6.49,
-   "notes": "$6.49 with free shipping with Prime or on $35+ orders. The little coin batteries everything takes \u2014 stock up while they're cheap.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20581002-6-49-or-6-17-10-pk-panasonic-cr2032-3v-lithium-coin-cell-batteries-at-amazon-64-9-each?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-quaker-chewy-58ct-amazon-20261226",
-   "item": "Quaker Chewy Granola Bars 3-Flavor Variety Pack, 58-Count",
-   "store": "Amazon",
-   "price": 8.99,
-   "was": 29,
-   "notes": "$8.99 with free shipping with Prime or on $35+ orders. 58 bars \u2014 lunchboxes handled for a while lol.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20587113-8-99-quaker-chewy-granola-bars-3-flavor-variety-pack-58-pack-at-amazon?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-anchor-hocking-16pc-costco-20261226",
-   "item": "Anchor Hocking TrueSeal Glass Food Storage Set, 16-Piece",
-   "store": "Costco",
-   "price": 22.99,
-   "was": 30,
-   "notes": "$22.99 with free shipping for Costco members. Glass containers with leak-proof lids, plus a dry-erase marker for labeling.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20586810-anchor-hocking-trueseal-16-piece-glass-food-storage-set-22-99-free-shipping-costco-com?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-bentgo-glass-12pc-costco-20261226",
-   "item": "Bentgo Glass Food Storage Container Set w/ Lids, 12-Piece",
-   "store": "Costco",
-   "price": 29.99,
-   "was": 40,
-   "notes": "$29.99 with free shipping for Costco members, while supplies last. Leak-proof glass meal-prep containers, limit 5 per member.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20586816-costco-members-12-pc-bentgo-glass-food-storage-container-set-w-lids-30-free-s-h?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-wyze-solar-cam-pan-2pk-homedepot-20261226",
-   "item": "Wyze Solar Cam Pan 2K HD Solar Smart Security Camera, 2-Pack",
-   "store": "Home Depot",
-   "price": 99.98,
-   "was": 149.98,
-   "notes": "$99.98 with free shipping. Solar charging, pan/tilt, color night vision, spotlight and siren \u2014 no wiring, no battery swaps.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20588223-99-98-fs-hd-wyze-solar-cam-pan-2k-hd-2-pack-smart-security-camera-solar-charging-pan-tilt-color-night-vision-spotlight-siren-2026?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-hoka-arahi8-zappos-20261226",
-   "item": "HOKA Men's Arahi 8 Road Running Shoes (2 Colors)",
-   "store": "Zappos",
-   "price": 97.5,
-   "was": 150,
-   "notes": "$97.50 with free shipping. Stability running shoes; sizes vary by color.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20589516-hoka-men-s-arahi-8-shoe-2-colors-97-50-free-shipping?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-nespresso-100ct-amazon-20261226",
-   "item": "Nespresso Original Dark Roast Variety Pack Espresso Pods, 100-Count",
-   "store": "Amazon",
-   "price": 33.37,
-   "was": 91,
-   "notes": "Select accounts: $33.37 after the 35% clipped coupon plus Subscribe & Save. Free shipping with Prime or on $35+ orders. Check your account \u2014 not everybody sees the coupon.",
-   "src": "Slickdeals",
-   "srcUrl": "https://slickdeals.net/f/20586831-sns-48-46-10-pack-10-count-nespresso-originalline-capsules-dark-roast-variety-at-amazon?src=frontpage",
-   "at": 1798285133659
-  },
-  {
-   "id": "web-ikea-strala-star-20261226",
-   "item": "IKEA STR\u00c5LA Battery LED Star Decorative Light, Silver (10 5/8\")",
-   "store": "IKEA",
-   "price": 7.99,
-   "was": 15.99,
-   "notes": "Half off on IKEA's Last Chance page while supplies last.",
-   "at": 1798281496640,
-   "src": "IKEA",
-   "srcUrl": "https://www.ikea.com/us/en/cat/last-chance/",
-   "url": "https://www.ikea.com/us/en/p/strala-led-decorative-light-battery-operated-star-shaped-silver-color-60633269/"
-  },
-  {
-   "id": "web-ikea-strala-table-red-20261226",
-   "item": "IKEA STR\u00c5LA LED Table Decoration, Red",
-   "store": "IKEA",
-   "price": 9.99,
-   "was": 19.99,
-   "notes": "Half off on IKEA's Last Chance page while supplies last.",
-   "at": 1798281496640,
-   "src": "IKEA",
-   "srcUrl": "https://www.ikea.com/us/en/cat/last-chance/",
-   "url": "https://www.ikea.com/us/en/p/strala-led-table-decoration-red-80638567/"
   }
  ]
 }
