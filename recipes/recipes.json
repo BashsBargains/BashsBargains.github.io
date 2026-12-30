@@ -1,748 +1,802 @@
 {
- "recipes": [
-  {
-   "id": "weeknight-spaghetti-hearty-meat-sauce",
-   "week": "2026-12-23",
-   "name": "Weeknight spaghetti with hearty meat sauce",
-   "blurb": "This week's pick is a one-store Lidl run, no fancy anything lol: 2 lb of ground beef at $8.99, bronze-cut spaghetti at $1.49 and pasta sauce for 99¢, all with the free Lidl Plus app Dec 23-29. Big pot, six plates, about $11.50 total or under $2 a serving.",
-   "serves": 6,
-   "total": 11.47,
-   "cal": 640,
-   "protein": 34,
-   "video": null,
-   "ingredients": [
+  "recipes": [
     {
-     "qty": "2 lb",
-     "item": "ground beef, 80% lean",
-     "store": "Lidl",
-     "price": 8.99,
-     "note": "$8.99 for 32 oz with Lidl Plus app coupon, Lidl sale Dec 23-29"
+      "id": "lidl-pork-tenderloin-roasted-veggies",
+      "week": "2026-12-30",
+      "name": "Garlic pork tenderloin with roasted cauliflower & butternut squash",
+      "blurb": "This week's pick is a one-store Lidl run off the new Dec 30 - Jan 5 ad: Smithfield pork tenderloin at $2.49/lb with Lidl Plus, a whole cauliflower for $2.49 and frozen butternut squash for $1 a bag. Sheet-pan easy, four plates, about $9.50 total or under $2.40 a serving lol.",
+      "serves": 4,
+      "total": 9.47,
+      "cal": 420,
+      "protein": 38,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "~2 lb twin pack",
+          "item": "Smithfield fresh pork tenderloin",
+          "store": "Lidl",
+          "price": 4.98,
+          "note": "$2.49/lb with Lidl Plus app coupon, Lidl sale Dec 30 - Jan 5; total based on a ~2 lb twin pack"
+        },
+        {
+          "qty": "1 head",
+          "item": "cauliflower",
+          "store": "Lidl",
+          "price": 2.49,
+          "note": "$2.49 each, Lidl sale Dec 30 - Jan 5"
+        },
+        {
+          "qty": "2 x 10 oz bags",
+          "item": "Peak Harvest frozen organic steamable butternut squash",
+          "store": "Lidl",
+          "price": 2.0,
+          "note": "$1.00 a bag, Lidl sale Dec 30 - Jan 5"
+        },
+        {
+          "qty": "4 cloves",
+          "item": "garlic, minced (pantry/fridge staple)"
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "olive or vegetable oil"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 1 tsp paprika, 1 tsp Italian seasoning, 1/2 tsp salt, black pepper, pinch of brown sugar if you like"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 425°F. Pat the tenderloins dry and rub all over with the garlic, paprika, Italian seasoning, salt, pepper and 1 tbsp of the oil. Let them sit while the oven heats.",
+        "Cut the cauliflower into florets and toss on a big sheet pan with the frozen butternut squash, the other 1 tbsp oil, salt and pepper. Spread it out so it roasts, not steams.",
+        "Push the veggies to the edges and lay the tenderloins in the middle. Roast 25-30 minutes, until the pork hits 145°F in the thickest part.",
+        "Rest the pork 5 minutes, then slice into medallions and serve over the roasted veggies with the pan juices poured over the top. Leftovers slice great cold for sandwiches lol."
+      ],
+      "type": "Dinner",
+      "season": "Winter"
     },
     {
-     "qty": "1 lb",
-     "item": "bronze-cut spaghetti",
-     "store": "Lidl",
-     "price": 1.49,
-     "note": "$1.49 with Lidl Plus app coupon, Lidl sale Dec 23-29"
+      "id": "weeknight-spaghetti-hearty-meat-sauce",
+      "week": "2026-12-23",
+      "name": "Weeknight spaghetti with hearty meat sauce",
+      "blurb": "This week's pick is a one-store Lidl run, no fancy anything lol: 2 lb of ground beef at $8.99, bronze-cut spaghetti at $1.49 and pasta sauce for 99¢, all with the free Lidl Plus app Dec 23-29. Big pot, six plates, about $11.50 total or under $2 a serving.",
+      "serves": 6,
+      "total": 11.47,
+      "cal": 640,
+      "protein": 34,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2 lb",
+          "item": "ground beef, 80% lean",
+          "store": "Lidl",
+          "price": 8.99,
+          "note": "$8.99 for 32 oz with Lidl Plus app coupon, Lidl sale Dec 23-29"
+        },
+        {
+          "qty": "1 lb",
+          "item": "bronze-cut spaghetti",
+          "store": "Lidl",
+          "price": 1.49,
+          "note": "$1.49 with Lidl Plus app coupon, Lidl sale Dec 23-29"
+        },
+        {
+          "qty": "24 oz jar",
+          "item": "tomato, basil & garlic pasta sauce",
+          "store": "Lidl",
+          "price": 0.99,
+          "note": "99¢ with Lidl Plus app coupon, Lidl sale Dec 23-29"
+        },
+        {
+          "qty": "1",
+          "item": "onion, diced (pantry/fridge staple)"
+        },
+        {
+          "qty": "4 cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "qty": "1 tbsp",
+          "item": "olive or vegetable oil"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 1 tsp Italian seasoning, 1/2 tsp salt, black pepper, pinch of red pepper flakes and a pinch of sugar if you like; grated Parmesan to serve if you have it"
+        }
+      ],
+      "steps": [
+        "Heat 1 tbsp oil in a large pot or deep skillet over medium-high. Add the diced onion and cook 4 minutes, then add the garlic for 30 seconds.",
+        "Add 2 lb ground beef, breaking it up as it browns, 8-10 minutes. Drain off most of the fat, then stir in the Italian seasoning, salt, pepper and red pepper flakes.",
+        "Pour in the 24 oz jar of pasta sauce plus 1/2 cup water. Simmer on low 15 minutes, stirring now and then, while you cook the spaghetti in salted water until just tender. Save 1 cup of the pasta water before draining.",
+        "Toss the spaghetti with the meat sauce and a splash of pasta water until glossy. Serve with Parmesan if you have it. Leftovers reheat great the next day lol."
+      ],
+      "type": "Dinner",
+      "season": "Winter"
     },
     {
-     "qty": "24 oz jar",
-     "item": "tomato, basil & garlic pasta sauce",
-     "store": "Lidl",
-     "price": 0.99,
-     "note": "99¢ with Lidl Plus app coupon, Lidl sale Dec 23-29"
+      "id": "filipino-chicken-adobo-garlicky-green-beans",
+      "week": "2026-12-16",
+      "name": "Filipino-style chicken adobo with garlicky green beans",
+      "blurb": "This week's pick is built straight off the current ads: Aldi's $0.79/lb Perdue drumsticks simmered in soy, vinegar, garlic and bay until the sauce turns glossy, with garlicky green beans over rice. Dinner for four around $6, or about $1.50 a plate lol.",
+      "serves": 4,
+      "total": 6,
+      "cal": 740,
+      "protein": 56,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "3 lb",
+          "item": "chicken drumsticks",
+          "store": "Aldi",
+          "price": 0.79,
+          "note": "$0.79/lb Perdue family pack, Aldi sale Dec 16-22"
+        },
+        {
+          "qty": "1 lb",
+          "item": "French green beans",
+          "store": "Lidl",
+          "price": 2.69,
+          "note": "$2.69, Lidl sale Dec 16-22"
+        },
+        {
+          "qty": "1½ cups",
+          "item": "white rice"
+        },
+        {
+          "qty": "½ cup",
+          "item": "soy sauce"
+        },
+        {
+          "qty": "½ cup",
+          "item": "apple cider or white vinegar"
+        },
+        {
+          "qty": "8 cloves + 2",
+          "item": "garlic, smashed and sliced (split)"
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "qty": "3",
+          "item": "bay leaves"
+        },
+        {
+          "qty": "1 tbsp",
+          "item": "vegetable oil"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 1 tsp coarse black pepper, salt to taste"
+        }
+      ],
+      "steps": [
+        "Pat 3 lb chicken drumsticks dry. Heat 1 Tbsp oil in a Dutch oven over medium-high and brown them on two sides, about 8 minutes. Pour off the extra fat.",
+        "Add 8 smashed garlic cloves and stir 30 seconds. Add ½ cup soy sauce, ½ cup vinegar, 1 cup water, 2 Tbsp brown sugar, 3 bay leaves and 1 tsp coarse black pepper. Cover and simmer 25 minutes, turning once. Meanwhile, cook 1½ cups rice.",
+        "Uncover, raise the heat to medium-high and boil 10–12 minutes, spooning the sauce over the chicken, until it turns glossy and the drumsticks reach at least 165°F. Discard the bay leaves.",
+        "Steam 1 lb green beans 4 minutes, then toss with 2 sliced garlic cloves sizzled in a spoonful of fat from the pot. Serve the chicken and beans over rice with plenty of sauce."
+      ],
+      "type": "Dinner",
+      "season": "Winter"
     },
     {
-     "qty": "1",
-     "item": "onion, diced (pantry/fridge staple)"
+      "id": "maple-dijon-salmon-garlic-potatoes-smoky-cauliflower",
+      "week": "2026-12-09",
+      "name": "Maple-Dijon glazed salmon with garlicky roasted potatoes & smoky cauliflower",
+      "blurb": "A cozy one-pan supper: salmon brushed with a sticky maple-Dijon glaze, roasted next to crispy garlic potatoes and smoky paprika cauliflower. ShopRite's $7.99/lb salmon keeps dinner for four around $17, or about $4.25 a plate.",
+      "serves": 4,
+      "total": 17,
+      "cal": 700,
+      "protein": 41,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "1½ lb",
+          "item": "fresh Atlantic salmon fillet, cut into 4 pieces",
+          "store": "ShopRite",
+          "price": 7.99,
+          "note": "$7.99/lb, ShopRite sale thru Dec 12"
+        },
+        {
+          "qty": "1 head",
+          "item": "cauliflower, cut into bite-size florets",
+          "store": "ShopRite",
+          "price": 1.99,
+          "note": "$1.99 each, ShopRite sale thru Dec 12"
+        },
+        {
+          "qty": "2 lb",
+          "item": "yellow potatoes, cut into 1-inch chunks",
+          "store": "ShopRite",
+          "price": 1.99,
+          "note": "$1.99 for a 5 lb bag, ShopRite sale thru Dec 12"
+        },
+        {
+          "qty": "3 tbsp",
+          "item": "maple syrup (or honey)"
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "Dijon mustard"
+        },
+        {
+          "qty": "1 tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "qty": "4 cloves",
+          "item": "garlic, minced (split)"
+        },
+        {
+          "qty": "1",
+          "item": "lemon"
+        },
+        {
+          "qty": "3 tbsp",
+          "item": "olive or vegetable oil (split)"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: kosher salt, black pepper, 1 tsp smoked paprika, ½ tsp garlic powder, a pinch of red pepper flakes, chopped parsley if you have it"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 425°F. Toss the potatoes with 1½ tbsp oil, half the garlic, ½ tsp salt and pepper. Spread them on one side of a large sheet pan and roast 15 minutes.",
+        "Meanwhile, toss the cauliflower with the remaining 1½ tbsp oil, the smoked paprika, garlic powder, red pepper flakes and ½ tsp salt. Stir the maple syrup, Dijon, soy sauce, the rest of the garlic and 1 tsp lemon juice together for the glaze.",
+        "After 15 minutes, flip the potatoes and add the cauliflower to the pan (use a second pan if it's crowded). Roast 10 more minutes.",
+        "Push the vegetables aside and lay the salmon on the pan, skin side down. Pat it dry, season lightly with salt and pepper, and brush on about two-thirds of the glaze. Roast 10–12 minutes, until the salmon flakes easily and reaches 145°F in the thickest part.",
+        "Turn on the broiler for the last 1–2 minutes to make the glaze bubble and caramelize (watch it so it doesn't burn). Brush the salmon with the remaining glaze, squeeze the rest of the lemon over the vegetables, sprinkle with parsley and serve."
+      ],
+      "type": "Dinner",
+      "season": "Winter"
     },
     {
-     "qty": "4 cloves",
-     "item": "garlic, minced"
+      "id": "garlic-butter-ribeye-roasted-potatoes-honey-balsamic-sprouts",
+      "week": "2026-12-02",
+      "name": "Garlic-butter ribeye with crispy roasted potatoes & honey-balsamic Brussels sprouts",
+      "blurb": "Steakhouse night at home. Grass-fed ribeyes get a hard sear, then a garlic-herb butter baste, next to crispy potatoes and Brussels sprouts tossed in honey and balsamic. Lidl's $6.79 ribeyes keep the whole dinner around $18, or about $9 a plate.",
+      "serves": 2,
+      "total": 18,
+      "cal": 1150,
+      "protein": 62,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2 (10 oz each)",
+          "item": "grass-fed ribeye steaks",
+          "store": "Lidl",
+          "price": 6.79,
+          "note": "$6.79 each with the Lidl Plus app, sale thru Dec 8"
+        },
+        {
+          "qty": "1 lb",
+          "item": "Brussels sprouts, halved",
+          "store": "Lidl",
+          "price": 1.99,
+          "note": "$1.99, Lidl sale thru Dec 8"
+        },
+        {
+          "qty": "1½ lb",
+          "item": "baby or Yukon Gold potatoes, halved"
+        },
+        {
+          "qty": "4 tbsp",
+          "item": "butter"
+        },
+        {
+          "qty": "6 cloves",
+          "item": "garlic, smashed"
+        },
+        {
+          "qty": "3 sprigs",
+          "item": "fresh rosemary or thyme (or 1 tsp dried)"
+        },
+        {
+          "qty": "3 tbsp",
+          "item": "olive or vegetable oil (split)"
+        },
+        {
+          "qty": "1 tbsp each",
+          "item": "honey and balsamic vinegar"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: kosher salt, black pepper, ½ tsp garlic powder, ½ tsp smoked paprika, a pinch of red pepper flakes"
+        }
+      ],
+      "steps": [
+        "Take the steaks out of the fridge 30–40 minutes before cooking. Pat them very dry and season both sides with about 1 tsp kosher salt total, plenty of black pepper, the garlic powder and the smoked paprika. Heat the oven to 425°F.",
+        "Toss the potatoes with 1 tbsp oil, salt and pepper, and the Brussels sprouts with 1 tbsp oil, salt, pepper and the red pepper flakes. Spread them cut side down on a sheet pan (use two if crowded) and roast 25–30 minutes, until browned and tender.",
+        "About 15 minutes before the vegetables are done, heat a cast-iron or heavy skillet over high heat until it just starts to smoke. Add the last 1 tbsp oil and sear the steaks 3–4 minutes per side without moving them, so they build a dark crust.",
+        "Turn the heat to medium. Add the butter, garlic and herbs. Tilt the pan and spoon the foaming butter over the steaks for 1–2 minutes, until they reach 130°F for medium-rare or 145°F for medium (the USDA-recommended temperature).",
+        "Rest the steaks 5–10 minutes. Meanwhile, toss the hot sprouts with the honey and balsamic. Slice the steak against the grain and spoon the garlic butter from the pan over the steak and potatoes."
+      ],
+      "type": "Dinner",
+      "season": "Winter"
     },
     {
-     "qty": "1 tbsp",
-     "item": "olive or vegetable oil"
+      "id": "cajun-butter-turkey-breast-hot-honey-sweet-potatoes",
+      "week": "2026-11-25",
+      "name": "Cajun-butter turkey breast with hot honey sweet potatoes & 10-minute cranberry sauce",
+      "blurb": "A whole Thanksgiving plate without roasting a whole bird. A turkey breast roast gets rubbed in garlicky Cajun butter, then served with sweet potatoes in a sticky hot honey glaze and homemade cranberry sauce that takes 10 minutes. Target's $10.99 Butterball roast keeps it around $2.70 a plate.",
+      "serves": 6,
+      "total": 16,
+      "cal": 750,
+      "protein": 52,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "3 lb",
+          "item": "Butterball boneless turkey breast roast (thawed; save the gravy packet if it has one)",
+          "store": "Target",
+          "price": 10.99,
+          "note": "$10.99, Target sale thru Nov 28"
+        },
+        {
+          "qty": "3 lb",
+          "item": "sweet potatoes, cut into 1-inch chunks",
+          "store": "Acme",
+          "price": 0.49,
+          "note": "$0.49/lb, Acme sale thru Nov 26"
+        },
+        {
+          "qty": "12 oz bag",
+          "item": "fresh cranberries",
+          "store": "ShopRite",
+          "price": 0.79,
+          "note": "$0.79, ShopRite sale thru Nov 28"
+        },
+        {
+          "qty": "5 tbsp",
+          "item": "butter, softened (split)",
+          "store": "Acme",
+          "price": 1.99,
+          "note": "$1.99/lb, Acme sale thru Nov 26"
+        },
+        {
+          "qty": "1",
+          "item": "orange (juice + zest)"
+        },
+        {
+          "qty": "3 cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "qty": "¾ cup",
+          "item": "sugar"
+        },
+        {
+          "qty": "3 tbsp",
+          "item": "honey"
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "olive oil"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 2 tsp Cajun seasoning, 1½ tsp smoked paprika (split), ½ tsp dried thyme, ½–1 tsp red pepper flakes or a few dashes of hot sauce, salt and pepper"
+        }
+      ],
+      "steps": [
+        "If your roast is frozen, thaw it in the fridge for 1–2 days. Heat the oven to 375°F.",
+        "Make the Cajun butter: mash 4 tbsp softened butter with the garlic, Cajun seasoning, 1 tsp smoked paprika and the thyme. Pat the turkey dry and rub the butter all over it. Leave the netting on.",
+        "Roast the turkey on a foil-lined sheet pan for 1½–2 hours, spooning the pan juices over it halfway through. It's done when the thickest part reads 165°F. Rest 15 minutes before slicing.",
+        "When the turkey has about 45 minutes left, toss the sweet potatoes with the olive oil, ½ tsp smoked paprika, salt and pepper on a second sheet pan. Roast 35–40 minutes, flipping halfway, until browned and tender.",
+        "While everything roasts, make the cranberry sauce: simmer the cranberries, sugar, juice of the orange plus enough water to make ¾ cup, a little zest and a pinch of salt for about 10 minutes, until the berries pop. It thickens as it cools, and you can make it days ahead.",
+        "Hot honey: warm the honey, the last 1 tbsp butter and the red pepper flakes or hot sauce until melted. Toss with the hot sweet potatoes.",
+        "Slice the turkey, spoon the pan juices over it and serve with the hot honey sweet potatoes and cranberry sauce."
+      ],
+      "type": "Dinner",
+      "season": "Fall"
     },
     {
-     "qty": "",
-     "item": "seasoning: 1 tsp Italian seasoning, 1/2 tsp salt, black pepper, pinch of red pepper flakes and a pinch of sugar if you like; grated Parmesan to serve if you have it"
+      "id": "cuban-mojo-pork-black-beans",
+      "week": "2026-11-11",
+      "name": "Cuban mojo pork loin with garlicky black beans & rice",
+      "blurb": "Pork loin soaked in a bright, garlicky citrus mojo, roasted and sliced thin, then drizzled with more mojo over rice and black beans. Big flavor for about $1.50 a plate, thanks to ShopRite's $1.49/lb pork loin.",
+      "serves": 6,
+      "total": 9,
+      "cal": 640,
+      "protein": 51,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2½ lb",
+          "item": "boneless pork loin (cut from the combo pack; freeze the rest)",
+          "store": "ShopRite",
+          "price": 1.49,
+          "note": "$1.49/lb, ShopRite sale thru Nov 14"
+        },
+        {
+          "qty": "2 cans",
+          "item": "Bush's black beans, drained",
+          "store": "Acme",
+          "price": 1.67,
+          "note": "3 for $5, Acme sale thru Nov 12"
+        },
+        {
+          "qty": "1",
+          "item": "orange (juice + a little zest)"
+        },
+        {
+          "qty": "2",
+          "item": "limes, plus wedges for serving"
+        },
+        {
+          "qty": "8 cloves",
+          "item": "garlic, minced (split)"
+        },
+        {
+          "qty": "½",
+          "item": "yellow onion, diced",
+          "store": "Acme",
+          "price": 1.49,
+          "note": "from the $1.49 bag"
+        },
+        {
+          "qty": "1½ cups",
+          "item": "uncooked long-grain white rice"
+        },
+        {
+          "qty": "4 tbsp",
+          "item": "olive oil (split)"
+        },
+        {
+          "qty": "",
+          "item": "cilantro or green onions, chopped (optional)"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 2½ tsp cumin (split), 2 tsp dried oregano, 1 bay leaf, 1½ tsp salt, ½ tsp pepper, pinch of red pepper flakes"
+        }
+      ],
+      "steps": [
+        "Make the mojo: whisk the juice of the orange and 2 limes, a little orange zest, 6 minced garlic cloves, 3 tbsp olive oil, 2 tsp cumin, the oregano, salt, pepper and red pepper flakes. Set half aside for serving.",
+        "Pour the other half over the pork and marinate at least 30 minutes, or overnight in the fridge for the most flavor.",
+        "Roast the pork on a foil-lined pan at 400°F for 45–55 minutes, until the center reads 145°F. Rest 10 minutes, then slice thin.",
+        "Meanwhile cook the rice. In a saucepan, soften the onion and the last 2 garlic cloves in 1 tbsp oil, then add the beans, ½ tsp cumin, the bay leaf and ½ cup water. Simmer 10 minutes, mashing a few beans to thicken, and finish with a squeeze of lime.",
+        "Spoon the reserved mojo over the sliced pork. Serve over rice with the beans, lime wedges and cilantro."
+      ],
+      "type": "Dinner",
+      "season": "Any season"
+    },
+    {
+      "id": "cajun-garlic-butter-shrimp-sausage",
+      "week": "2026-10-28",
+      "name": "Cajun garlic-butter shrimp & sausage over rice",
+      "blurb": "Big jumbo shrimp and browned sausage in a spicy, garlicky Cajun butter sauce, spooned over rice. Tastes like a night out, done in about 30 minutes. Acme had the extra-jumbo shrimp at $7.99/lb and Hatfield sausage 2 for $6.",
+      "serves": 5,
+      "total": 24,
+      "cal": 790,
+      "protein": 55,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2 lb",
+          "item": "extra jumbo raw shrimp (16–20 ct), peeled and deveined",
+          "store": "Acme",
+          "price": 7.99,
+          "note": "$7.99/lb, Acme sale thru Oct 29"
+        },
+        {
+          "qty": "1 lb",
+          "item": "Hatfield fresh ground sausage",
+          "store": "Acme",
+          "price": 3.0,
+          "note": "2 for $6"
+        },
+        {
+          "qty": "4 tbsp",
+          "item": "butter",
+          "store": "Acme",
+          "price": 3.33,
+          "note": "$3.33/lb, you'll use one stick"
+        },
+        {
+          "qty": "1",
+          "item": "yellow onion, diced",
+          "store": "ShopRite",
+          "price": 1.99,
+          "note": "from the 3 lb bag"
+        },
+        {
+          "qty": "1",
+          "item": "green or red bell pepper, diced"
+        },
+        {
+          "qty": "6 cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "qty": "2 cups",
+          "item": "uncooked long-grain white rice"
+        },
+        {
+          "qty": "½ cup",
+          "item": "chicken broth"
+        },
+        {
+          "qty": "1",
+          "item": "lemon"
+        },
+        {
+          "qty": "1 bunch",
+          "item": "green onions or parsley, chopped"
+        },
+        {
+          "qty": "",
+          "item": "seasoning: 1½ tbsp Cajun seasoning (split), 1 tsp smoked paprika, ½ tsp red pepper flakes, hot sauce to taste"
+        }
+      ],
+      "steps": [
+        "Cook the rice. Pat the shrimp dry and toss with 1 tbsp of the Cajun seasoning and the smoked paprika.",
+        "Brown the sausage in a large skillet over medium-high heat, breaking it into chunky crumbles, until no pink is left and it reaches 160°F. Move to a plate and leave about 1 tbsp of the fat in the pan.",
+        "Add the onion and bell pepper and cook 4–5 minutes until soft. Push them to the side.",
+        "Add 1 tbsp butter and the shrimp in a single layer. Cook 1½–2 minutes per side until pink and opaque all the way through (145°F). Don't overcook or they turn rubbery. Move to the plate with the sausage.",
+        "Turn the heat to medium. Add the rest of the butter, the garlic, red pepper flakes and the last ½ tbsp Cajun seasoning; stir 1 minute. Pour in the broth and the juice of half the lemon and simmer 1–2 minutes until it thickens a little.",
+        "Return the shrimp and sausage, toss to coat in the sauce, and add hot sauce to taste. Spoon over rice and finish with green onions and lemon wedges."
+      ],
+      "type": "Dinner",
+      "season": "Any season"
+    },
+    {
+      "id": "butternut-squash-sausage-pasta",
+      "week": "2026-10-28",
+      "name": "Butternut squash & sausage pasta in brown butter cream",
+      "blurb": "Roasted butternut squash, crumbled sausage and nutty brown butter with sage and Parmesan. Cozy, rich, and the squash was just 99¢/lb at Acme.",
+      "serves": 6,
+      "total": 12,
+      "cal": 730,
+      "protein": 26,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "1 (about 2½ lb)",
+          "item": "butternut squash, peeled and cut in ¾-inch cubes",
+          "store": "Acme",
+          "price": 0.99,
+          "note": "99¢/lb, Acme sale thru Oct 29"
+        },
+        {
+          "qty": "1 lb",
+          "item": "Hatfield fresh ground sausage",
+          "store": "Acme",
+          "price": 3.0,
+          "note": "2 for $6"
+        },
+        {
+          "qty": "¾ cup",
+          "item": "heavy cream",
+          "store": "Acme",
+          "price": 3.33,
+          "note": "from the 16 oz"
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "butter",
+          "store": "Acme",
+          "price": 3.33,
+          "note": "$3.33/lb"
+        },
+        {
+          "qty": "1 lb",
+          "item": "rigatoni or penne"
+        },
+        {
+          "qty": "½",
+          "item": "yellow onion, diced"
+        },
+        {
+          "qty": "4 cloves",
+          "item": "garlic, minced"
+        },
+        {
+          "qty": "½ cup",
+          "item": "grated Parmesan, plus more for topping"
+        },
+        {
+          "qty": "8–10",
+          "item": "fresh sage leaves, sliced (or 1 tsp dried sage)"
+        },
+        {
+          "qty": "",
+          "item": "olive oil, salt, pepper, ¼ tsp red pepper flakes, a pinch of nutmeg"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 425°F. Toss the squash with 2 tbsp olive oil, salt and pepper and roast on a sheet pan 25–30 minutes, flipping once, until soft and browned at the edges.",
+        "Meanwhile, boil the pasta in salted water. Save 1 cup of the pasta water before draining.",
+        "Brown the sausage and onion in a large skillet over medium-high, breaking it up, until no pink is left and it reaches 160°F. Move to a plate.",
+        "Melt the butter in the same pan over medium heat and let it foam and turn golden brown and nutty, 2–3 minutes. Add the sage, garlic and red pepper flakes and stir 1 minute.",
+        "Mash about a third of the roasted squash and stir it into the pan with the cream and nutmeg. Simmer 2 minutes, then add the Parmesan and splashes of pasta water until silky.",
+        "Add the pasta, sausage and the rest of the squash and toss. Taste for salt and serve with more Parmesan."
+      ],
+      "type": "Dinner",
+      "season": "Fall"
+    },
+    {
+      "id": "hot-honey-sheet-pan-chicken-squash",
+      "week": "2026-10-28",
+      "name": "Hot honey sheet-pan chicken with acorn squash & mini potatoes",
+      "blurb": "Crispy-skinned chicken thighs roasted over squash and potatoes, then glazed with sweet-spicy hot honey butter. One pan, almost no cleanup, and the thighs were 99¢/lb at Acme.",
+      "serves": 4,
+      "total": 10,
+      "cal": 800,
+      "protein": 46,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "3 lb (about 8)",
+          "item": "bone-in, skin-on chicken thighs",
+          "store": "Acme",
+          "price": 0.99,
+          "note": "99¢/lb, Acme sale thru Oct 29"
+        },
+        {
+          "qty": "1",
+          "item": "acorn squash, seeded and cut in wedges",
+          "store": "Acme",
+          "price": 0.99,
+          "note": "99¢/lb"
+        },
+        {
+          "qty": "1½ lb",
+          "item": "red or gold mini potatoes, halved",
+          "store": "Acme",
+          "price": 2.99
+        },
+        {
+          "qty": "2 tbsp",
+          "item": "butter",
+          "store": "Acme",
+          "price": 3.33,
+          "note": "$3.33/lb"
+        },
+        {
+          "qty": "1",
+          "item": "red onion, cut in wedges"
+        },
+        {
+          "qty": "",
+          "item": "hot honey: ¼ cup honey, 1–2 tsp red pepper flakes or hot sauce, 1 tsp apple cider vinegar"
+        },
+        {
+          "qty": "",
+          "item": "rub: 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp dried thyme, 1½ tsp salt, ½ tsp pepper, 3 tbsp olive oil"
+        }
+      ],
+      "steps": [
+        "Heat the oven to 425°F. Mix the rub spices with the salt and pepper.",
+        "Toss the potatoes, squash and onion with 2 tbsp olive oil and half the rub and spread on a large sheet pan.",
+        "Pat the chicken very dry, rub with the last 1 tbsp oil and the rest of the rub, and nestle skin-side up on top of the vegetables.",
+        "Roast 35–40 minutes until the skin is crisp and the thickest thigh reads at least 165°F (175°F is even more tender).",
+        "While it roasts, warm the butter, honey, pepper flakes and vinegar in a small pot until melted and bubbly.",
+        "Brush the hot honey over the chicken and squash, roast 3 more minutes to set the glaze, and drizzle the rest on at the table."
+      ],
+      "type": "Dinner",
+      "season": "Fall"
+    },
+    {
+      "id": "korean-beef-rice-bowls",
+      "week": "2026-10-21",
+      "name": "Korean-style ground beef rice bowls",
+      "blurb": "Sweet-salty garlic beef over rice with a runny fried egg and quick garlicky spinach. Twenty minutes, one skillet, and ShopRite's $2.99 ground beef makes it about $2.30 a bowl.",
+      "serves": 5,
+      "total": 11.5,
+      "cal": 720,
+      "protein": 46,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2 lb",
+          "item": "80% lean ground beef",
+          "store": "ShopRite",
+          "price": 2.99,
+          "note": "$2.99/lb"
+        },
+        {
+          "qty": "5",
+          "item": "large eggs",
+          "store": "ShopRite",
+          "price": 2.49,
+          "note": "from the dozen"
+        },
+        {
+          "qty": "1 bag",
+          "item": "fresh spinach",
+          "store": "Acme",
+          "price": 1.0
+        },
+        {
+          "qty": "1 bunch",
+          "item": "green onions, sliced"
+        },
+        {
+          "qty": "2 cups",
+          "item": "uncooked white rice (or jasmine)"
+        },
+        {
+          "qty": "4 cloves",
+          "item": "garlic, minced (plus 1 more for the spinach)"
+        },
+        {
+          "qty": "1 tbsp",
+          "item": "fresh ginger, grated (or 1 tsp ground ginger)"
+        },
+        {
+          "qty": "",
+          "item": "sauce: ⅓ cup soy sauce, ¼ cup brown sugar, 1 tbsp sesame oil, 1 tsp red pepper flakes or gochujang to taste"
+        },
+        {
+          "qty": "",
+          "item": "sesame seeds for topping (optional)"
+        }
+      ],
+      "steps": [
+        "Cook the rice. While it cooks, stir together the soy sauce, brown sugar, sesame oil and red pepper flakes (or gochujang).",
+        "Brown the beef in a large skillet over medium-high heat, breaking it up, until no pink is left and it reaches 160°F. Spoon off most of the fat.",
+        "Add the garlic and ginger and cook 1 minute, then pour in the sauce and simmer 2–3 minutes until it coats the beef.",
+        "In a second pan, wilt the spinach with a little oil, a pinch of salt and 1 clove of garlic, about 2 minutes. Move it to a plate.",
+        "Fry the eggs in the same pan until the whites are fully set (cook the yolks firm for kids, pregnant folks or older relatives).",
+        "Build bowls: rice, beef, spinach and an egg on top. Finish with green onions and sesame seeds."
+      ],
+      "type": "Dinner",
+      "season": "Any season"
+    },
+    {
+      "id": "smash-burger-tacos",
+      "week": "2026-10-14",
+      "name": "Smash burger tacos",
+      "blurb": "Ground beef smashed right onto the tortilla. Crispy edges, melty cheese, done in 15 minutes, and Lidl's 2 lb beef deal feeds the whole family.",
+      "serves": 5,
+      "total": 10.9,
+      "cal": 780,
+      "protein": 41,
+      "video": null,
+      "ingredients": [
+        {
+          "qty": "2 lb",
+          "item": "80% lean ground beef",
+          "store": "Lidl",
+          "price": 7.99
+        },
+        {
+          "qty": "1 cup",
+          "item": "shredded cheese",
+          "store": "Lidl",
+          "price": 4.99,
+          "note": "from the 32 oz bag"
+        },
+        {
+          "qty": "½ head",
+          "item": "iceberg lettuce, shredded",
+          "store": "Lidl",
+          "price": 2.49
+        },
+        {
+          "qty": "1",
+          "item": "red onion, sliced thin",
+          "store": "Lidl",
+          "price": 1.59
+        },
+        {
+          "qty": "10",
+          "item": "small taco-size flour tortillas"
+        },
+        {
+          "qty": "",
+          "item": "pickles, mayo, ketchup and mustard for the sauce"
+        }
+      ],
+      "steps": [
+        "Roll the beef into 10 balls and season with salt and pepper.",
+        "Press a ball flat onto each tortilla, all the way to the edges.",
+        "Cook meat side down in a hot skillet 3 minutes, flip, add cheese and cook 1 more minute.",
+        "Mix mayo, ketchup, mustard and chopped pickles. Top the tacos with sauce, lettuce and onion."
+      ],
+      "type": "Dinner",
+      "season": "Any season"
     }
-   ],
-   "steps": [
-    "Heat 1 tbsp oil in a large pot or deep skillet over medium-high. Add the diced onion and cook 4 minutes, then add the garlic for 30 seconds.",
-    "Add 2 lb ground beef, breaking it up as it browns, 8-10 minutes. Drain off most of the fat, then stir in the Italian seasoning, salt, pepper and red pepper flakes.",
-    "Pour in the 24 oz jar of pasta sauce plus 1/2 cup water. Simmer on low 15 minutes, stirring now and then, while you cook the spaghetti in salted water until just tender. Save 1 cup of the pasta water before draining.",
-    "Toss the spaghetti with the meat sauce and a splash of pasta water until glossy. Serve with Parmesan if you have it. Leftovers reheat great the next day lol."
-   ],
-   "type": "Dinner",
-   "season": "Winter"
-  },
-  {
-   "id": "filipino-chicken-adobo-garlicky-green-beans",
-   "week": "2026-12-16",
-   "name": "Filipino-style chicken adobo with garlicky green beans",
-   "blurb": "This week's pick is built straight off the current ads: Aldi's $0.79/lb Perdue drumsticks simmered in soy, vinegar, garlic and bay until the sauce turns glossy, with garlicky green beans over rice. Dinner for four around $6, or about $1.50 a plate lol.",
-   "serves": 4,
-   "total": 6,
-   "cal": 740,
-   "protein": 56,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "3 lb",
-     "item": "chicken drumsticks",
-     "store": "Aldi",
-     "price": 0.79,
-     "note": "$0.79/lb Perdue family pack, Aldi sale Dec 16-22"
-    },
-    {
-     "qty": "1 lb",
-     "item": "French green beans",
-     "store": "Lidl",
-     "price": 2.69,
-     "note": "$2.69, Lidl sale Dec 16-22"
-    },
-    {
-     "qty": "1½ cups",
-     "item": "white rice"
-    },
-    {
-     "qty": "½ cup",
-     "item": "soy sauce"
-    },
-    {
-     "qty": "½ cup",
-     "item": "apple cider or white vinegar"
-    },
-    {
-     "qty": "8 cloves + 2",
-     "item": "garlic, smashed and sliced (split)"
-    },
-    {
-     "qty": "2 tbsp",
-     "item": "brown sugar"
-    },
-    {
-     "qty": "3",
-     "item": "bay leaves"
-    },
-    {
-     "qty": "1 tbsp",
-     "item": "vegetable oil"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: 1 tsp coarse black pepper, salt to taste"
-    }
-   ],
-   "steps": [
-    "Pat 3 lb chicken drumsticks dry. Heat 1 Tbsp oil in a Dutch oven over medium-high and brown them on two sides, about 8 minutes. Pour off the extra fat.",
-    "Add 8 smashed garlic cloves and stir 30 seconds. Add ½ cup soy sauce, ½ cup vinegar, 1 cup water, 2 Tbsp brown sugar, 3 bay leaves and 1 tsp coarse black pepper. Cover and simmer 25 minutes, turning once. Meanwhile, cook 1½ cups rice.",
-    "Uncover, raise the heat to medium-high and boil 10–12 minutes, spooning the sauce over the chicken, until it turns glossy and the drumsticks reach at least 165°F. Discard the bay leaves.",
-    "Steam 1 lb green beans 4 minutes, then toss with 2 sliced garlic cloves sizzled in a spoonful of fat from the pot. Serve the chicken and beans over rice with plenty of sauce."
-   ],
-   "type": "Dinner",
-   "season": "Winter"
-  },
-  {
-   "id": "maple-dijon-salmon-garlic-potatoes-smoky-cauliflower",
-   "week": "2026-12-09",
-   "name": "Maple-Dijon glazed salmon with garlicky roasted potatoes & smoky cauliflower",
-   "blurb": "A cozy one-pan supper: salmon brushed with a sticky maple-Dijon glaze, roasted next to crispy garlic potatoes and smoky paprika cauliflower. ShopRite's $7.99/lb salmon keeps dinner for four around $17, or about $4.25 a plate.",
-   "serves": 4,
-   "total": 17,
-   "cal": 700,
-   "protein": 41,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "1½ lb",
-     "item": "fresh Atlantic salmon fillet, cut into 4 pieces",
-     "store": "ShopRite",
-     "price": 7.99,
-     "note": "$7.99/lb, ShopRite sale thru Dec 12"
-    },
-    {
-     "qty": "1 head",
-     "item": "cauliflower, cut into bite-size florets",
-     "store": "ShopRite",
-     "price": 1.99,
-     "note": "$1.99 each, ShopRite sale thru Dec 12"
-    },
-    {
-     "qty": "2 lb",
-     "item": "yellow potatoes, cut into 1-inch chunks",
-     "store": "ShopRite",
-     "price": 1.99,
-     "note": "$1.99 for a 5 lb bag, ShopRite sale thru Dec 12"
-    },
-    {
-     "qty": "3 tbsp",
-     "item": "maple syrup (or honey)"
-    },
-    {
-     "qty": "2 tbsp",
-     "item": "Dijon mustard"
-    },
-    {
-     "qty": "1 tbsp",
-     "item": "soy sauce"
-    },
-    {
-     "qty": "4 cloves",
-     "item": "garlic, minced (split)"
-    },
-    {
-     "qty": "1",
-     "item": "lemon"
-    },
-    {
-     "qty": "3 tbsp",
-     "item": "olive or vegetable oil (split)"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: kosher salt, black pepper, 1 tsp smoked paprika, ½ tsp garlic powder, a pinch of red pepper flakes, chopped parsley if you have it"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 425°F. Toss the potatoes with 1½ tbsp oil, half the garlic, ½ tsp salt and pepper. Spread them on one side of a large sheet pan and roast 15 minutes.",
-    "Meanwhile, toss the cauliflower with the remaining 1½ tbsp oil, the smoked paprika, garlic powder, red pepper flakes and ½ tsp salt. Stir the maple syrup, Dijon, soy sauce, the rest of the garlic and 1 tsp lemon juice together for the glaze.",
-    "After 15 minutes, flip the potatoes and add the cauliflower to the pan (use a second pan if it's crowded). Roast 10 more minutes.",
-    "Push the vegetables aside and lay the salmon on the pan, skin side down. Pat it dry, season lightly with salt and pepper, and brush on about two-thirds of the glaze. Roast 10–12 minutes, until the salmon flakes easily and reaches 145°F in the thickest part.",
-    "Turn on the broiler for the last 1–2 minutes to make the glaze bubble and caramelize (watch it so it doesn't burn). Brush the salmon with the remaining glaze, squeeze the rest of the lemon over the vegetables, sprinkle with parsley and serve."
-   ],
-   "type": "Dinner",
-   "season": "Winter"
-  },
-  {
-   "id": "garlic-butter-ribeye-roasted-potatoes-honey-balsamic-sprouts",
-   "week": "2026-12-02",
-   "name": "Garlic-butter ribeye with crispy roasted potatoes & honey-balsamic Brussels sprouts",
-   "blurb": "Steakhouse night at home. Grass-fed ribeyes get a hard sear, then a garlic-herb butter baste, next to crispy potatoes and Brussels sprouts tossed in honey and balsamic. Lidl's $6.79 ribeyes keep the whole dinner around $18, or about $9 a plate.",
-   "serves": 2,
-   "total": 18,
-   "cal": 1150,
-   "protein": 62,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "2 (10 oz each)",
-     "item": "grass-fed ribeye steaks",
-     "store": "Lidl",
-     "price": 6.79,
-     "note": "$6.79 each with the Lidl Plus app, sale thru Dec 8"
-    },
-    {
-     "qty": "1 lb",
-     "item": "Brussels sprouts, halved",
-     "store": "Lidl",
-     "price": 1.99,
-     "note": "$1.99, Lidl sale thru Dec 8"
-    },
-    {
-     "qty": "1½ lb",
-     "item": "baby or Yukon Gold potatoes, halved"
-    },
-    {
-     "qty": "4 tbsp",
-     "item": "butter"
-    },
-    {
-     "qty": "6 cloves",
-     "item": "garlic, smashed"
-    },
-    {
-     "qty": "3 sprigs",
-     "item": "fresh rosemary or thyme (or 1 tsp dried)"
-    },
-    {
-     "qty": "3 tbsp",
-     "item": "olive or vegetable oil (split)"
-    },
-    {
-     "qty": "1 tbsp each",
-     "item": "honey and balsamic vinegar"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: kosher salt, black pepper, ½ tsp garlic powder, ½ tsp smoked paprika, a pinch of red pepper flakes"
-    }
-   ],
-   "steps": [
-    "Take the steaks out of the fridge 30–40 minutes before cooking. Pat them very dry and season both sides with about 1 tsp kosher salt total, plenty of black pepper, the garlic powder and the smoked paprika. Heat the oven to 425°F.",
-    "Toss the potatoes with 1 tbsp oil, salt and pepper, and the Brussels sprouts with 1 tbsp oil, salt, pepper and the red pepper flakes. Spread them cut side down on a sheet pan (use two if crowded) and roast 25–30 minutes, until browned and tender.",
-    "About 15 minutes before the vegetables are done, heat a cast-iron or heavy skillet over high heat until it just starts to smoke. Add the last 1 tbsp oil and sear the steaks 3–4 minutes per side without moving them, so they build a dark crust.",
-    "Turn the heat to medium. Add the butter, garlic and herbs. Tilt the pan and spoon the foaming butter over the steaks for 1–2 minutes, until they reach 130°F for medium-rare or 145°F for medium (the USDA-recommended temperature).",
-    "Rest the steaks 5–10 minutes. Meanwhile, toss the hot sprouts with the honey and balsamic. Slice the steak against the grain and spoon the garlic butter from the pan over the steak and potatoes."
-   ],
-   "type": "Dinner",
-   "season": "Winter"
-  },
-  {
-   "id": "cajun-butter-turkey-breast-hot-honey-sweet-potatoes",
-   "week": "2026-11-25",
-   "name": "Cajun-butter turkey breast with hot honey sweet potatoes & 10-minute cranberry sauce",
-   "blurb": "A whole Thanksgiving plate without roasting a whole bird. A turkey breast roast gets rubbed in garlicky Cajun butter, then served with sweet potatoes in a sticky hot honey glaze and homemade cranberry sauce that takes 10 minutes. Target's $10.99 Butterball roast keeps it around $2.70 a plate.",
-   "serves": 6,
-   "total": 16,
-   "cal": 750,
-   "protein": 52,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "3 lb",
-     "item": "Butterball boneless turkey breast roast (thawed; save the gravy packet if it has one)",
-     "store": "Target",
-     "price": 10.99,
-     "note": "$10.99, Target sale thru Nov 28"
-    },
-    {
-     "qty": "3 lb",
-     "item": "sweet potatoes, cut into 1-inch chunks",
-     "store": "Acme",
-     "price": 0.49,
-     "note": "$0.49/lb, Acme sale thru Nov 26"
-    },
-    {
-     "qty": "12 oz bag",
-     "item": "fresh cranberries",
-     "store": "ShopRite",
-     "price": 0.79,
-     "note": "$0.79, ShopRite sale thru Nov 28"
-    },
-    {
-     "qty": "5 tbsp",
-     "item": "butter, softened (split)",
-     "store": "Acme",
-     "price": 1.99,
-     "note": "$1.99/lb, Acme sale thru Nov 26"
-    },
-    {
-     "qty": "1",
-     "item": "orange (juice + zest)"
-    },
-    {
-     "qty": "3 cloves",
-     "item": "garlic, minced"
-    },
-    {
-     "qty": "¾ cup",
-     "item": "sugar"
-    },
-    {
-     "qty": "3 tbsp",
-     "item": "honey"
-    },
-    {
-     "qty": "2 tbsp",
-     "item": "olive oil"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: 2 tsp Cajun seasoning, 1½ tsp smoked paprika (split), ½ tsp dried thyme, ½–1 tsp red pepper flakes or a few dashes of hot sauce, salt and pepper"
-    }
-   ],
-   "steps": [
-    "If your roast is frozen, thaw it in the fridge for 1–2 days. Heat the oven to 375°F.",
-    "Make the Cajun butter: mash 4 tbsp softened butter with the garlic, Cajun seasoning, 1 tsp smoked paprika and the thyme. Pat the turkey dry and rub the butter all over it. Leave the netting on.",
-    "Roast the turkey on a foil-lined sheet pan for 1½–2 hours, spooning the pan juices over it halfway through. It's done when the thickest part reads 165°F. Rest 15 minutes before slicing.",
-    "When the turkey has about 45 minutes left, toss the sweet potatoes with the olive oil, ½ tsp smoked paprika, salt and pepper on a second sheet pan. Roast 35–40 minutes, flipping halfway, until browned and tender.",
-    "While everything roasts, make the cranberry sauce: simmer the cranberries, sugar, juice of the orange plus enough water to make ¾ cup, a little zest and a pinch of salt for about 10 minutes, until the berries pop. It thickens as it cools, and you can make it days ahead.",
-    "Hot honey: warm the honey, the last 1 tbsp butter and the red pepper flakes or hot sauce until melted. Toss with the hot sweet potatoes.",
-    "Slice the turkey, spoon the pan juices over it and serve with the hot honey sweet potatoes and cranberry sauce."
-   ],
-   "type": "Dinner",
-   "season": "Fall"
-  },
-  {
-   "id": "cuban-mojo-pork-black-beans",
-   "week": "2026-11-11",
-   "name": "Cuban mojo pork loin with garlicky black beans & rice",
-   "blurb": "Pork loin soaked in a bright, garlicky citrus mojo, roasted and sliced thin, then drizzled with more mojo over rice and black beans. Big flavor for about $1.50 a plate, thanks to ShopRite's $1.49/lb pork loin.",
-   "serves": 6,
-   "total": 9,
-   "cal": 640,
-   "protein": 51,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "2½ lb",
-     "item": "boneless pork loin (cut from the combo pack; freeze the rest)",
-     "store": "ShopRite",
-     "price": 1.49,
-     "note": "$1.49/lb, ShopRite sale thru Nov 14"
-    },
-    {
-     "qty": "2 cans",
-     "item": "Bush's black beans, drained",
-     "store": "Acme",
-     "price": 1.67,
-     "note": "3 for $5, Acme sale thru Nov 12"
-    },
-    {
-     "qty": "1",
-     "item": "orange (juice + a little zest)"
-    },
-    {
-     "qty": "2",
-     "item": "limes, plus wedges for serving"
-    },
-    {
-     "qty": "8 cloves",
-     "item": "garlic, minced (split)"
-    },
-    {
-     "qty": "½",
-     "item": "yellow onion, diced",
-     "store": "Acme",
-     "price": 1.49,
-     "note": "from the $1.49 bag"
-    },
-    {
-     "qty": "1½ cups",
-     "item": "uncooked long-grain white rice"
-    },
-    {
-     "qty": "4 tbsp",
-     "item": "olive oil (split)"
-    },
-    {
-     "qty": "",
-     "item": "cilantro or green onions, chopped (optional)"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: 2½ tsp cumin (split), 2 tsp dried oregano, 1 bay leaf, 1½ tsp salt, ½ tsp pepper, pinch of red pepper flakes"
-    }
-   ],
-   "steps": [
-    "Make the mojo: whisk the juice of the orange and 2 limes, a little orange zest, 6 minced garlic cloves, 3 tbsp olive oil, 2 tsp cumin, the oregano, salt, pepper and red pepper flakes. Set half aside for serving.",
-    "Pour the other half over the pork and marinate at least 30 minutes, or overnight in the fridge for the most flavor.",
-    "Roast the pork on a foil-lined pan at 400°F for 45–55 minutes, until the center reads 145°F. Rest 10 minutes, then slice thin.",
-    "Meanwhile cook the rice. In a saucepan, soften the onion and the last 2 garlic cloves in 1 tbsp oil, then add the beans, ½ tsp cumin, the bay leaf and ½ cup water. Simmer 10 minutes, mashing a few beans to thicken, and finish with a squeeze of lime.",
-    "Spoon the reserved mojo over the sliced pork. Serve over rice with the beans, lime wedges and cilantro."
-   ],
-   "type": "Dinner",
-   "season": "Any season"
-  },
-  {
-   "id": "cajun-garlic-butter-shrimp-sausage",
-   "week": "2026-10-28",
-   "name": "Cajun garlic-butter shrimp & sausage over rice",
-   "blurb": "Big jumbo shrimp and browned sausage in a spicy, garlicky Cajun butter sauce, spooned over rice. Tastes like a night out, done in about 30 minutes. Acme had the extra-jumbo shrimp at $7.99/lb and Hatfield sausage 2 for $6.",
-   "serves": 5,
-   "total": 24,
-   "cal": 790,
-   "protein": 55,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "2 lb",
-     "item": "extra jumbo raw shrimp (16–20 ct), peeled and deveined",
-     "store": "Acme",
-     "price": 7.99,
-     "note": "$7.99/lb, Acme sale thru Oct 29"
-    },
-    {
-     "qty": "1 lb",
-     "item": "Hatfield fresh ground sausage",
-     "store": "Acme",
-     "price": 3.0,
-     "note": "2 for $6"
-    },
-    {
-     "qty": "4 tbsp",
-     "item": "butter",
-     "store": "Acme",
-     "price": 3.33,
-     "note": "$3.33/lb, you'll use one stick"
-    },
-    {
-     "qty": "1",
-     "item": "yellow onion, diced",
-     "store": "ShopRite",
-     "price": 1.99,
-     "note": "from the 3 lb bag"
-    },
-    {
-     "qty": "1",
-     "item": "green or red bell pepper, diced"
-    },
-    {
-     "qty": "6 cloves",
-     "item": "garlic, minced"
-    },
-    {
-     "qty": "2 cups",
-     "item": "uncooked long-grain white rice"
-    },
-    {
-     "qty": "½ cup",
-     "item": "chicken broth"
-    },
-    {
-     "qty": "1",
-     "item": "lemon"
-    },
-    {
-     "qty": "1 bunch",
-     "item": "green onions or parsley, chopped"
-    },
-    {
-     "qty": "",
-     "item": "seasoning: 1½ tbsp Cajun seasoning (split), 1 tsp smoked paprika, ½ tsp red pepper flakes, hot sauce to taste"
-    }
-   ],
-   "steps": [
-    "Cook the rice. Pat the shrimp dry and toss with 1 tbsp of the Cajun seasoning and the smoked paprika.",
-    "Brown the sausage in a large skillet over medium-high heat, breaking it into chunky crumbles, until no pink is left and it reaches 160°F. Move to a plate and leave about 1 tbsp of the fat in the pan.",
-    "Add the onion and bell pepper and cook 4–5 minutes until soft. Push them to the side.",
-    "Add 1 tbsp butter and the shrimp in a single layer. Cook 1½–2 minutes per side until pink and opaque all the way through (145°F). Don't overcook or they turn rubbery. Move to the plate with the sausage.",
-    "Turn the heat to medium. Add the rest of the butter, the garlic, red pepper flakes and the last ½ tbsp Cajun seasoning; stir 1 minute. Pour in the broth and the juice of half the lemon and simmer 1–2 minutes until it thickens a little.",
-    "Return the shrimp and sausage, toss to coat in the sauce, and add hot sauce to taste. Spoon over rice and finish with green onions and lemon wedges."
-   ],
-   "type": "Dinner",
-   "season": "Any season"
-  },
-  {
-   "id": "butternut-squash-sausage-pasta",
-   "week": "2026-10-28",
-   "name": "Butternut squash & sausage pasta in brown butter cream",
-   "blurb": "Roasted butternut squash, crumbled sausage and nutty brown butter with sage and Parmesan. Cozy, rich, and the squash was just 99¢/lb at Acme.",
-   "serves": 6,
-   "total": 12,
-   "cal": 730,
-   "protein": 26,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "1 (about 2½ lb)",
-     "item": "butternut squash, peeled and cut in ¾-inch cubes",
-     "store": "Acme",
-     "price": 0.99,
-     "note": "99¢/lb, Acme sale thru Oct 29"
-    },
-    {
-     "qty": "1 lb",
-     "item": "Hatfield fresh ground sausage",
-     "store": "Acme",
-     "price": 3.0,
-     "note": "2 for $6"
-    },
-    {
-     "qty": "¾ cup",
-     "item": "heavy cream",
-     "store": "Acme",
-     "price": 3.33,
-     "note": "from the 16 oz"
-    },
-    {
-     "qty": "2 tbsp",
-     "item": "butter",
-     "store": "Acme",
-     "price": 3.33,
-     "note": "$3.33/lb"
-    },
-    {
-     "qty": "1 lb",
-     "item": "rigatoni or penne"
-    },
-    {
-     "qty": "½",
-     "item": "yellow onion, diced"
-    },
-    {
-     "qty": "4 cloves",
-     "item": "garlic, minced"
-    },
-    {
-     "qty": "½ cup",
-     "item": "grated Parmesan, plus more for topping"
-    },
-    {
-     "qty": "8–10",
-     "item": "fresh sage leaves, sliced (or 1 tsp dried sage)"
-    },
-    {
-     "qty": "",
-     "item": "olive oil, salt, pepper, ¼ tsp red pepper flakes, a pinch of nutmeg"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 425°F. Toss the squash with 2 tbsp olive oil, salt and pepper and roast on a sheet pan 25–30 minutes, flipping once, until soft and browned at the edges.",
-    "Meanwhile, boil the pasta in salted water. Save 1 cup of the pasta water before draining.",
-    "Brown the sausage and onion in a large skillet over medium-high, breaking it up, until no pink is left and it reaches 160°F. Move to a plate.",
-    "Melt the butter in the same pan over medium heat and let it foam and turn golden brown and nutty, 2–3 minutes. Add the sage, garlic and red pepper flakes and stir 1 minute.",
-    "Mash about a third of the roasted squash and stir it into the pan with the cream and nutmeg. Simmer 2 minutes, then add the Parmesan and splashes of pasta water until silky.",
-    "Add the pasta, sausage and the rest of the squash and toss. Taste for salt and serve with more Parmesan."
-   ],
-   "type": "Dinner",
-   "season": "Fall"
-  },
-  {
-   "id": "hot-honey-sheet-pan-chicken-squash",
-   "week": "2026-10-28",
-   "name": "Hot honey sheet-pan chicken with acorn squash & mini potatoes",
-   "blurb": "Crispy-skinned chicken thighs roasted over squash and potatoes, then glazed with sweet-spicy hot honey butter. One pan, almost no cleanup, and the thighs were 99¢/lb at Acme.",
-   "serves": 4,
-   "total": 10,
-   "cal": 800,
-   "protein": 46,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "3 lb (about 8)",
-     "item": "bone-in, skin-on chicken thighs",
-     "store": "Acme",
-     "price": 0.99,
-     "note": "99¢/lb, Acme sale thru Oct 29"
-    },
-    {
-     "qty": "1",
-     "item": "acorn squash, seeded and cut in wedges",
-     "store": "Acme",
-     "price": 0.99,
-     "note": "99¢/lb"
-    },
-    {
-     "qty": "1½ lb",
-     "item": "red or gold mini potatoes, halved",
-     "store": "Acme",
-     "price": 2.99
-    },
-    {
-     "qty": "2 tbsp",
-     "item": "butter",
-     "store": "Acme",
-     "price": 3.33,
-     "note": "$3.33/lb"
-    },
-    {
-     "qty": "1",
-     "item": "red onion, cut in wedges"
-    },
-    {
-     "qty": "",
-     "item": "hot honey: ¼ cup honey, 1–2 tsp red pepper flakes or hot sauce, 1 tsp apple cider vinegar"
-    },
-    {
-     "qty": "",
-     "item": "rub: 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp dried thyme, 1½ tsp salt, ½ tsp pepper, 3 tbsp olive oil"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 425°F. Mix the rub spices with the salt and pepper.",
-    "Toss the potatoes, squash and onion with 2 tbsp olive oil and half the rub and spread on a large sheet pan.",
-    "Pat the chicken very dry, rub with the last 1 tbsp oil and the rest of the rub, and nestle skin-side up on top of the vegetables.",
-    "Roast 35–40 minutes until the skin is crisp and the thickest thigh reads at least 165°F (175°F is even more tender).",
-    "While it roasts, warm the butter, honey, pepper flakes and vinegar in a small pot until melted and bubbly.",
-    "Brush the hot honey over the chicken and squash, roast 3 more minutes to set the glaze, and drizzle the rest on at the table."
-   ],
-   "type": "Dinner",
-   "season": "Fall"
-  },
-  {
-   "id": "korean-beef-rice-bowls",
-   "week": "2026-10-21",
-   "name": "Korean-style ground beef rice bowls",
-   "blurb": "Sweet-salty garlic beef over rice with a runny fried egg and quick garlicky spinach. Twenty minutes, one skillet, and ShopRite's $2.99 ground beef makes it about $2.30 a bowl.",
-   "serves": 5,
-   "total": 11.5,
-   "cal": 720,
-   "protein": 46,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "2 lb",
-     "item": "80% lean ground beef",
-     "store": "ShopRite",
-     "price": 2.99,
-     "note": "$2.99/lb"
-    },
-    {
-     "qty": "5",
-     "item": "large eggs",
-     "store": "ShopRite",
-     "price": 2.49,
-     "note": "from the dozen"
-    },
-    {
-     "qty": "1 bag",
-     "item": "fresh spinach",
-     "store": "Acme",
-     "price": 1.0
-    },
-    {
-     "qty": "1 bunch",
-     "item": "green onions, sliced"
-    },
-    {
-     "qty": "2 cups",
-     "item": "uncooked white rice (or jasmine)"
-    },
-    {
-     "qty": "4 cloves",
-     "item": "garlic, minced (plus 1 more for the spinach)"
-    },
-    {
-     "qty": "1 tbsp",
-     "item": "fresh ginger, grated (or 1 tsp ground ginger)"
-    },
-    {
-     "qty": "",
-     "item": "sauce: ⅓ cup soy sauce, ¼ cup brown sugar, 1 tbsp sesame oil, 1 tsp red pepper flakes or gochujang to taste"
-    },
-    {
-     "qty": "",
-     "item": "sesame seeds for topping (optional)"
-    }
-   ],
-   "steps": [
-    "Cook the rice. While it cooks, stir together the soy sauce, brown sugar, sesame oil and red pepper flakes (or gochujang).",
-    "Brown the beef in a large skillet over medium-high heat, breaking it up, until no pink is left and it reaches 160°F. Spoon off most of the fat.",
-    "Add the garlic and ginger and cook 1 minute, then pour in the sauce and simmer 2–3 minutes until it coats the beef.",
-    "In a second pan, wilt the spinach with a little oil, a pinch of salt and 1 clove of garlic, about 2 minutes. Move it to a plate.",
-    "Fry the eggs in the same pan until the whites are fully set (cook the yolks firm for kids, pregnant folks or older relatives).",
-    "Build bowls: rice, beef, spinach and an egg on top. Finish with green onions and sesame seeds."
-   ],
-   "type": "Dinner",
-   "season": "Any season"
-  },
-  {
-   "id": "smash-burger-tacos",
-   "week": "2026-10-14",
-   "name": "Smash burger tacos",
-   "blurb": "Ground beef smashed right onto the tortilla. Crispy edges, melty cheese, done in 15 minutes, and Lidl's 2 lb beef deal feeds the whole family.",
-   "serves": 5,
-   "total": 10.9,
-   "cal": 780,
-   "protein": 41,
-   "video": null,
-   "ingredients": [
-    {
-     "qty": "2 lb",
-     "item": "80% lean ground beef",
-     "store": "Lidl",
-     "price": 7.99
-    },
-    {
-     "qty": "1 cup",
-     "item": "shredded cheese",
-     "store": "Lidl",
-     "price": 4.99,
-     "note": "from the 32 oz bag"
-    },
-    {
-     "qty": "½ head",
-     "item": "iceberg lettuce, shredded",
-     "store": "Lidl",
-     "price": 2.49
-    },
-    {
-     "qty": "1",
-     "item": "red onion, sliced thin",
-     "store": "Lidl",
-     "price": 1.59
-    },
-    {
-     "qty": "10",
-     "item": "small taco-size flour tortillas"
-    },
-    {
-     "qty": "",
-     "item": "pickles, mayo, ketchup and mustard for the sauce"
-    }
-   ],
-   "steps": [
-    "Roll the beef into 10 balls and season with salt and pepper.",
-    "Press a ball flat onto each tortilla, all the way to the edges.",
-    "Cook meat side down in a hot skillet 3 minutes, flip, add cheese and cook 1 more minute.",
-    "Mix mayo, ketchup, mustard and chopped pickles. Top the tacos with sauce, lettuce and onion."
-   ],
-   "type": "Dinner",
-   "season": "Any season"
-  }
- ]
+  ]
 }
