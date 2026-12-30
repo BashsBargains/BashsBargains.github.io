@@ -1,6 +1,116 @@
 {
- "updated": 1798544316327,
+ "updated": 1798630776299,
  "deals": [
+  {
+   "id": "web-shokz-openrun-pro2-mini-bestbuy-20261230",
+   "item": "Shokz OpenRun Pro 2 Mini Bone Conduction Headphones (Black, Open Box - Excellent)",
+   "store": "Best Buy",
+   "price": 76.99,
+   "was": 180,
+   "notes": "$76.99 open box - Excellent at select Best Buy locations, free shipping or pickup where available (new is $124.99). Open-ear bone conduction, so you can still hear what's around you lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20604786-shokz-openrun-pro-2-mini-wireless-bone-conduction-open-ear-bluetooth-sports-headphones-black-open-box-excellent-76-99?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-tcl-75-s4-roku-tv-walmart-20261230",
+   "item": "TCL 75\" S4 Series 4K UHD Smart Roku TV (75S41R)",
+   "store": "Walmart",
+   "price": 398,
+   "was": 498,
+   "notes": "$398 with free shipping at Walmart.com. 75 inches of 4K Roku TV for under $400 lol. Rated 4.5 stars.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20605032-75-tcl-s4-series-4k-ultra-hd-60hz-smart-led-roku-tv-398-free-s-h?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-lego-williams-f1-amazon-20261230",
+   "item": "LEGO Icons Williams Racing FW14B & Nigel Mansell F1 Kit, 799 Pieces (10353)",
+   "store": "Amazon",
+   "price": 39.99,
+   "was": 80,
+   "notes": "$39.99 with free shipping at Amazon (also same price at LEGO). Half off the big F1 display set.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20603058-lego-williams-racing-fw14b-nigel-mansell-799-pcs-10353?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-nike-calm-mules-zappos-20261230",
+   "item": "Nike Men's Calm Mules (Grey/Grey)",
+   "store": "Zappos",
+   "price": 30.73,
+   "was": 65,
+   "notes": "$30.73 after code TAKE25 takes 25% off, free shipping. Comfy foam mules, sizes vary.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20606970-nike-men-s-calm-mules-grey-grey-30-73-free-shipping?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-echo-dot-bestbuy-amazon-20261230",
+   "item": "Amazon Echo Dot, Newest Model (Various Colors)",
+   "store": "Amazon",
+   "price": 49.99,
+   "was": 100,
+   "notes": "$49.99 with free shipping at Amazon and Best Buy - half off the newest Echo Dot.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20593716-amazon-echo-dot-newest-model-2026-release-w-smart-home-hub-49-99-at-amazon?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-workpro-garage-cabinet-walmart-20261230",
+   "item": "WORKPRO 37\" Metal Garage Storage Cabinet with Locking Doors & Adjustable Shelves (Black)",
+   "store": "Walmart",
+   "price": 79.98,
+   "was": 199,
+   "notes": "$79.98 with free shipping at Walmart.com (sold by Great Star USA Direct, fulfilled by Walmart). Holds up to 450 lb, locks - garage cleanout season lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20600730-workpro-37-metal-garage-storage-cabinet-w-locking-doors-2-adjustable-shelves-black-79-99-free-shipping?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-swiffer-powermop-walgreens-20261230",
+   "item": "Swiffer PowerMop Multi-Surface Kit for Floor Cleaning (Fresh)",
+   "store": "Walgreens",
+   "price": 17.99,
+   "was": 35,
+   "notes": "$17.99 for store pickup: clip the $10 off coupon on the product page, add for pickup, then use code WAG10 for 10% off. Kit has the mop, 2 pads, solution and batteries.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20594340-swiffer-power-mop-multi-surface-kit-for-floor-cleaning-fresh-17-99-at-walgreen-s?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-c4-energy-12pk-amazon-20261230",
+   "item": "C4 Performance Zero Sugar Energy Drink, 12-Pack 16 oz (Strawberry Blast)",
+   "store": "Amazon",
+   "price": 12.06,
+   "was": 23,
+   "notes": "$12.06 after clipping the 35% coupon on the product page and checking out with Subscribe & Save. Free shipping with Prime or on $35+. About a dollar a can lol.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20606184-12-pack-16-oz-c4-performance-zero-sugar-energy-drinks-strawberry-blast-12-06-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-airborne-30ct-amazon-20261230",
+   "item": "Airborne 1000mg Vitamin C Immune Support Effervescent Tablets, 30-Count (Very Berry)",
+   "store": "Amazon",
+   "price": 7.16,
+   "was": 24,
+   "notes": "$7.16 after clipping the 40% coupon and checking out with Subscribe & Save. Free shipping with Prime or on $35+.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20606148-30-count-airborne-very-berry-immune-support-effervescent-tablets-w-1000mg-vitamin-c-sugar-free-7-16-w-s-s-free-shipping-w-prime-or-on-35?src=frontpage",
+   "at": 1798630776299
+  },
+  {
+   "id": "web-contigo-24oz-woot-20261230",
+   "item": "Contigo x Ally Love Ashland Chill 2.0 Stainless Steel Insulated Water Bottle, 24 oz (Oatmilk)",
+   "store": "Woot!",
+   "price": 7.99,
+   "was": 35,
+   "notes": "$7.99 at Woot, free shipping for Prime members (otherwise $6). Keeps drinks cold 24 hours, leakproof flip spout.",
+   "src": "Slickdeals",
+   "srcUrl": "https://slickdeals.net/f/20606139-24-oz-contigo-x-ally-love-jackson-chill-2-0-stainless-steel-water-bottle-oatmilk-7-99?src=frontpage",
+   "at": 1798630776299
+  },
   {
    "id": "web-bose-qc-earbuds-amazon-20261229",
    "item": "Bose QuietComfort Wireless ANC Earbuds (Various Colors)",
@@ -99,19 +209,6 @@
    "src": "Slickdeals",
    "srcUrl": "https://slickdeals.net/f/20598417-30-count-emergen-c-vitamin-c-1000mg-powder-packets-pink-lemonade-5-14-w-coupon-s-s?src=frontpage",
    "at": 1798544316327
-  },
-  {
-   "id": "web-hp-14-laptop-bestbuy-dotd-20261229",
-   "item": "HP 14\" Laptop (Intel N150, 4GB RAM, 128GB Storage, Honey Lavender)",
-   "store": "Best Buy",
-   "price": 199.99,
-   "was": 349.99,
-   "notes": "Best Buy Deal of the Day - today only. Basic everyday laptop for browsing, email and schoolwork.",
-   "at": 1798540708532,
-   "src": "Best Buy",
-   "srcUrl": "https://www.bestbuy.com/site/misc/deal-of-the-day/pcmcat248000050016.c",
-   "url": "https://www.bestbuy.com/product/hp-14-laptop-intel-n150-processor-2025-4gb-memory-128gb-storage-honey-lavender/JJGW3FGFS9/sku/6667486",
-   "expires": 1798610400000
   },
   {
    "id": "web-muk-luks-family-blanket-walmart-20261229",
